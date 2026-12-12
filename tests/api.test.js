@@ -5,10 +5,46 @@ import {mkdtempSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import net from 'node:net';
-let proc,dir,base;
+import {SMTPServer} from 'smtp-server';
+let proc,dir,base,smtp,mails=[];
 async function request(url,method='GET',body,cookie){let res=await fetch(base+url,{method,headers:{...(body?{'content-type':'application/json'}:{}),...(cookie?{cookie}:{})},...(body?{body:JSON.stringify(body)}:{})});return {status:res.status,data:await res.json(),cookie:res.headers.get('set-cookie')?.split(';')[0]};}
-before(async()=>{dir=mkdtempSync(path.join(tmpdir(),'uganilink-test-'));let port=await new Promise((resolve,reject)=>{let s=net.createServer();s.listen(0,'127.0.0.1',()=>{let p=s.address().port;s.close(()=>resolve(p))});s.on('error',reject)});base=`http://127.0.0.1:${port}/api`;proc=spawn(process.execPath,['server/index.js'],{env:{...process.env,PORT:String(port),DB_PATH:path.join(dir,'test.db'),NODE_ENV:'test',DEMO_MODE:'true'},stdio:['ignore','pipe','pipe']});await new Promise((resolve,reject)=>{let timer=setTimeout(()=>reject(Error('Server startup timed out')),15000);proc.stdout.on('data',d=>{if(String(d).includes('API listening')){clearTimeout(timer);resolve()}});proc.on('exit',code=>{clearTimeout(timer);reject(Error('Server exited '+code))})})});
-after(()=>{proc?.kill();if(dir)rmSync(dir,{recursive:true,force:true})});
+before(async()=>{smtp=new SMTPServer({disabledCommands:['STARTTLS','AUTH'],onData(stream,session,callback){let body='';stream.on('data',chunk=>body+=chunk);stream.on('end',()=>{mails.push(body);callback()})}});await new Promise(r=>smtp.listen(0,'127.0.0.1',r));dir=mkdtempSync(path.join(tmpdir(),'uganilink-test-'));let port=await new Promise((resolve,reject)=>{let s=net.createServer();s.listen(0,'127.0.0.1',()=>{let p=s.address().port;s.close(()=>resolve(p))});s.on('error',reject)});base=`http://127.0.0.1:${port}/api`;proc=spawn(process.execPath,['server/index.js'],{env:{...process.env,PORT:String(port),DB_PATH:path.join(dir,'test.db'),NODE_ENV:'test',DEMO_MODE:'true',UPLOAD_DIR:path.join(dir,'uploads'),SMTP_HOST:'127.0.0.1',SMTP_ALLOW_INSECURE:'true',SMTP_PORT:String(smtp.server.address().port),SMTP_FROM:'no-reply@example.test',APP_URL:'http://localhost:5173'},stdio:['ignore','pipe','pipe']});await new Promise((resolve,reject)=>{let timer=setTimeout(()=>reject(Error('Server startup timed out')),15000);proc.stdout.on('data',d=>{if(String(d).includes('API listening')){clearTimeout(timer);resolve()}});proc.on('exit',code=>{clearTimeout(timer);reject(Error('Server exited '+code))})})});
+after(async()=>{proc?.kill();await new Promise(r=>smtp.close(r));if(dir)rmSync(dir,{recursive:true,force:true})});
 test('public content is searchable and demo labelled',async()=>{let r=await request('/content?type=learning&q=tomato');assert.equal(r.status,200);assert.ok(r.data.items.length);assert.ok(r.data.items.every(x=>x.demo===1));});
 test('registration validates and cannot grant elevated roles',async()=>{let invalid=await request('/register','POST',{name:'A',email:'bad',password:'short'});assert.equal(invalid.status,400);let r=await request('/register','POST',{name:'Test Farmer',email:'test@example.org',password:'safePassword123',role:'admin'});assert.equal(r.status,201);let me=await request('/me','GET',null,r.cookie);assert.equal(me.data.user.role,'farmer');let denied=await request('/content/1','PATCH',{status:'archived'},r.cookie);assert.equal(denied.status,403);});
 test('authorization, workflow, demo safeguards and session logout',async()=>{assert.equal((await request('/dashboard')).status,401);let farmer=await request('/login','POST',{email:'farmer@demo.uganilink.local',password:'DemoPass123!'});assert.equal(farmer.status,200);assert.equal((await request('/registrations','POST',{contentId:5},farmer.cookie)).status,400);assert.equal((await request('/questions','POST',{expertId:1,subject:'Leaves',body:'What is happening to my leaves?'},farmer.cookie)).status,400);let admin=await request('/login','POST',{email:'admin@demo.uganilink.local',password:'DemoPass123!'});assert.equal(admin.status,200);assert.equal((await request('/experts/1','PATCH',{verified:true},admin.cookie)).status,400);let create=await request('/content','POST',{type:'training',title:'New training',description:'A real training description.'},admin.cookie);assert.equal(create.status,201);let dashboard=await request('/dashboard','GET',null,admin.cookie);let draft=dashboard.data.content.find(c=>c.title==='New training');assert.equal(draft.status,'draft');assert.equal((await request('/content?type=training&q=New%20training')).data.items.length,0);assert.equal((await request('/content/'+draft.id,'PATCH',{status:'published'},admin.cookie)).status,200);assert.equal((await request('/registrations','POST',{contentId:draft.id},farmer.cookie)).status,201);assert.equal((await request('/registrations','POST',{contentId:draft.id},farmer.cookie)).status,409);assert.equal((await request('/logout','POST',{},farmer.cookie)).status,200);assert.equal((await request('/dashboard','GET',null,farmer.cookie)).status,401);});
+
+test('CMS authorization and verified expert application flow',async()=>{
+ const farmer=await request('/register','POST',{name:'Expert Candidate',email:'candidate@example.org',password:'safePassword123'});
+ const admin=await request('/login','POST',{email:'admin@demo.uganilink.local',password:'DemoPass123!'});
+ assert.equal((await request('/site-content','PUT',{key:'home.title',language:'sw',value:'Kilimo bora'},farmer.cookie)).status,403);
+ assert.equal((await request('/site-content','PUT',{key:'home.title',language:'sw',value:'Kilimo bora'},admin.cookie)).status,200);
+ assert.equal((await request('/site-content?language=sw')).data.items.find(x=>x.key==='home.title').value,'Kilimo bora');
+ assert.equal((await request('/expert-application','POST',{specialty:'Crop production',region:'Morogoro',qualification:'Agriculture degree',languages:'Kiswahili',experience:'10 years'},farmer.cookie)).status,200);
+ let entries=(await request('/experts?q=crop')).data.items;let expert=entries.find(x=>x.name==='Expert Candidate');assert.equal(expert.verified,0);
+ assert.equal((await request('/questions','POST',{expertId:expert.id,subject:'Tomatoes',body:'What should I do about these leaves?'},farmer.cookie)).status,400);
+ assert.equal((await request('/experts/'+expert.id,'PATCH',{verified:true},admin.cookie)).status,200);
+ assert.equal((await request('/me','GET',null,farmer.cookie)).data.user.role,'expert');
+ assert.equal((await request('/expert-application','POST',{specialty:'Crop production',region:'Morogoro',qualification:'Agriculture degree',languages:'Kiswahili'},farmer.cookie)).status,200);
+ assert.equal((await request('/experts?q=crop')).data.items.find(x=>x.id===expert.id).verified,0);
+});
+test('upload controls and publication visibility',async()=>{
+ const admin=await request('/login','POST',{email:'admin@demo.uganilink.local',password:'DemoPass123!'});
+ let bad=new FormData();bad.append('file',new Blob(['<script>'],{type:'image/png'}),'bad.png');let b=await fetch(base+'/media',{method:'POST',headers:{cookie:admin.cookie},body:bad});assert.equal(b.status,400);
+ let f=new FormData();f.append('file',new Blob(['%PDF-1.4\ntest'],{type:'application/pdf'}),'guide.pdf');let uploaded=await fetch(base+'/media',{method:'POST',headers:{cookie:admin.cookie},body:f});assert.equal(uploaded.status,201);let u=await uploaded.json();assert.equal((await fetch(base.replace('/api','')+u.url)).status,404);
+ assert.equal((await request('/content','POST',{type:'resources',title:'Uploaded guide',description:'An attached learning resource',attachment:u.url},admin.cookie)).status,201);
+ let content=(await request('/dashboard','GET',null,admin.cookie)).data.content.find(c=>c.title==='Uploaded guide');await request('/content/'+content.id,'PATCH',{status:'published'},admin.cookie);
+ let response=await fetch(base.replace('/api','')+u.url);assert.equal(response.status,200);assert.match(response.headers.get('content-disposition'),/attachment/);
+});
+test('password recovery emails have expiring single-use tokens and revoke sessions',async()=>{
+ const old=await request('/register','POST',{name:'Recovery Test',email:'recovery@example.org',password:'originalPassword123'});
+ assert.equal((await request('/forgot-password','POST',{email:'recovery@example.org'})).status,200);
+ const raw=mails.at(-1).replace(/=\r?\n/g,'').replace(/=3D/g,'=');const token=raw.match(/token=([a-f0-9]{64})/)?.[1];assert.ok(token,'recovery email contains token');
+ assert.equal((await request('/reset-password','POST',{token,password:'newPassword123'})).status,200);
+ assert.equal((await request('/reset-password','POST',{token,password:'newPassword123'})).status,400);
+ assert.equal((await request('/dashboard','GET',null,old.cookie)).status,401);
+ assert.equal((await request('/login','POST',{email:'recovery@example.org',password:'originalPassword123'})).status,401);
+ assert.equal((await request('/login','POST',{email:'recovery@example.org',password:'newPassword123'})).status,200);
+});
+
+test('cross-origin mutations are rejected',async()=>{let r=await fetch(base+'/login',{method:'POST',headers:{'content-type':'application/json','origin':'https://other.example'},body:JSON.stringify({email:'farmer@demo.uganilink.local',password:'DemoPass123!'})});assert.equal(r.status,403)});
