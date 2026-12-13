@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 
 // Capture fixed JSX text and visible text attributes. Do not translate programmatic
 // values, URLs, arbitrary expressions, or data supplied by users.
-export function keyFor(text){return 'ui.'+crypto.createHash('sha256').update(text).digest('hex').slice(0,16)}
+export function keyFor(text,prefix='ui'){return prefix+'.'+crypto.createHash('sha256').update(text).digest('hex').slice(0,16)}
 function clean(value){
  const lines=value.replace(/\t/g,' ').split(/\r\n|\n|\r/);let last=0;lines.forEach((l,i)=>{if(/[^ ]/.test(l))last=i});
  return lines.map((line,i)=>{let s=line;if(i!==0)s=s.replace(/^ +/,'');if(i!==lines.length-1)s=s.replace(/ +$/,'');return s+(i!==last&&s?' ':'')}).join('');
@@ -19,7 +19,7 @@ export default function uiTextPlugin({types:t},options={}){
     const replace=(node)=>{if(t.isStringLiteral(node)){const e=expression(node.value);if(e){this.needsImport=true;return e}return node}if(t.isConditionalExpression(node)){node.consequent=replace(node.consequent);node.alternate=replace(node.alternate)}else if(t.isLogicalExpression(node)){node.right=replace(node.right)}return node;};
     path.node.expression=replace(path.node.expression);
   },
-  JSXAttribute(path){const a=path.node;if(!t.isJSXIdentifier(a.name)||!['alt','placeholder','title','label','text','aria-label'].includes(a.name.name)||!t.isStringLiteral(a.value))return;const e=expression(a.value.value);if(e){a.value=t.jsxExpressionContainer(e);this.needsImport=true;}},
-  Program:{exit(path){if(this.needsImport&&!options.collectOnly)path.unshiftContainer('body',t.importDeclaration([t.importSpecifier(t.identifier('__uiText'),t.identifier('uiText'))],t.stringLiteral('./ui-text.js')))}}
+  JSXAttribute(path){const a=path.node;if(!t.isJSXIdentifier(a.name)||!t.isStringLiteral(a.value))return;if(['to','href'].includes(a.name.name)&&a.value.value.startsWith('/')&&!a.value.value.startsWith('//')&&!a.value.value.startsWith('/api/')){const original=a.value.value,key=keyFor(original,'link');record(key,original,'','link');a.value=t.jsxExpressionContainer(t.callExpression(t.identifier('__uiLink'),[t.stringLiteral(key),t.stringLiteral(original)]));this.needsImport=true;this.needsLink=true;return;}if(!['alt','placeholder','title','label','text','aria-label'].includes(a.name.name))return;const e=expression(a.value.value);if(e){a.value=t.jsxExpressionContainer(e);this.needsImport=true;}},
+  Program:{exit(path){if(this.needsImport&&!options.collectOnly)path.unshiftContainer('body',t.importDeclaration([t.importSpecifier(t.identifier('__uiText'),t.identifier('uiText')),...(this.needsLink?[t.importSpecifier(t.identifier('__uiLink'),t.identifier('uiLink'))]:[])],t.stringLiteral('./ui-text.js')))}}
  }};
 }

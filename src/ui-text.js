@@ -22,3 +22,7 @@ Object.assign(sw,{
 });
 export function localizeValue(value){return currentLanguage==='SW'?sw[value]||value:value;}
 Object.assign(sw,{'Tomatoes on a vine':'Nyanya kwenye mmea','Agricultural field training':'Mafunzo ya kilimo shambani','Farmers in a field':'Wakulima shambani','A farming group learning together':'Kikundi cha wakulima kikijifunza pamoja'});
+Object.assign(sw,{'Title in Kiswahili':'Kichwa kwa Kiswahili','Description in Kiswahili':'Maelezo kwa Kiswahili'});
+export function uiLink(key,original){return overrides[key]||original;}
+Object.assign(sw,{'Reset':'Rejesha chaguo la awali'});
+Object.assign(sw,{'If configured, missing Kiswahili translations are generated on save. Public draft text is sent to the configured translation provider; do not include confidential information.':'Ikiwa imewekwa, tafsiri za Kiswahili zilizokosekana hutengenezwa unapohifadhi. Maandishi ya rasimu hutumwa kwa mtoa huduma wa tafsiri; usiweke taarifa za siri.'});
