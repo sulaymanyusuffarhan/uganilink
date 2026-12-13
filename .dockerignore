@@ -4,3 +4,6 @@ dist
 data
 .env
 *.db
+
+# Android is a separate project and is not needed in the web image.
+android
