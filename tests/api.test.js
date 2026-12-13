@@ -48,3 +48,28 @@ test('password recovery emails have expiring single-use tokens and revoke sessio
 });
 
 test('cross-origin mutations are rejected',async()=>{let r=await fetch(base+'/login',{method:'POST',headers:{'content-type':'application/json','origin':'https://other.example'},body:JSON.stringify({email:'farmer@demo.uganilink.local',password:'DemoPass123!'})});assert.equal(r.status,403)});
+
+test('course authoring, approval, enrollment, media privacy and progress',async()=>{
+ const trainer=await request('/login','POST',{email:'trainer@demo.uganilink.local',password:'DemoPass123!'}),other=await request('/login','POST',{email:'researcher@demo.uganilink.local',password:'DemoPass123!'}),admin=await request('/login','POST',{email:'admin@demo.uganilink.local',password:'DemoPass123!'}),farmer=await request('/login','POST',{email:'farmer@demo.uganilink.local',password:'DemoPass123!'});
+ const created=await request('/lms/courses','POST',{title:'Growing tomatoes'},trainer.cookie);assert.equal(created.status,201);const id=created.data.id;
+ assert.equal((await request('/lms/courses/'+id)).status,404);
+ assert.equal((await request('/lms/courses/'+id,'PATCH',{title:'Changed'},other.cookie)).status,403);
+ assert.equal((await request('/lms/courses/'+id+'/status','POST',{status:'review'},trainer.cookie)).status,400);
+ assert.equal((await request('/lms/courses/'+id,'PATCH',{title:'Growing tomatoes',description:'A practical course on growing healthy tomato plants.',objectives:'Grow healthy seedlings',audience:'Smallholder farmers',title_sw:'Kukuza nyanya',description_sw:'Kozi ya utangulizi wa uzalishaji wa nyanya.'},trainer.cookie)).status,200);
+ const section=await request('/lms/courses/'+id+'/sections','POST',{title:'Getting started'},trainer.cookie);assert.equal(section.status,201);
+ assert.equal((await request('/lms/courses/'+id+'/sections/'+section.data.id,'PATCH',{title:'Getting started',title_sw:'Kuanza'},trainer.cookie)).status,200);assert.equal((await request('/lms/courses/'+id,'GET',null,trainer.cookie)).data.sections[0].title_sw,'Kuanza');
+ const lesson=await request('/lms/courses/'+id+'/sections/'+section.data.id+'/lessons','POST',{title:'Planting seeds'},trainer.cookie);assert.equal(lesson.status,201);const lid=lesson.data.id;
+ let f=new FormData();f.append('file',new Blob([new Uint8Array([0,0,0,12,102,116,121,112,105,115,111,109])],{type:'video/mp4'}),'video.mp4');let upload=await fetch(base+'/course-media',{method:'POST',headers:{cookie:trainer.cookie},body:f});assert.equal(upload.status,201);let video=await upload.json();
+ assert.equal((await request('/lms/courses/'+id+'/lessons/'+lid,'PATCH',{title:'Planting seeds',body:'Plant seeds in a nursery.',title_sw:'Kupanda mbegu',body_sw:'Panda mbegu kwenye kitalu.',media_id:video.id},trainer.cookie)).status,200);
+ assert.equal((await fetch(base.replace('/api','')+video.url,{headers:{cookie:farmer.cookie}})).status,404);
+ assert.equal((await request('/lms/courses/'+id+'/status','POST',{status:'review'},trainer.cookie)).status,200);
+ assert.equal((await request('/lms/courses/'+id+'/status','POST',{status:'published'},trainer.cookie)).status,400);
+ assert.equal((await request('/lms/courses/'+id+'/status','POST',{status:'published'},admin.cookie)).status,200);
+ assert.equal((await request('/lms/courses/'+id+'/lessons/'+lid,'GET',null,farmer.cookie)).status,403);
+ assert.equal((await request('/lms/courses/'+id+'/enroll','POST',{},farmer.cookie)).status,200);
+ let bilingualLesson=(await request('/lms/courses/'+id+'/lessons/'+lid,'GET',null,farmer.cookie)).data.lesson;assert.equal(bilingualLesson.body,'Plant seeds in a nursery.');assert.equal(bilingualLesson.body_sw,'Panda mbegu kwenye kitalu.');assert.equal((await request('/lms/courses/'+id)).data.course.title_sw,'Kukuza nyanya');
+ const media=await fetch(base.replace('/api','')+video.url,{headers:{cookie:farmer.cookie,range:'bytes=0-3'}});assert.equal(media.status,206);
+ assert.equal((await request('/lms/courses/'+id+'/lessons/'+lid+'/complete','POST',{},farmer.cookie)).status,200);
+ assert.deepEqual((await request('/lms/courses/'+id,'GET',null,farmer.cookie)).data.completed,[lid]);
+ assert.equal((await request('/lms/courses/'+id+'/lessons/'+lid,'PATCH',{body:'changed'},trainer.cookie)).status,409);
+});
