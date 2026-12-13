@@ -37,7 +37,11 @@ test('upload controls and publication visibility',async()=>{
  let bad=new FormData();bad.append('file',new Blob(['<script>'],{type:'image/png'}),'bad.png');let b=await fetch(base+'/media',{method:'POST',headers:{cookie:admin.cookie},body:bad});assert.equal(b.status,400);
  let f=new FormData();f.append('file',new Blob(['%PDF-1.4\ntest'],{type:'application/pdf'}),'guide.pdf');let uploaded=await fetch(base+'/media',{method:'POST',headers:{cookie:admin.cookie},body:f});assert.equal(uploaded.status,201);let u=await uploaded.json();assert.equal((await fetch(base.replace('/api','')+u.url)).status,404);
  assert.equal((await request('/content','POST',{type:'resources',title:'Uploaded guide',description:'An attached learning resource',attachment:u.url},admin.cookie)).status,201);
- let content=(await request('/dashboard','GET',null,admin.cookie)).data.content.find(c=>c.title==='Uploaded guide');await request('/content/'+content.id,'PATCH',{status:'published'},admin.cookie);
+ let content=(await request('/dashboard','GET',null,admin.cookie)).data.content.find(c=>c.title==='Uploaded guide');
+ assert.equal((await request('/content/'+content.id,'PATCH',{category:'Soil health',crop:'Tomato',format:'Guide',language:'English'},admin.cookie)).status,200);
+ assert.equal((await request('/content/'+content.id,'PATCH',{image:'/api/media/999999'},admin.cookie)).status,400);
+ assert.equal((await request('/content/'+content.id,'PATCH',{status:'published'},admin.cookie)).status,200);
+ let edited=(await request('/content?type=resources')).data.items.find(c=>c.id===content.id);assert.equal(edited.category,'Soil health');assert.equal(edited.crop,'Tomato');assert.equal(edited.format,'Guide');
  let response=await fetch(base.replace('/api','')+u.url);assert.equal(response.status,200);assert.match(response.headers.get('content-disposition'),/attachment/);
 });
 test('password recovery emails have expiring single-use tokens and revoke sessions',async()=>{

@@ -6,10 +6,24 @@
     "kind": "link"
   },
   {
+    "key": "linkel.aec0db6fc4ab8c75",
+    "text": "/",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:27:262"
+  },
+  {
     "key": "ui.6e0c7385a950e09a",
     "text": "UganiLink Tanzania home",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.273fc28ff18efea0",
+    "text": "UganiLink Tanzania home",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:287"
   },
   {
     "key": "ui.0280e9b6f151ac3b",
@@ -18,10 +32,24 @@
     "kind": "text"
   },
   {
+    "key": "element.992b750b1d665a56",
+    "text": "ugani",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:393"
+  },
+  {
     "key": "ui.b1b1bdb480c61d07",
     "text": "link",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.8b5bf8b29a8f4bcf",
+    "text": "link",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:404"
   },
   {
     "key": "ui.7262f89fd916dbb7",
@@ -30,10 +58,24 @@
     "kind": "text"
   },
   {
+    "key": "element.69f56803ec76c39d",
+    "text": "TANZANIA",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:431"
+  },
+  {
     "key": "ui.eb355944b92d1058",
     "text": "Main navigation",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.a6202a4d8bc87023",
+    "text": "Main navigation",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:490"
   },
   {
     "key": "ui.d47d7cb0e4f8fd2b",
@@ -42,10 +84,24 @@
     "kind": "text"
   },
   {
+    "key": "element.27ed0844835fcd9b",
+    "text": "More",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:690"
+  },
+  {
     "key": "link.4eb950636535d637",
     "text": "/contact",
     "sw": "",
     "kind": "link"
+  },
+  {
+    "key": "linkel.cb2fefb1ba242fd8",
+    "text": "/contact",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:27:868"
   },
   {
     "key": "ui.2b5c3d26721ae9c3",
@@ -54,10 +110,24 @@
     "kind": "text"
   },
   {
+    "key": "element.8b105694d22c463d",
+    "text": "Contact",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:882"
+  },
+  {
     "key": "ui.009ed110badf6e7b",
     "text": "Change language",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.b9366f44bbfe0ac9",
+    "text": "Change language",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:1020"
   },
   {
     "key": "link.89347bb23a645278",
@@ -66,10 +136,24 @@
     "kind": "link"
   },
   {
+    "key": "linkel.4c820f55d98a0694",
+    "text": "/dashboard",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:27:1156"
+  },
+  {
     "key": "ui.67b696468610b879",
     "text": "Dashboard",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.cfe8225f04016ca5",
+    "text": "Dashboard",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:1172"
   },
   {
     "key": "link.7e93fba0bc7adda8",
@@ -78,10 +162,24 @@
     "kind": "link"
   },
   {
+    "key": "linkel.36406eff609a03c4",
+    "text": "/login",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:27:1220"
+  },
+  {
     "key": "ui.c189840cf7e2d6f6",
     "text": "Log in",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.21ffbfdd33650852",
+    "text": "Log in",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:1232"
   },
   {
     "key": "ui.b53181a4d853c390",
@@ -90,10 +188,24 @@
     "kind": "text"
   },
   {
+    "key": "element.b55860df4e0d246a",
+    "text": "My account",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:1311"
+  },
+  {
     "key": "ui.61e8d44ad423a4a0",
     "text": "Get started",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.1af8d086035082f4",
+    "text": "Get started",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:1311"
   },
   {
     "key": "ui.6ccd5c7856042d36",
@@ -102,10 +214,24 @@
     "kind": "text"
   },
   {
+    "key": "element.3a26838f3cf34400",
+    "text": "Close menu",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:1422"
+  },
+  {
     "key": "ui.b40b3713b43dc702",
     "text": "Open menu",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.c5e1bfc17b5e00e1",
+    "text": "Open menu",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:1422"
   },
   {
     "key": "ui.806f228ffbd42e4e",
@@ -114,10 +240,24 @@
     "kind": "text"
   },
   {
+    "key": "element.b1861186147392c6",
+    "text": "Mobile navigation",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:27:1558"
+  },
+  {
     "key": "link.25f0f5fbb907c6f6",
     "text": "/learning",
     "sw": "",
     "kind": "link"
+  },
+  {
+    "key": "linkel.ea1bd6fdd9fde826",
+    "text": "/learning",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:30:326"
   },
   {
     "key": "ui.6dcfbe045db44889",
@@ -126,10 +266,24 @@
     "kind": "text"
   },
   {
+    "key": "element.283cba5f3c923160",
+    "text": "Explore agricultural learning",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:30:341"
+  },
+  {
     "key": "link.51e51855007aac32",
     "text": "/experts",
     "sw": "",
     "kind": "link"
+  },
+  {
+    "key": "linkel.b3c5c03b0376df53",
+    "text": "/experts",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:30:433"
   },
   {
     "key": "ui.1440966731ed6b55",
@@ -138,10 +292,24 @@
     "kind": "text"
   },
   {
+    "key": "element.909d3cab293295e4",
+    "text": "Connect with an expert",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:30:447"
+  },
+  {
     "key": "ui.4638d8a7fa3da178",
     "text": "Rooted in knowledge. Growing together.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.57f0327c3ef11f55",
+    "text": "Rooted in knowledge. Growing together.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:30:619"
   },
   {
     "key": "ui.68ee774d3eee3831",
@@ -150,10 +318,24 @@
     "kind": "text"
   },
   {
+    "key": "element.b553298470628155",
+    "text": "Farmers together in a vegetable field",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:30:731"
+  },
+  {
     "key": "ui.6cf68ea6eee8dd88",
     "text": "Growing together",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.8f7cf58be2378412",
+    "text": "Growing together",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:30:878"
   },
   {
     "key": "ui.f0b1124da768ab3e",
@@ -162,10 +344,24 @@
     "kind": "text"
   },
   {
+    "key": "element.e47d9dd2a360760e",
+    "text": "For the future of farming",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:30:910"
+  },
+  {
     "key": "ui.f9827105d68aad41",
     "text": "ILLUSTRATIVE IMAGE",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.109ada995a5530d9",
+    "text": "ILLUSTRATIVE IMAGE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:30:1054"
   },
   {
     "key": "ui.8e1bbfd403160916",
@@ -174,10 +370,24 @@
     "kind": "text"
   },
   {
+    "key": "element.87ded49960fbb4ee",
+    "text": "WELCOME TO UGANILINK",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:31:53"
+  },
+  {
     "key": "ui.2c06814eea9ac313",
     "text": "Better knowledge.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.6b375ae43223f05d",
+    "text": "Better knowledge.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:31:86"
   },
   {
     "key": "ui.bb3d2e353bfc3f8c",
@@ -186,10 +396,24 @@
     "kind": "text"
   },
   {
+    "key": "element.ab9f0566eb19bc2f",
+    "text": "Better harvests.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:31:114"
+  },
+  {
     "key": "ui.14f6f88791c67c14",
     "text": "When knowledge reaches the field, possibilities grow.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.8a993b67c290bb6a",
+    "text": "When knowledge reaches the field, possibilities grow.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:31:180"
   },
   {
     "key": "ui.73cd884598a63510",
@@ -198,10 +422,24 @@
     "kind": "text"
   },
   {
+    "key": "element.59dd18f85ab7486a",
+    "text": "UganiLink brings agricultural learning, expertise and new ideas closer to the people growing Tanzania’s future. Together, we can make useful knowledge more accessible to every farmer.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:31:240"
+  },
+  {
     "key": "link.979bddc4a8caafdd",
     "text": "/about",
     "sw": "",
     "kind": "link"
+  },
+  {
+    "key": "linkel.608c3421c480404d",
+    "text": "/about",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:31:438"
   },
   {
     "key": "ui.44e2a4a93bc61fee",
@@ -210,10 +448,24 @@
     "kind": "text"
   },
   {
+    "key": "element.2d8e8754cc9f68ef",
+    "text": "Get to know UganiLink",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:31:450"
+  },
+  {
     "key": "ui.989bb7f9580ff3d2",
     "text": "EXPLORE UGANILINK",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.2c18b3459cbcd945",
+    "text": "EXPLORE UGANILINK",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:113"
   },
   {
     "key": "ui.9367f7d24d252ae8",
@@ -222,10 +474,24 @@
     "kind": "text"
   },
   {
+    "key": "element.01da2d8b819df8ea",
+    "text": "Knowledge for every",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:143"
+  },
+  {
     "key": "ui.479fbae431529f9c",
     "text": "step of the journey.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.c83269af18443fd4",
+    "text": "step of the journey.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:167"
   },
   {
     "key": "ui.8af722651cadd82c",
@@ -234,10 +500,38 @@
     "kind": "text"
   },
   {
+    "key": "element.d3124d062d24f682",
+    "text": "Practical information and meaningful connections, all in one place.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:201"
+  },
+  {
+    "key": "linkel.1e08c038a4880a83",
+    "text": "/learning",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:32:314"
+  },
+  {
     "key": "ui.eb126373a3fb3a55",
     "text": "Tomatoes on a vine",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.8e975414f3577d3d",
+    "text": "Tomatoes on a vine",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:419"
+  },
+  {
+    "key": "element.a095745ddbdef739",
+    "text": "ILLUSTRATIVE IMAGE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:543"
   },
   {
     "key": "ui.f1ac8bd37a1f8a00",
@@ -246,10 +540,24 @@
     "kind": "text"
   },
   {
+    "key": "element.5094a880f791af2a",
+    "text": "01   /   LEARN",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:634"
+  },
+  {
     "key": "ui.ed6388772e750c6f",
     "text": "A little knowledge goes a long way.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.d6b39256e89c2824",
+    "text": "A little knowledge goes a long way.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:669"
   },
   {
     "key": "ui.6a77ad6ccac2c734",
@@ -258,10 +566,24 @@
     "kind": "text"
   },
   {
+    "key": "element.d361fb039c3f5dab",
+    "text": "Explore practical resources for healthier crops and more productive farms.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:712"
+  },
+  {
     "key": "ui.03f541e4cf41f9eb",
     "text": "Explore learning",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.e148155ff14c00a6",
+    "text": "Explore learning",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:818"
   },
   {
     "key": "link.7523a82f4941c499",
@@ -270,10 +592,31 @@
     "kind": "link"
   },
   {
+    "key": "linkel.8ad54d8cb5eb18f4",
+    "text": "/training",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:32:886"
+  },
+  {
     "key": "ui.00ce953ac51b7ab3",
     "text": "Agricultural field training",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.d1958375c02622ac",
+    "text": "Agricultural field training",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:991"
+  },
+  {
+    "key": "element.6e45756b02dec95c",
+    "text": "ILLUSTRATIVE IMAGE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1124"
   },
   {
     "key": "ui.3f4ff4e08565228f",
@@ -282,10 +625,24 @@
     "kind": "text"
   },
   {
+    "key": "element.f97e9526c416d0c6",
+    "text": "02   /   GROW",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1214"
+  },
+  {
     "key": "ui.5386099eb87e57df",
     "text": "Learn together, grow together.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.7d6c55bbbefefcdf",
+    "text": "Learn together, grow together.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1248"
   },
   {
     "key": "ui.cc12497a212f8319",
@@ -294,10 +651,31 @@
     "kind": "text"
   },
   {
+    "key": "element.ad364438e86a7121",
+    "text": "Discover training programmes that bring practical skills into the field.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1286"
+  },
+  {
     "key": "ui.bd384871ba1c23c1",
     "text": "Discover training",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.f6aa391297cc7b2c",
+    "text": "Discover training",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1390"
+  },
+  {
+    "key": "linkel.94ba9e41600a6587",
+    "text": "/experts",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:32:1459"
   },
   {
     "key": "ui.120cb48db7221583",
@@ -306,10 +684,24 @@
     "kind": "text"
   },
   {
+    "key": "element.03bafdbd129b87a4",
+    "text": "EXPERT SHAMBANI   ↗",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1637"
+  },
+  {
     "key": "ui.a1dbbc2eca028f0f",
     "text": "03   /   CONNECT",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.f8bd92fe1cfd0103",
+    "text": "03   /   CONNECT",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1732"
   },
   {
     "key": "ui.4c8d8ced6efb1f30",
@@ -318,10 +710,24 @@
     "kind": "text"
   },
   {
+    "key": "element.f5acd281bbde197a",
+    "text": "Good advice makes a difference.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1769"
+  },
+  {
     "key": "ui.d4de3b2bcb82e39d",
     "text": "Find agricultural experts and connect with the knowledge you need.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.d267721febb4c4ee",
+    "text": "Find agricultural experts and connect with the knowledge you need.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1808"
   },
   {
     "key": "ui.c36048339725060b",
@@ -330,10 +736,31 @@
     "kind": "text"
   },
   {
+    "key": "element.e97710e5eddff73a",
+    "text": "Meet the experts",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:32:1906"
+  },
+  {
     "key": "ui.f1cfa62dee150777",
     "text": "Farmers in a field",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.46dc161bd4b2c018",
+    "text": "Farmers in a field",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:33:109"
+  },
+  {
+    "key": "element.d5a431adcf752de1",
+    "text": "ILLUSTRATIVE IMAGE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:33:230"
   },
   {
     "key": "ui.802fd8929fedab4d",
@@ -342,10 +769,24 @@
     "kind": "text"
   },
   {
+    "key": "element.6dbc07938227f3bb",
+    "text": "EXPERT SHAMBANI",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:33:301"
+  },
+  {
     "key": "ui.50e3f3992264ce6d",
     "text": "From a question",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.2619a3e0a8d8666e",
+    "text": "From a question",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:33:329"
   },
   {
     "key": "ui.942fd69abee47b0f",
@@ -354,10 +795,24 @@
     "kind": "text"
   },
   {
+    "key": "element.b93245008d21abde",
+    "text": "to a way forward.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:33:349"
+  },
+  {
     "key": "ui.ba780df22b53bb9c",
     "text": "Farming comes with questions. Finding the right support shouldn’t be difficult. Expert Shambani helps farmers discover agricultural expertise and seek practical advice.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.56267743adcc8649",
+    "text": "Farming comes with questions. Finding the right support shouldn’t be difficult. Expert Shambani helps farmers discover agricultural expertise and seek practical advice.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:33:374"
   },
   {
     "key": "ui.082b2e78a6aba903",
@@ -366,10 +821,31 @@
     "kind": "text"
   },
   {
+    "key": "element.6ab7f6c94df2b4cf",
+    "text": "Built around trusted connections and knowledge sharing.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:33:618"
+  },
+  {
+    "key": "linkel.d9fd516315c993d2",
+    "text": "/experts",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:33:713"
+  },
+  {
     "key": "ui.6f64fb2244732294",
     "text": "Explore Expert Shambani",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.2829a034bf068625",
+    "text": "Explore Expert Shambani",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:33:727"
   },
   {
     "key": "ui.3b2aa354b6cc4f45",
@@ -378,10 +854,24 @@
     "kind": "text"
   },
   {
+    "key": "element.c08e6cc0599cc5bd",
+    "text": "IDEAS & INSIGHTS",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:87"
+  },
+  {
     "key": "ui.d3e0fc2dd1099ac7",
     "text": "Growing ideas into impact.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.0d5bfb3e98938cfc",
+    "text": "Growing ideas into impact.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:116"
   },
   {
     "key": "ui.a142c1e32d6b6ac7",
@@ -390,10 +880,24 @@
     "kind": "text"
   },
   {
+    "key": "element.f0655fcb8a622620",
+    "text": "Explore the research, resources and stories helping shape a more informed agricultural community.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:156"
+  },
+  {
     "key": "ui.da3c2a5d3613b156",
     "text": "RESEARCH & INNOVATION",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.3d01a8b8b7292127",
+    "text": "RESEARCH & INNOVATION",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:328"
   },
   {
     "key": "ui.561d740f29ea1d1e",
@@ -402,10 +906,24 @@
     "kind": "text"
   },
   {
+    "key": "element.c018bdbcd3372693",
+    "text": "Ideas that move agriculture forward.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:358"
+  },
+  {
     "key": "ui.413bfee576199791",
     "text": "Explore research and insights for a more resilient agricultural future.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.8807bb575c579f62",
+    "text": "Explore research and insights for a more resilient agricultural future.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:403"
   },
   {
     "key": "link.57d4d064a70f24b6",
@@ -414,10 +932,24 @@
     "kind": "link"
   },
   {
+    "key": "linkel.bae16b4ac0842c9b",
+    "text": "/research",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:34:482"
+  },
+  {
     "key": "ui.66de37949b92b2f1",
     "text": "AGRICULTURAL RESOURCES",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.971d5bfe4741e34c",
+    "text": "AGRICULTURAL RESOURCES",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:532"
   },
   {
     "key": "ui.c65b254db773953c",
@@ -426,10 +958,24 @@
     "kind": "text"
   },
   {
+    "key": "element.59caf48ac3bb5852",
+    "text": "Useful knowledge, within reach.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:563"
+  },
+  {
     "key": "ui.09a322fa6cb832ad",
     "text": "Find practical guides and resources to support your work in the field.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.ea637ea80697bbbd",
+    "text": "Find practical guides and resources to support your work in the field.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:603"
   },
   {
     "key": "link.b49670424b05e7c1",
@@ -438,10 +984,24 @@
     "kind": "link"
   },
   {
+    "key": "linkel.5bfbc5c13e701238",
+    "text": "/resources",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:34:681"
+  },
+  {
     "key": "ui.75222198b59ad3e9",
     "text": "NEWS & UPDATES",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.c5f3485e33fd7aec",
+    "text": "NEWS & UPDATES",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:732"
   },
   {
     "key": "ui.16424d304fddd35f",
@@ -450,10 +1010,24 @@
     "kind": "text"
   },
   {
+    "key": "element.29905eeb16466027",
+    "text": "Stay connected to what’s growing.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:755"
+  },
+  {
     "key": "ui.7bc0fadf60db2ca4",
     "text": "Catch up on platform news, agricultural stories and opportunities.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.0f0c500551b145ff",
+    "text": "Catch up on platform news, agricultural stories and opportunities.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:34:797"
   },
   {
     "key": "link.f46b16ed5a4edf48",
@@ -462,10 +1036,24 @@
     "kind": "link"
   },
   {
+    "key": "linkel.f4d6d97e3cdbe9fc",
+    "text": "/news",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:34:871"
+  },
+  {
     "key": "ui.3398a2e797438416",
     "text": "BETTER, TOGETHER",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.75df9068e50cba7a",
+    "text": "BETTER, TOGETHER",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:35:80"
   },
   {
     "key": "ui.ee8f1ddad006a2ea",
@@ -474,10 +1062,31 @@
     "kind": "text"
   },
   {
+    "key": "element.d5b0daae1cf87dfc",
+    "text": "Made for collaboration.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:35:109"
+  },
+  {
     "key": "ui.8a2ec15899f4f930",
     "text": "Bringing farmers, experts, researchers and institutions together to share knowledge and create lasting impact.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.6dc7258be88209db",
+    "text": "Bringing farmers, experts, researchers and institutions together to share knowledge and create lasting impact.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:35:146"
+  },
+  {
+    "key": "linkel.f1f5e25a3bb0c856",
+    "text": "/about",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:35:271"
   },
   {
     "key": "ui.8915e0c77d7da103",
@@ -486,10 +1095,24 @@
     "kind": "text"
   },
   {
+    "key": "element.9c678413aa9982b0",
+    "text": "Our approach",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:35:283"
+  },
+  {
     "key": "ui.377990ed807f1ca7",
     "text": "LET’S GROW TOGETHER",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.da2bb487ced6836f",
+    "text": "LET’S GROW TOGETHER",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:35:366"
   },
   {
     "key": "ui.24eba8b2677612d7",
@@ -498,10 +1121,24 @@
     "kind": "text"
   },
   {
+    "key": "element.e34855564e5bf62c",
+    "text": "A more connected future",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:35:398"
+  },
+  {
     "key": "ui.c57f62c10bdbc7fc",
     "text": "starts in the field.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.0e1c3bd0e7b06b11",
+    "text": "starts in the field.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:35:426"
   },
   {
     "key": "ui.c5800e2693f1b41c",
@@ -510,10 +1147,24 @@
     "kind": "text"
   },
   {
+    "key": "element.51eb4c8caf389900",
+    "text": "Join a community growing knowledge and opportunity across Tanzania.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:35:454"
+  },
+  {
     "key": "link.d4699c05385a1b2d",
     "text": "/register",
     "sw": "",
     "kind": "link"
+  },
+  {
+    "key": "linkel.242b0abf08d24df5",
+    "text": "/register",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:35:562"
   },
   {
     "key": "ui.6600770100ee4487",
@@ -522,10 +1173,24 @@
     "kind": "text"
   },
   {
+    "key": "element.fc57317421621232",
+    "text": "Join UganiLink",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:35:577"
+  },
+  {
     "key": "ui.31ef0137c4602d7b",
     "text": "Learn at your own pace",
     "sw": "Jifunze kwa muda wako",
     "kind": "text"
+  },
+  {
+    "key": "element.4ede80adfd4baa2a",
+    "text": "Learn at your own pace",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:871"
   },
   {
     "key": "ui.2c9964e3a35457c0",
@@ -534,10 +1199,24 @@
     "kind": "text"
   },
   {
+    "key": "element.4e275cc6fba52e5a",
+    "text": "Browse structured courses with lessons, videos and resources.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:905"
+  },
+  {
     "key": "link.b540d8636b3ed8e5",
     "text": "/courses",
     "sw": "",
     "kind": "link"
+  },
+  {
+    "key": "linkel.15b784f9bdeac204",
+    "text": "/courses",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:38:976"
   },
   {
     "key": "ui.5d484de2d8c3c9bb",
@@ -546,10 +1225,24 @@
     "kind": "text"
   },
   {
+    "key": "element.021dfb5f1557412e",
+    "text": "Explore courses",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1013"
+  },
+  {
     "key": "ui.428efd21016354e7",
     "text": "Explore programmes",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.f7989f000313f12d",
+    "text": "Explore programmes",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1110"
   },
   {
     "key": "ui.6b5c21f60545df09",
@@ -558,10 +1251,24 @@
     "kind": "text"
   },
   {
+    "key": "element.3e2076071a1c0566",
+    "text": "Latest updates",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1110"
+  },
+  {
     "key": "ui.41bd09a912e5feb1",
     "text": "Explore the collection",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.301bf026ed9aff71",
+    "text": "Explore the collection",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1110"
   },
   {
     "key": "ui.2c8674dad851c06f",
@@ -570,10 +1277,24 @@
     "kind": "text"
   },
   {
+    "key": "element.cb92eb1a251335af",
+    "text": "Browse our clearly labelled demonstration content.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1214"
+  },
+  {
     "key": "ui.f6a214f7a5fcda0c",
     "text": "result",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.983eadf24919db10",
+    "text": "result",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1320"
   },
   {
     "key": "ui.c099142bc3186ded",
@@ -582,10 +1303,24 @@
     "kind": "text"
   },
   {
+    "key": "element.d71c02f3e5e74e96",
+    "text": "results",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1320"
+  },
+  {
     "key": "ui.49c266baaaa70981",
     "text": "Search",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.fa0e0a47857db4dc",
+    "text": "Search",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1472"
   },
   {
     "key": "ui.bbe415c574d087bb",
@@ -594,10 +1329,24 @@
     "kind": "text"
   },
   {
+    "key": "element.7e6427e4faec4786",
+    "text": "Search by keyword or crop",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1492"
+  },
+  {
     "key": "ui.292c06f0045a45d0",
     "text": "Category",
     "sw": "Aina",
     "kind": "text"
+  },
+  {
+    "key": "element.ddc04d43f0f39158",
+    "text": "Category",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1616"
   },
   {
     "key": "ui.9d5097a837102a17",
@@ -606,10 +1355,24 @@
     "kind": "text"
   },
   {
+    "key": "element.125bb494aea96ccc",
+    "text": "All categories",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:1714"
+  },
+  {
     "key": "ui.98caf7c43c6f2c35",
     "text": "Crop",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.720e6c98a680bd91",
+    "text": "Crop",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2093"
   },
   {
     "key": "ui.862d922fb5be0617",
@@ -618,10 +1381,24 @@
     "kind": "text"
   },
   {
+    "key": "element.d803bf82a942db67",
+    "text": "All crops",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2179"
+  },
+  {
     "key": "ui.a4fe65264ef7dbb3",
     "text": "Language",
     "sw": "Lugha",
     "kind": "text"
+  },
+  {
+    "key": "element.35729693a87d754e",
+    "text": "Language",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2321"
   },
   {
     "key": "ui.acce3d0e30f951f6",
@@ -630,10 +1407,24 @@
     "kind": "text"
   },
   {
+    "key": "element.17ad64ff340c7e9d",
+    "text": "All languages",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2419"
+  },
+  {
     "key": "ui.ba118bf7fc9c1aed",
     "text": "English",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.180af733e7dce6cc",
+    "text": "English",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2449"
   },
   {
     "key": "ui.a7a38d435359ec05",
@@ -642,10 +1433,24 @@
     "kind": "text"
   },
   {
+    "key": "element.ed55125ed574cc09",
+    "text": "Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2473"
+  },
+  {
     "key": "ui.6f51cb0403204b19",
     "text": "Content type",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.85b9db6738a5de83",
+    "text": "Content type",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2508"
   },
   {
     "key": "ui.8a01c6b5b42fb20b",
@@ -654,10 +1459,24 @@
     "kind": "text"
   },
   {
+    "key": "element.bd41de1758084199",
+    "text": "All formats",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2606"
+  },
+  {
     "key": "ui.29d94922512b93e8",
     "text": "Article",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.feaa0edf17596092",
+    "text": "Article",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2634"
   },
   {
     "key": "ui.8dd65d0952ed144c",
@@ -666,10 +1485,24 @@
     "kind": "text"
   },
   {
+    "key": "element.b3229354bcfd778a",
+    "text": "Guide",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2658"
+  },
+  {
     "key": "ui.d534be829e32196b",
     "text": "Video",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.53b599f8505d6336",
+    "text": "Video",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2680"
   },
   {
     "key": "ui.1d393b0081b632c5",
@@ -678,10 +1511,31 @@
     "kind": "text"
   },
   {
+    "key": "element.f7981dff365f7040",
+    "text": "PDF",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2702"
+  },
+  {
     "key": "ui.141bfed480f83927",
     "text": "No results found. Try another search or filter.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.37f1b327960888b7",
+    "text": "No results found. Try another search or filter.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:38:2916"
+  },
+  {
+    "key": "element.f7e222b9adfa5f6b",
+    "text": "ILLUSTRATIVE IMAGE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:39:272"
   },
   {
     "key": "ui.68b593f30bd6b962",
@@ -690,10 +1544,24 @@
     "kind": "text"
   },
   {
+    "key": "element.690846eb0ccd8bf9",
+    "text": "DEMONSTRATION",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:39:475"
+  },
+  {
     "key": "ui.52cfd9f519362c0d",
     "text": "Dates to be confirmed",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.2999da1aee42191c",
+    "text": "Dates to be confirmed",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:39:817"
   },
   {
     "key": "ui.b2e9784ddb902557",
@@ -702,10 +1570,31 @@
     "kind": "text"
   },
   {
+    "key": "element.5a98531cfae9a7a9",
+    "text": "Register for programme",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:39:1097"
+  },
+  {
     "key": "ui.14463b011878dba9",
     "text": "Download resource",
     "sw": "Pakua nyenzo",
     "kind": "text"
+  },
+  {
+    "key": "element.34625ea9cf44b02d",
+    "text": "Download resource",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:39:1223"
+  },
+  {
+    "key": "element.92ae4afb8cfd153d",
+    "text": "EXPERT SHAMBANI",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:292"
   },
   {
     "key": "ui.311ae1077303ab3b",
@@ -714,10 +1603,24 @@
     "kind": "text"
   },
   {
+    "key": "element.585a84d41160f2ce",
+    "text": "Building trusted connections",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:474"
+  },
+  {
     "key": "ui.3c04866df907719f",
     "text": "Only profiles marked verified have completed the platform’s verification process. Demonstration profiles are not available for consultation.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.f6e919f812bf35f5",
+    "text": "Only profiles marked verified have completed the platform’s verification process. Demonstration profiles are not available for consultation.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:514"
   },
   {
     "key": "ui.039f3aa344b862f6",
@@ -726,10 +1629,24 @@
     "kind": "text"
   },
   {
+    "key": "element.2feb64e5ea233db8",
+    "text": "Find an expert",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:708"
+  },
+  {
     "key": "ui.bb739f3860c56d6e",
     "text": "Search by name or area of expertise.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.36ef3daac0a32c13",
+    "text": "Search by name or area of expertise.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:730"
   },
   {
     "key": "ui.cd96a141b88cbc09",
@@ -738,10 +1655,24 @@
     "kind": "text"
   },
   {
+    "key": "element.344c1c424a54c547",
+    "text": "Search experts",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:865"
+  },
+  {
     "key": "ui.2eb8fb97a5455dd0",
     "text": "Search expertise",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.c373e985d40b40d2",
+    "text": "Search expertise",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:893"
   },
   {
     "key": "ui.d3a008ef1335692d",
@@ -750,10 +1681,31 @@
     "kind": "text"
   },
   {
+    "key": "element.1c97daf9802a3179",
+    "text": "Region",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:1010"
+  },
+  {
+    "key": "element.38bf9b40532d7a84",
+    "text": "Region",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:1030"
+  },
+  {
     "key": "ui.429bef30936a5e41",
     "text": "DEMONSTRATION PROFILE",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.ae5b4bae9d6a4d9b",
+    "text": "DEMONSTRATION PROFILE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:1273"
   },
   {
     "key": "ui.f2b1b69f209d8b8b",
@@ -762,10 +1714,24 @@
     "kind": "text"
   },
   {
+    "key": "element.b1573e428bdff499",
+    "text": "EXPERT PROFILE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:1273"
+  },
+  {
     "key": "ui.714a926c9269a58c",
     "text": "Experience:",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.bc18aef618fe0147",
+    "text": "Experience:",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:1475"
   },
   {
     "key": "ui.2f43ac069beca623",
@@ -774,10 +1740,24 @@
     "kind": "text"
   },
   {
+    "key": "element.2b63ef2d7de67283",
+    "text": "Availability:",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:1526"
+  },
+  {
     "key": "ui.4f7838402f37674e",
     "text": "Verified",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.b9d34014d289ce26",
+    "text": "Verified",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:1616"
   },
   {
     "key": "ui.15133907259330da",
@@ -786,10 +1766,24 @@
     "kind": "text"
   },
   {
+    "key": "element.cbd5c2c445e5c0fd",
+    "text": "Not verified",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:1616"
+  },
+  {
     "key": "ui.2ab3342eeb71bf85",
     "text": "No matching expert profiles found.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.5af2651f564a6ddb",
+    "text": "No matching expert profiles found.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:40:1774"
   },
   {
     "key": "ui.68971283841aecdf",
@@ -798,10 +1792,24 @@
     "kind": "text"
   },
   {
+    "key": "element.7f36b2d9f126ba88",
+    "text": "Subject",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:41:361"
+  },
+  {
     "key": "ui.22ae3f97a92d0e66",
     "text": "Your question",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.ddcd8facb9c2ca71",
+    "text": "Your question",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:41:448"
   },
   {
     "key": "ui.ec075128ebd31705",
@@ -810,10 +1818,24 @@
     "kind": "text"
   },
   {
+    "key": "element.e4b12bd366a98565",
+    "text": "Send question",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:41:581"
+  },
+  {
     "key": "ui.d1411274155c16a9",
     "text": "ABOUT UGANILINK",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.1ac1dfb08fc9970b",
+    "text": "ABOUT UGANILINK",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:84"
   },
   {
     "key": "ui.a5bb3acf39eb62fe",
@@ -822,10 +1844,31 @@
     "kind": "text"
   },
   {
+    "key": "element.a8043ea6077ae946",
+    "text": "A farming group learning together",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:241"
+  },
+  {
+    "key": "element.bb8c4d8588ee0bf4",
+    "text": "ILLUSTRATIVE IMAGE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:364"
+  },
+  {
     "key": "ui.40e0b413fd819d31",
     "text": "OUR PURPOSE",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.4af462cdd23eda44",
+    "text": "OUR PURPOSE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:449"
   },
   {
     "key": "ui.15f74ea65ff5d2d4",
@@ -834,10 +1877,24 @@
     "kind": "text"
   },
   {
+    "key": "element.144e78e6e2c4e241",
+    "text": "Rooted in people.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:473"
+  },
+  {
     "key": "ui.c040363be733d1c7",
     "text": "Focused on progress.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.0ef238736601b859",
+    "text": "Focused on progress.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:495"
   },
   {
     "key": "ui.3f6b2e86e7624798",
@@ -846,10 +1903,24 @@
     "kind": "text"
   },
   {
+    "key": "element.6df0462a6280d032",
+    "text": "UganiLink connects farmers with knowledge, experts and opportunities.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:558"
+  },
+  {
     "key": "ui.358bd03b70e4a267",
     "text": "Smallholder farmers are central to Tanzania’s agricultural future. Access to relevant information, practical learning and trusted advice can help them make more informed decisions. Our approach brings farmers, extension officers, researchers and institutions into one connected community.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.78632e1ff8f3c63b",
+    "text": "Smallholder farmers are central to Tanzania’s agricultural future. Access to relevant information, practical learning and trusted advice can help them make more informed decisions. Our approach brings farmers, extension officers, researchers and institutions into one connected community.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:634"
   },
   {
     "key": "ui.2642f93dd29773d8",
@@ -858,10 +1929,24 @@
     "kind": "text"
   },
   {
+    "key": "element.fd991b04a0fd21af",
+    "text": "Our vision",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:930"
+  },
+  {
     "key": "ui.71e96aa0d9db21af",
     "text": "A thriving agricultural community where useful knowledge is accessible to all.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.ce47ad8a110ad949",
+    "text": "A thriving agricultural community where useful knowledge is accessible to all.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:948"
   },
   {
     "key": "ui.cf198785f90226dd",
@@ -870,10 +1955,31 @@
     "kind": "text"
   },
   {
+    "key": "element.3cab341e72676ac3",
+    "text": "Our mission",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:1034"
+  },
+  {
     "key": "ui.9be34e6b66deb0fd",
     "text": "To make agricultural learning and expert connections easier to access, share and use.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.048f21869bc59103",
+    "text": "To make agricultural learning and expert connections easier to access, share and use.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:1053"
+  },
+  {
+    "key": "element.744350b4be3c6ba6",
+    "text": "Our approach",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:1146"
   },
   {
     "key": "ui.b31818041a86dd8c",
@@ -882,10 +1988,24 @@
     "kind": "text"
   },
   {
+    "key": "element.db2778a861ce75b6",
+    "text": "Put farmers first, make information practical, support collaboration and build trust through transparent verification.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:1166"
+  },
+  {
     "key": "ui.b1a7806fb51932b0",
     "text": "PROJECT BACKGROUND / TAARIFA ZA MRADI",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.04a8b854ccdce04e",
+    "text": "PROJECT BACKGROUND / TAARIFA ZA MRADI",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:42:1362"
   },
   {
     "key": "ui.f82ecbb5e510588c",
@@ -894,10 +2014,31 @@
     "kind": "text"
   },
   {
+    "key": "element.790720a4556abd5d",
+    "text": "CONTACT",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:43:97"
+  },
+  {
+    "key": "linkel.609d111b3c3dc873",
+    "text": "/about",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:43:205"
+  },
+  {
     "key": "ui.359f999a3ea9beb9",
     "text": "Learn about UganiLink",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.47edd2a8c3c4c208",
+    "text": "Learn about UganiLink",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:43:217"
   },
   {
     "key": "ui.51b8bd9db05b1c19",
@@ -906,10 +2047,24 @@
     "kind": "text"
   },
   {
+    "key": "element.3c490087c446c077",
+    "text": "JOIN UGANILINK",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:552"
+  },
+  {
     "key": "ui.d599547e30aac573",
     "text": "WELCOME BACK",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.1d21d7fb8b7fabef",
+    "text": "WELCOME BACK",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:552"
   },
   {
     "key": "ui.d330a338faccb0d8",
@@ -918,10 +2073,24 @@
     "kind": "text"
   },
   {
+    "key": "element.1438bc2a3d762c1f",
+    "text": "Let’s grow together.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:607"
+  },
+  {
     "key": "ui.2f2c08656a2896b5",
     "text": "Good to see you again.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.8af49425bdd414c1",
+    "text": "Good to see you again.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:607"
   },
   {
     "key": "ui.8fc80d7249a84e32",
@@ -930,10 +2099,24 @@
     "kind": "text"
   },
   {
+    "key": "element.76c793153cf60d1f",
+    "text": "Create your farmer account to begin.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:673"
+  },
+  {
     "key": "ui.c02226987bdbf714",
     "text": "Sign in to your UganiLink account.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.c6a9f6bfe073188e",
+    "text": "Sign in to your UganiLink account.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:673"
   },
   {
     "key": "ui.f13a64ba2fea87ef",
@@ -942,10 +2125,31 @@
     "kind": "text"
   },
   {
+    "key": "element.0da788398eba7506",
+    "text": "Full name",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:825"
+  },
+  {
+    "key": "element.63b86ea6d9b7c83f",
+    "text": "Region",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:912"
+  },
+  {
     "key": "ui.0059798b7f7023e4",
     "text": "(optional)",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.08c67c8cb8a5f652",
+    "text": "(optional)",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:925"
   },
   {
     "key": "ui.f2488fd4ef4adbc6",
@@ -954,10 +2158,24 @@
     "kind": "text"
   },
   {
+    "key": "element.57c837cdb319b187",
+    "text": "Email address",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1013"
+  },
+  {
     "key": "ui.e7cf3ef4f17c3999",
     "text": "Password",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.5457878f9dd662d9",
+    "text": "Password",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1105"
   },
   {
     "key": "ui.9a3c970787ac3805",
@@ -966,10 +2184,24 @@
     "kind": "text"
   },
   {
+    "key": "element.572f10c7a759b51b",
+    "text": "At least 10 characters.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1264"
+  },
+  {
     "key": "ui.4660a983366f7101",
     "text": "Please wait…",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.353be88ae364c06c",
+    "text": "Please wait…",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1406"
   },
   {
     "key": "ui.798ca2ce18bf2038",
@@ -978,10 +2210,24 @@
     "kind": "text"
   },
   {
+    "key": "element.86ad540c2b03de22",
+    "text": "Create account",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1406"
+  },
+  {
     "key": "ui.bfd402b2f6f38125",
     "text": "Sign in",
     "sw": "Ingia",
     "kind": "text"
+  },
+  {
+    "key": "element.5ac0a873e7d17bf2",
+    "text": "Sign in",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1406"
   },
   {
     "key": "ui.e77fea936d3e0118",
@@ -990,10 +2236,31 @@
     "kind": "text"
   },
   {
+    "key": "element.cd92e9313fd3e878",
+    "text": "Already have an account?",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1530"
+  },
+  {
     "key": "ui.eb547bd0c021b3ca",
     "text": "New to UganiLink?",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.402931f9d908cff4",
+    "text": "New to UganiLink?",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1530"
+  },
+  {
+    "key": "element.752ef32c89da5258",
+    "text": "Sign in",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1629"
   },
   {
     "key": "ui.86033f75a4c0876a",
@@ -1002,10 +2269,24 @@
     "kind": "text"
   },
   {
+    "key": "element.ee3b34ccadc7c25b",
+    "text": "Create an account",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1629"
+  },
+  {
     "key": "ui.48a34f0c37a3f025",
     "text": "Exploring the demo?",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.30f4ad0a6d63b75f",
+    "text": "Exploring the demo?",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1733"
   },
   {
     "key": "ui.ecf87238c663b46f",
@@ -1014,10 +2295,24 @@
     "kind": "text"
   },
   {
+    "key": "element.312c3bcee98a1a04",
+    "text": "Use farmer@demo.uganilink.local and DemoPass123! to try a farmer account. Demo records are not real services.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1766"
+  },
+  {
     "key": "link.b798fcee2a650446",
     "text": "/forgot-password",
     "sw": "",
     "kind": "link"
+  },
+  {
+    "key": "linkel.2fa7aff346aefa65",
+    "text": "/forgot-password",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:44:1960"
   },
   {
     "key": "ui.afd25fdf17c7f534",
@@ -1026,10 +2321,24 @@
     "kind": "text"
   },
   {
+    "key": "element.52638e581536456d",
+    "text": "Forgot your password?",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:1982"
+  },
+  {
     "key": "ui.74488a16c65be294",
     "text": "Password recovery is not configured. Contact an administrator.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.9b224e524837a53a",
+    "text": "Password recovery is not configured. Contact an administrator.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:44:2042"
   },
   {
     "key": "ui.12b430f0b9b434fd",
@@ -1038,10 +2347,24 @@
     "kind": "text"
   },
   {
+    "key": "element.f004a288849c1c34",
+    "text": "MEMBER PORTAL",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:389"
+  },
+  {
     "key": "ui.c2b52f296b1a821f",
     "text": "Your space to grow.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.91aec7fd4e8815ff",
+    "text": "Your space to grow.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:415"
   },
   {
     "key": "ui.abf413521844ce1c",
@@ -1050,10 +2373,38 @@
     "kind": "text"
   },
   {
+    "key": "element.53dcf6c3094c2a58",
+    "text": "Sign in to access your dashboard.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:442"
+  },
+  {
+    "key": "linkel.7ec1c718739c3b40",
+    "text": "/login",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:45:509"
+  },
+  {
+    "key": "element.9122eede6e78a892",
+    "text": "Sign in",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:521"
+  },
+  {
     "key": "ui.fdf58608884930a9",
     "text": "Loading your dashboard…",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.10cd53cdc7ee1444",
+    "text": "Loading your dashboard…",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:612"
   },
   {
     "key": "ui.d1ea3effd6ce69f3",
@@ -1062,10 +2413,24 @@
     "kind": "text"
   },
   {
+    "key": "element.63ecfdd62f0a4fdf",
+    "text": "MEMBER PORTAL ·",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:793"
+  },
+  {
     "key": "ui.b1371e9b0601e186",
     "text": "Welcome,",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.72fa0ddb14cbc6c3",
+    "text": "Welcome,",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:847"
   },
   {
     "key": "ui.36bc881be45c3dbd",
@@ -1074,10 +2439,24 @@
     "kind": "text"
   },
   {
+    "key": "element.84159c94ba59698c",
+    "text": "Here’s your space to connect, learn and grow.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:876"
+  },
+  {
     "key": "ui.48f0d3d397d49f13",
     "text": "Sign out",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.cc67d2f4be285b82",
+    "text": "Sign out",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1002"
   },
   {
     "key": "ui.ab1468c40fdcf507",
@@ -1086,10 +2465,24 @@
     "kind": "text"
   },
   {
+    "key": "element.3c7a7e74dbcb85e1",
+    "text": "Demonstration environment",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1093"
+  },
+  {
     "key": "ui.8db0fedf45f1b17e",
     "text": "Example profiles and content are labelled. Counts below include demo records and are not operational statistics.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.c0bb1c3d38c91c07",
+    "text": "Example profiles and content are labelled. Counts below include demo records and are not operational statistics.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1130"
   },
   {
     "key": "ui.417a6b7e1904940a",
@@ -1098,10 +2491,24 @@
     "kind": "text"
   },
   {
+    "key": "element.76667d0ce4321d42",
+    "text": "Pending verification",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1382"
+  },
+  {
     "key": "ui.94f13f58b99108fc",
     "text": "Content management",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.729081964c26c8f5",
+    "text": "Content management",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1512"
   },
   {
     "key": "ui.7b474d294e39c37d",
@@ -1110,10 +2517,24 @@
     "kind": "text"
   },
   {
+    "key": "element.e6729054feb7bd19",
+    "text": "Create a draft below, then move it through review, publication or archive.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1538"
+  },
+  {
     "key": "ui.7e8cd2056da73a7f",
     "text": "Title",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.02a3171856b0debe",
+    "text": "Title",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1711"
   },
   {
     "key": "ui.baaddf70fb5d432b",
@@ -1122,10 +2543,24 @@
     "kind": "text"
   },
   {
+    "key": "element.82ffd384bf3967e4",
+    "text": "Type",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1725"
+  },
+  {
     "key": "ui.920e413c7d411b61",
     "text": "Status",
     "sw": "Hali",
     "kind": "text"
+  },
+  {
+    "key": "element.e2105c75a9269f6b",
+    "text": "Status",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1738"
   },
   {
     "key": "ui.2e2d5c5649b718b5",
@@ -1134,10 +2569,24 @@
     "kind": "text"
   },
   {
+    "key": "element.2b8f6e5b169f2307",
+    "text": "Workflow",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:1753"
+  },
+  {
     "key": "ui.ce04cfe501fbde6b",
     "text": "Website content",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.6d3e31830245f0d8",
+    "text": "Website content",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2297"
   },
   {
     "key": "ui.55d82500b98b65e3",
@@ -1146,10 +2595,24 @@
     "kind": "text"
   },
   {
+    "key": "element.4c938894058e30d9",
+    "text": "Edit the navigation labels, page introductions, homepage hero and footer text in English or Kiswahili. Changes publish immediately.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2320"
+  },
+  {
     "key": "ui.974c833458db2cbc",
     "text": "Expert verification",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.ce29c2ea344e1667",
+    "text": "Expert verification",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2596"
   },
   {
     "key": "ui.49004c7fe9315e5c",
@@ -1158,10 +2621,38 @@
     "kind": "text"
   },
   {
+    "key": "element.9adb099efa83fe6f",
+    "text": "Verify qualifications independently before marking a real profile verified.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2623"
+  },
+  {
     "key": "ui.3e65582641175e02",
     "text": "Demonstration ·",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.d4d21bffce2af11d",
+    "text": "Demonstration ·",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2793"
+  },
+  {
+    "key": "element.5849b62c61a27ec7",
+    "text": "Verified",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2823"
+  },
+  {
+    "key": "element.51ba3b7229fc01bd",
+    "text": "Not verified",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2823"
   },
   {
     "key": "ui.2caba2d3dd86612a",
@@ -1170,10 +2661,24 @@
     "kind": "text"
   },
   {
+    "key": "element.21f823f75e26f4b8",
+    "text": "Qualifications:",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2897"
+  },
+  {
     "key": "ui.0aaf5be1c27342d2",
     "text": "· Experience:",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.2305cca63962db37",
+    "text": "· Experience:",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2930"
   },
   {
     "key": "ui.d83b9ff3c07a8390",
@@ -1182,10 +2687,24 @@
     "kind": "text"
   },
   {
+    "key": "element.6b214af748aaae5d",
+    "text": "Not provided",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2945"
+  },
+  {
     "key": "ui.04813b4b34a424a4",
     "text": "· Languages:",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.58dfa6119bb79185",
+    "text": "· Languages:",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:2975"
   },
   {
     "key": "ui.5195605517b9f7c4",
@@ -1194,10 +2713,24 @@
     "kind": "text"
   },
   {
+    "key": "element.fc1fb62b139fadeb",
+    "text": "Remove verification",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:3201"
+  },
+  {
     "key": "ui.1a32eb8af923551d",
     "text": "Mark verified",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.fcf80b55f1b4e207",
+    "text": "Mark verified",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:3201"
   },
   {
     "key": "ui.a7f1ac4d15f2282e",
@@ -1206,10 +2739,24 @@
     "kind": "text"
   },
   {
+    "key": "element.902a00712f5b9dee",
+    "text": "Expert application",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:3368"
+  },
+  {
     "key": "ui.6d7d3570599b3be4",
     "text": "Your profile and qualifications will appear in the public directory, even while unverified. Submit your professional details for administrator review. Updates require reverification.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.e3d3c27be04f521e",
+    "text": "Your profile and qualifications will appear in the public directory, even while unverified. Submit your professional details for administrator review. Updates require reverification.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:3394"
   },
   {
     "key": "ui.188d315a4699f2f3",
@@ -1218,10 +2765,24 @@
     "kind": "text"
   },
   {
+    "key": "element.5860efe10e16afe9",
+    "text": "Create a content draft",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:3737"
+  },
+  {
     "key": "ui.ff22af34acb35400",
     "text": "Drafts are submitted for administrator review before publication.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.fdf6e504f350dea5",
+    "text": "Drafts are submitted for administrator review before publication.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:3767"
   },
   {
     "key": "ui.846dbabfa6e000a3",
@@ -1230,10 +2791,24 @@
     "kind": "text"
   },
   {
+    "key": "element.4c53454d70a701b2",
+    "text": "Questions for you",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:3958"
+  },
+  {
     "key": "ui.9fc9f82006818c0f",
     "text": "No questions yet.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.786355098a7df4d1",
+    "text": "No questions yet.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4089"
   },
   {
     "key": "ui.3a00c2393dae098f",
@@ -1242,10 +2817,24 @@
     "kind": "text"
   },
   {
+    "key": "element.c15d02ae8c0b62a3",
+    "text": "Courses and learning",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4167"
+  },
+  {
     "key": "link.837bac1f25c21983",
     "text": "/my-learning",
     "sw": "",
     "kind": "link"
+  },
+  {
+    "key": "linkel.2789e879ae21f0c7",
+    "text": "/my-learning",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:45:4252"
   },
   {
     "key": "ui.9711cf8fb9c12951",
@@ -1254,10 +2843,38 @@
     "kind": "text"
   },
   {
+    "key": "element.db0916f6d2bfec21",
+    "text": "My courses",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4270"
+  },
+  {
+    "key": "linkel.ae89b1fbbd78aff2",
+    "text": "/courses",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:45:4344"
+  },
+  {
+    "key": "element.ce5700182afa05d0",
+    "text": "Explore courses",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4358"
+  },
+  {
     "key": "link.2c0c0b576b9e7944",
     "text": "/instructor",
     "sw": "",
     "kind": "link"
+  },
+  {
+    "key": "linkel.7bf4f1e69664dd5c",
+    "text": "/instructor",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:45:4481"
   },
   {
     "key": "ui.316e64529f819b0d",
@@ -1266,10 +2883,24 @@
     "kind": "text"
   },
   {
+    "key": "element.0f8107bd3dfd08e5",
+    "text": "Instructor dashboard",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4498"
+  },
+  {
     "key": "ui.44f88bc6c6fc4520",
     "text": "Pick up where you left off.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.22a75ae7eb92467b",
+    "text": "Pick up where you left off.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4585"
   },
   {
     "key": "ui.56b4540331ceec48",
@@ -1278,10 +2909,38 @@
     "kind": "text"
   },
   {
+    "key": "element.21a0c75416eb8c08",
+    "text": "LEARN",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4679"
+  },
+  {
+    "key": "element.2cd6671061c431d2",
+    "text": "Explore learning",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4693"
+  },
+  {
     "key": "ui.2fce6d29df7b4da2",
     "text": "Find practical agricultural resources.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.9b3f9b6e35c8add5",
+    "text": "Find practical agricultural resources.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4718"
+  },
+  {
+    "key": "linkel.02e2d97f88ecf5c6",
+    "text": "/learning",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:45:4764"
   },
   {
     "key": "ui.4f2e748d0d5222d4",
@@ -1290,10 +2949,24 @@
     "kind": "text"
   },
   {
+    "key": "element.9bec7cc80afe71c7",
+    "text": "GROW",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4819"
+  },
+  {
     "key": "ui.d8c395c13fa1bb2a",
     "text": "Browse training",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.d3cf9e97f615fd16",
+    "text": "Browse training",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4832"
   },
   {
     "key": "ui.50b7485ac0dff511",
@@ -1302,10 +2975,38 @@
     "kind": "text"
   },
   {
+    "key": "element.23ecc71746238afb",
+    "text": "Discover programmes and opportunities.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4856"
+  },
+  {
+    "key": "linkel.1b818e9859a7e31f",
+    "text": "/training",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:45:4902"
+  },
+  {
     "key": "ui.5bb4dc6f47d4c040",
     "text": "CONNECT",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.a86ecd5546572d6c",
+    "text": "CONNECT",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4949"
+  },
+  {
+    "key": "element.d2d5b1ab038f72e5",
+    "text": "Find an expert",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4965"
   },
   {
     "key": "ui.329f7225283ee787",
@@ -1314,10 +3015,31 @@
     "kind": "text"
   },
   {
+    "key": "element.17d19d563992a31d",
+    "text": "Explore the Expert Shambani directory.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:4988"
+  },
+  {
+    "key": "linkel.4ac0c0719db8a4cb",
+    "text": "/experts",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:45:5034"
+  },
+  {
     "key": "ui.aef2eb4ec5a2ddb8",
     "text": "Your activity",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.b4c19e5447e920e8",
+    "text": "Your activity",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:5108"
   },
   {
     "key": "ui.6dcd0c020afff8b1",
@@ -1326,10 +3048,24 @@
     "kind": "text"
   },
   {
+    "key": "element.da5ef1d8cde71055",
+    "text": "Training registrations",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:5166"
+  },
+  {
     "key": "ui.0befd5a49efbeec4",
     "text": "You haven’t registered for a programme yet.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.5c858262ba18e497",
+    "text": "You haven’t registered for a programme yet.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:5297"
   },
   {
     "key": "ui.e389fa621b51c555",
@@ -1338,10 +3074,24 @@
     "kind": "text"
   },
   {
+    "key": "element.af25dff7da263d6f",
+    "text": "Your questions",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:5360"
+  },
+  {
     "key": "ui.9c7ae961f1a4bf75",
     "text": "Awaiting response",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.3dfaa515f274dc91",
+    "text": "Awaiting response",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:5497"
   },
   {
     "key": "ui.238aea611cff700e",
@@ -1350,10 +3100,87 @@
     "kind": "text"
   },
   {
+    "key": "element.d4025bba4684b05d",
+    "text": "You haven’t submitted a question yet.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:45:5569"
+  },
+  {
+    "key": "element.22fb5fee249d63fe",
+    "text": "Content type",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:965"
+  },
+  {
+    "key": "element.a167efd810fddc2c",
+    "text": "Title",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1065"
+  },
+  {
+    "key": "element.be06885ecf138c2a",
+    "text": "Category",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1129"
+  },
+  {
+    "key": "element.cdb74d097aa1a324",
+    "text": "Crop",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1176"
+  },
+  {
+    "key": "element.7490bb7a3fa153c4",
+    "text": "Language",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1215"
+  },
+  {
+    "key": "element.56629075373b64ec",
+    "text": "English",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1255"
+  },
+  {
+    "key": "element.f6c2f9e274b35b39",
+    "text": "Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1279"
+  },
+  {
     "key": "ui.2f343666aaa88c44",
     "text": "Format",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.a0fa191ed25b4ca7",
+    "text": "Format",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1321"
+  },
+  {
+    "key": "element.5f44b0060a2d7d85",
+    "text": "Article",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1357"
+  },
+  {
+    "key": "element.2aedbf3ebc15a3fe",
+    "text": "Guide",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1381"
   },
   {
     "key": "ui.833ad1cbc3f8b091",
@@ -1362,10 +3189,24 @@
     "kind": "text"
   },
   {
+    "key": "element.97ba902016bcde9f",
+    "text": "Research summary",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1403"
+  },
+  {
     "key": "ui.30556a7a38a54f79",
     "text": "Programme",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.4e8e0211a3b017e9",
+    "text": "Programme",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1436"
   },
   {
     "key": "ui.526e0087cc3f254d",
@@ -1374,10 +3215,24 @@
     "kind": "text"
   },
   {
+    "key": "element.1bbec17a20169a02",
+    "text": "Description",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1484"
+  },
+  {
     "key": "ui.759492e270d93877",
     "text": "If configured, missing Kiswahili translations are generated on save. Public draft text is sent to the configured translation provider; do not include confidential information.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.b0acb39ab4e2a26b",
+    "text": "If configured, missing Kiswahili translations are generated on save. Public draft text is sent to the configured translation provider; do not include confidential information.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1560"
   },
   {
     "key": "ui.4e7517aee85b9acc",
@@ -1386,10 +3241,24 @@
     "kind": "text"
   },
   {
+    "key": "element.9f0238f00877a03e",
+    "text": "Title in Kiswahili (optional)",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1746"
+  },
+  {
     "key": "ui.7f6829b872b8919a",
     "text": "Description in Kiswahili (optional)",
     "sw": "Maelezo kwa Kiswahili (si lazima)",
     "kind": "text"
+  },
+  {
+    "key": "element.ff20da4a332f0b9c",
+    "text": "Description in Kiswahili (optional)",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1814"
   },
   {
     "key": "ui.f537b606d35a1b3b",
@@ -1398,10 +3267,24 @@
     "kind": "text"
   },
   {
+    "key": "element.26be454381c8263d",
+    "text": "Cover image (JPEG or PNG, up to 5 MB)",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:1897"
+  },
+  {
     "key": "ui.a4dacc633a8f399d",
     "text": "Resource file (PDF, JPEG or PNG, up to 5 MB)",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.063e65d7ca6061b4",
+    "text": "Resource file (PDF, JPEG or PNG, up to 5 MB)",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:2012"
   },
   {
     "key": "ui.07d07af207607fd0",
@@ -1410,10 +3293,24 @@
     "kind": "text"
   },
   {
+    "key": "element.6a83260f50fd2640",
+    "text": "Create draft",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:46:2180"
+  },
+  {
     "key": "ui.9061383b8e228ef3",
     "text": "Response",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.16a04d29e3d66991",
+    "text": "Response",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:47:378"
   },
   {
     "key": "ui.f83d508047c9b2a3",
@@ -1422,10 +3319,24 @@
     "kind": "text"
   },
   {
+    "key": "element.b1a700366d906d78",
+    "text": "Save response",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:47:495"
+  },
+  {
     "key": "ui.80445c76061351ab",
     "text": "PAGE NOT FOUND",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.ecf3f17603a2ac86",
+    "text": "PAGE NOT FOUND",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:48:1064"
   },
   {
     "key": "ui.75e9e46839213566",
@@ -1434,10 +3345,59 @@
     "kind": "text"
   },
   {
+    "key": "element.76eee3f8a5bb135b",
+    "text": "Let’s find your way back.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:48:1091"
+  },
+  {
+    "key": "linkel.620717f9315323d2",
+    "text": "/",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:48:1151"
+  },
+  {
     "key": "ui.76c5505ff2e27ef4",
     "text": "Back to home",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.5054bd2126e99f96",
+    "text": "Back to home",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:48:1158"
+  },
+  {
+    "key": "linkel.460300ca9d9e76bb",
+    "text": "/",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:157"
+  },
+  {
+    "key": "element.dd73c278ebb6b66f",
+    "text": "ugani",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:251"
+  },
+  {
+    "key": "element.8239e10d4cc6fadc",
+    "text": "link",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:262"
+  },
+  {
+    "key": "element.e1944133ecc64bbe",
+    "text": "TANZANIA",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:289"
   },
   {
     "key": "ui.c8fbce6674157b3a",
@@ -1446,10 +3406,38 @@
     "kind": "text"
   },
   {
+    "key": "element.2dddab67a3dfb9cc",
+    "text": "EXPLORE",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:393"
+  },
+  {
+    "key": "linkel.22d6c2e2ca0919e0",
+    "text": "/about",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:411"
+  },
+  {
     "key": "ui.b4b580a9ad8c344f",
     "text": "About us",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.aa5655fbf6d1dc6d",
+    "text": "About us",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:423"
+  },
+  {
+    "key": "linkel.4fbbbd79d24462f4",
+    "text": "/learning",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:444"
   },
   {
     "key": "ui.8ea257d576d959ff",
@@ -1458,10 +3446,38 @@
     "kind": "text"
   },
   {
+    "key": "element.a5fcfd1738e7b14c",
+    "text": "Agricultural learning",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:459"
+  },
+  {
+    "key": "linkel.2e1dc1a2eeb1839e",
+    "text": "/training",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:493"
+  },
+  {
     "key": "ui.3b50314d0e987965",
     "text": "Training programmes",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.4763d89708b54b87",
+    "text": "Training programmes",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:508"
+  },
+  {
+    "key": "linkel.b6194aa53790f43a",
+    "text": "/experts",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:540"
   },
   {
     "key": "ui.316eb6db6dbd42cc",
@@ -1470,10 +3486,31 @@
     "kind": "text"
   },
   {
+    "key": "element.0d18801b61540ce7",
+    "text": "Expert Shambani",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:554"
+  },
+  {
     "key": "ui.5ea372410eec74e5",
     "text": "DISCOVER",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.00b4fd19979cbea3",
+    "text": "DISCOVER",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:591"
+  },
+  {
+    "key": "linkel.a393364b8b796b98",
+    "text": "/research",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:610"
   },
   {
     "key": "ui.a863896765f18bfe",
@@ -1482,10 +3519,38 @@
     "kind": "text"
   },
   {
+    "key": "element.54878eb3d6b317cf",
+    "text": "Research & publications",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:625"
+  },
+  {
+    "key": "linkel.0ddb1dceecd1771f",
+    "text": "/resources",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:661"
+  },
+  {
     "key": "ui.7ec2243370f96760",
     "text": "Agricultural resources",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.a78315fd30593f83",
+    "text": "Agricultural resources",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:677"
+  },
+  {
+    "key": "linkel.9ef37f881ef3105d",
+    "text": "/news",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:712"
   },
   {
     "key": "ui.8dc642b4bc370ae6",
@@ -1494,10 +3559,66 @@
     "kind": "text"
   },
   {
+    "key": "element.8b876c590c444d57",
+    "text": "News & updates",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:723"
+  },
+  {
+    "key": "element.0e8323c3561912ce",
+    "text": "CONNECT",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:759"
+  },
+  {
+    "key": "linkel.e46fa18504081dab",
+    "text": "/contact",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:777"
+  },
+  {
     "key": "ui.47aaf31b83d6bfd7",
     "text": "Contact us",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.29f2afec15dfd8ef",
+    "text": "Contact us",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:791"
+  },
+  {
+    "key": "linkel.4afd0f470950e01f",
+    "text": "/login",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:814"
+  },
+  {
+    "key": "element.715b25e7257cb5f1",
+    "text": "Log in",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:826"
+  },
+  {
+    "key": "linkel.8d5cfd338cb31991",
+    "text": "/register",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:49:845"
+  },
+  {
+    "key": "element.9bab5b1d31dd2ae1",
+    "text": "Create an account",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:860"
   },
   {
     "key": "ui.1bd071ed1da4db9a",
@@ -1506,10 +3627,24 @@
     "kind": "text"
   },
   {
+    "key": "element.a57b341c9942a6c1",
+    "text": "UganiLink Tanzania. All rights reserved.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:961"
+  },
+  {
     "key": "ui.aa140b2b430c34da",
     "text": "Made for a growing Tanzania",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.81f133b1fd3fb8e8",
+    "text": "Made for a growing Tanzania",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:49:1015"
   },
   {
     "key": "ui.085e75abe3a29b84",
@@ -1518,10 +3653,24 @@
     "kind": "text"
   },
   {
+    "key": "element.ab13257beb020d56",
+    "text": "ACCOUNT RECOVERY",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:261"
+  },
+  {
     "key": "ui.5a5fc919d36d5cf6",
     "text": "Choose a new password.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.1f4f00359591ee41",
+    "text": "Choose a new password.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:290"
   },
   {
     "key": "ui.8b5cfb67a7357b1b",
@@ -1530,10 +3679,24 @@
     "kind": "text"
   },
   {
+    "key": "element.8a52a9d547362909",
+    "text": "Reset your password.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:290"
+  },
+  {
     "key": "ui.205ed421188769a9",
     "text": "Enter a new password. Recovery links expire after 30 minutes.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.17feb2c893f12aed",
+    "text": "Enter a new password. Recovery links expire after 30 minutes.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:353"
   },
   {
     "key": "ui.f4cc186c101c2581",
@@ -1542,10 +3705,38 @@
     "kind": "text"
   },
   {
+    "key": "element.bc73b9b925063e5f",
+    "text": "Enter your email and we will send a recovery link if the account exists.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:353"
+  },
+  {
     "key": "ui.3dd9df4441fb348f",
     "text": "New password",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.990247ec8e52b71d",
+    "text": "New password",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:892"
+  },
+  {
+    "key": "element.1f0460e146644921",
+    "text": "Email address",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:1012"
+  },
+  {
+    "key": "element.152af8eaa96711ca",
+    "text": "Please wait…",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:1146"
   },
   {
     "key": "ui.3f9c991f63a9a376",
@@ -1554,10 +3745,31 @@
     "kind": "text"
   },
   {
+    "key": "element.ea963deb5c624c99",
+    "text": "Change password",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:1146"
+  },
+  {
     "key": "ui.e51bf93b74500166",
     "text": "Send recovery email",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.77c407f306659083",
+    "text": "Send recovery email",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:1146"
+  },
+  {
+    "key": "linkel.b17f3349ce96e7cd",
+    "text": "/login",
+    "sw": "",
+    "kind": "element-link",
+    "location": "main.jsx:52:1303"
   },
   {
     "key": "ui.71fe31ccd37c3268",
@@ -1566,16 +3778,51 @@
     "kind": "text"
   },
   {
+    "key": "element.602e323451ccddbe",
+    "text": "Back to sign in",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:52:1315"
+  },
+  {
     "key": "ui.f618af8d3dc68618",
     "text": "Editing language",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "ui.084bdde9bb161063",
-    "text": "Edit structured website fields and catalogued interface text. Changes publish immediately. Some dynamic content and layout elements still require separate management.",
+    "key": "element.6e9114a79398d091",
+    "text": "Editing language",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:647"
+  },
+  {
+    "key": "element.6219e04d74c71c5d",
+    "text": "English",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:748"
+  },
+  {
+    "key": "element.b93eba2e7125fa15",
+    "text": "Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:783"
+  },
+  {
+    "key": "ui.31468e376349e678",
+    "text": "Edit structured website fields and catalogued interface text. Changes publish immediately. Some dynamic content and layout elements still require separate management. Translate sends the other language’s saved text to the configured provider. Review suggestions before saving.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.b56a14f24cd91dcb",
+    "text": "Edit structured website fields and catalogued interface text. Changes publish immediately. Some dynamic content and layout elements still require separate management. Translate sends the other language’s saved text to the configured provider. Review suggestions before saving.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:845"
   },
   {
     "key": "ui.82e1cc4a052e3d0b",
@@ -1584,10 +3831,51 @@
     "kind": "text"
   },
   {
+    "key": "element.fd7a3b0392ecbb13",
+    "text": "Search website text",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:1158"
+  },
+  {
+    "key": "ui.8878a8ae77039e68",
+    "text": "Translate from",
+    "sw": "",
+    "kind": "text"
+  },
+  {
+    "key": "element.c47548e6d5a4d778",
+    "text": "Translate from",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:2137"
+  },
+  {
+    "key": "element.9c566f32d1e1fbc1",
+    "text": "English",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:2152"
+  },
+  {
+    "key": "element.80bed3560746154e",
+    "text": "Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:2152"
+  },
+  {
     "key": "ui.1509f561f2416598",
     "text": "Save",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.536c5d47b97ea36e",
+    "text": "Save",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:2260"
   },
   {
     "key": "ui.daee7606b339f3c3",
@@ -1596,10 +3884,24 @@
     "kind": "text"
   },
   {
+    "key": "element.eadb9d5f0213ea4c",
+    "text": "Reset",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:2559"
+  },
+  {
     "key": "ui.ffe4df6c7ca600c4",
     "text": "Upload image",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.9191b81839d1d338",
+    "text": "Upload image",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:53:2630"
   },
   {
     "key": "ui.cd2688aaa7c71899",
@@ -1608,10 +3910,24 @@
     "kind": "text"
   },
   {
+    "key": "element.7f24f61e10f32eb0",
+    "text": "User roles",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:54:112"
+  },
+  {
     "key": "ui.0f712e64f3bcd3cb",
     "text": "Role changes sign the user out. Expert designation requires a verified profile.",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.cfdf057e35f7b3b5",
+    "text": "Role changes sign the user out. Expert designation requires a verified profile.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:54:130"
   },
   {
     "key": "ui.b512d97e7cbf97c2",
@@ -1620,10 +3936,24 @@
     "kind": "text"
   },
   {
+    "key": "element.60e6c4535d3e91e6",
+    "text": "User",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:54:263"
+  },
+  {
     "key": "ui.969ccbd3cf6300ec",
     "text": "Email",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.0a92a975bdc33a83",
+    "text": "Email",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:54:276"
   },
   {
     "key": "ui.14736a2eb9f4159f",
@@ -1632,10 +3962,24 @@
     "kind": "text"
   },
   {
+    "key": "element.a3c9ad2e668bac73",
+    "text": "Role",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:54:290"
+  },
+  {
     "key": "ui.2c66d29b9003ab5d",
     "text": "Super administrator",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.249a56ecaf0cea3c",
+    "text": "Super administrator",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:54:387"
   },
   {
     "key": "ui.a7a2d38ac6338af5",
@@ -1644,10 +3988,24 @@
     "kind": "text"
   },
   {
+    "key": "element.5c77d067fe5113d0",
+    "text": "(demo)",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:125"
+  },
+  {
     "key": "ui.7d9eb7acb13e2462",
     "text": "Close",
     "sw": "Funga",
     "kind": "text"
+  },
+  {
+    "key": "element.3672016dfd61a957",
+    "text": "Close",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:206"
   },
   {
     "key": "ui.464c4ffd019e1e96",
@@ -1656,10 +4014,38 @@
     "kind": "text"
   },
   {
+    "key": "element.fb884c1f2d2d4561",
+    "text": "Edit",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:206"
+  },
+  {
+    "key": "element.e406703aa1d1339e",
+    "text": "Title",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1099"
+  },
+  {
+    "key": "element.bb726fd21fc47090",
+    "text": "Description",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1189"
+  },
+  {
     "key": "ui.3788d81e0bdb0dc7",
     "text": "Title in Kiswahili",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.b8eda0545c7891e7",
+    "text": "Title in Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1301"
   },
   {
     "key": "ui.71264131915b3e1f",
@@ -1668,10 +4054,125 @@
     "kind": "text"
   },
   {
+    "key": "element.ccdb13153ee49610",
+    "text": "Description in Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1391"
+  },
+  {
+    "key": "element.de7e1709f6e49665",
+    "text": "Category",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1529"
+  },
+  {
+    "key": "element.d4c295c400cb83cb",
+    "text": "Crop",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1609"
+  },
+  {
+    "key": "element.75ff75fa77c42449",
+    "text": "Language",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1677"
+  },
+  {
+    "key": "element.d3a88c0d30f3471b",
+    "text": "English",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1746"
+  },
+  {
+    "key": "element.0acdcfdba6a911c5",
+    "text": "Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1770"
+  },
+  {
+    "key": "element.46570ffa5250d54b",
+    "text": "Format",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1812"
+  },
+  {
+    "key": "ui.7f6644500dfbdd6f",
+    "text": "Replace cover image (JPEG or PNG)",
+    "sw": "",
+    "kind": "text"
+  },
+  {
+    "key": "element.67c76ec831d95af7",
+    "text": "Replace cover image (JPEG or PNG)",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:1908"
+  },
+  {
+    "key": "ui.5aad9e9fb2679fe3",
+    "text": "Remove current cover image",
+    "sw": "",
+    "kind": "text"
+  },
+  {
+    "key": "element.88330a1d165cf9fd",
+    "text": "Remove current cover image",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:2081"
+  },
+  {
+    "key": "ui.95d5302222ffc235",
+    "text": "Replace resource file (PDF, JPEG or PNG)",
+    "sw": "",
+    "kind": "text"
+  },
+  {
+    "key": "element.06b9100ab02bfcf3",
+    "text": "Replace resource file (PDF, JPEG or PNG)",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:2124"
+  },
+  {
+    "key": "ui.a574eb37c1d53ef9",
+    "text": "Remove current resource file",
+    "sw": "",
+    "kind": "text"
+  },
+  {
+    "key": "element.ec5c7820762b9563",
+    "text": "Remove current resource file",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:2335"
+  },
+  {
     "key": "ui.ea5a2d10924648de",
     "text": "I have reviewed the Kiswahili translation.",
     "sw": "Nimekagua tafsiri ya Kiswahili.",
     "kind": "text"
+  },
+  {
+    "key": "element.b6561d351a0622c5",
+    "text": "I have reviewed the Kiswahili translation.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:2432"
+  },
+  {
+    "key": "element.a22baecbc3a65304",
+    "text": "Save",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:55:2515"
   },
   {
     "key": "ui.18bb392826dc42ef",
@@ -1680,10 +4181,31 @@
     "kind": "text"
   },
   {
+    "key": "element.e348932585113681",
+    "text": "This is a demo profile and cannot be modified.",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:111"
+  },
+  {
     "key": "ui.b42613578508d093",
     "text": "Current status:",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.3ffd3d8f2abc9140",
+    "text": "Current status:",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:449"
+  },
+  {
+    "key": "element.954767c71efab390",
+    "text": "Verified",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:465"
   },
   {
     "key": "ui.4848885e3fc43f6c",
@@ -1692,10 +4214,24 @@
     "kind": "text"
   },
   {
+    "key": "element.139ebf87aa2290b7",
+    "text": "Awaiting review",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:465"
+  },
+  {
     "key": "ui.d3289e6252810a0b",
     "text": "Not submitted",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.b59731d5f20e7a52",
+    "text": "Not submitted",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:465"
   },
   {
     "key": "ui.c6bfbda0e9717618",
@@ -1704,10 +4240,31 @@
     "kind": "text"
   },
   {
+    "key": "element.87e2b82414ad6d01",
+    "text": "Specialisation",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:576"
+  },
+  {
+    "key": "element.a8c6f5443d629738",
+    "text": "Region",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:691"
+  },
+  {
     "key": "ui.318655cea4bd2096",
     "text": "Languages",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.d7e4b9b09d450468",
+    "text": "Languages",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:792"
   },
   {
     "key": "ui.5b7b2dcd537b1413",
@@ -1716,10 +4273,24 @@
     "kind": "text"
   },
   {
+    "key": "element.8502adc885860b1a",
+    "text": "English, Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:872"
+  },
+  {
     "key": "ui.8eab0f09df013b1b",
     "text": "Experience",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.ef4748a4aeb49930",
+    "text": "Experience",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:921"
   },
   {
     "key": "ui.12f67f8539c46701",
@@ -1728,10 +4299,24 @@
     "kind": "text"
   },
   {
+    "key": "element.c4d365405532f3b4",
+    "text": "Availability",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:1011"
+  },
+  {
     "key": "ui.7b4339cf860e01a6",
     "text": "Qualifications",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.986d206c4070112c",
+    "text": "Qualifications",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:1113"
   },
   {
     "key": "ui.40447e4493fb3832",
@@ -1740,10 +4325,24 @@
     "kind": "text"
   },
   {
+    "key": "element.0ea107041c73c55e",
+    "text": "Submit for review",
+    "sw": "",
+    "kind": "element-text",
+    "location": "main.jsx:56:1264"
+  },
+  {
     "key": "ui.5275a4b390df5b5b",
     "text": "DEMONSTRATION COURSE",
     "sw": "KOZI YA MFANO",
     "kind": "text"
+  },
+  {
+    "key": "element.98609df8491cdf41",
+    "text": "DEMONSTRATION COURSE",
+    "sw": "KOZI YA MFANO",
+    "kind": "element-text",
+    "location": "lms.jsx:13:211"
   },
   {
     "key": "ui.896053bc60ddebcc",
@@ -1752,10 +4351,24 @@
     "kind": "text"
   },
   {
+    "key": "element.a09e1c6daa205140",
+    "text": "AGRICULTURAL LEARNING",
+    "sw": "MAFUNZO YA KILIMO",
+    "kind": "element-text",
+    "location": "lms.jsx:13:272"
+  },
+  {
     "key": "ui.125466b821c6448a",
     "text": "By",
     "sw": "Na",
     "kind": "text"
+  },
+  {
+    "key": "element.e5eb2d4dba328f38",
+    "text": "By",
+    "sw": "Na",
+    "kind": "element-text",
+    "location": "lms.jsx:13:600"
   },
   {
     "key": "ui.1dc1b6994a2dbd1c",
@@ -1764,10 +4377,24 @@
     "kind": "text"
   },
   {
+    "key": "element.7942028c1f0ef094",
+    "text": "UGANILINK LEARNING",
+    "sw": "MAFUNZO YA UGANILINK",
+    "kind": "element-text",
+    "location": "lms.jsx:14:374"
+  },
+  {
     "key": "ui.6f6cb5ab21a96391",
     "text": "Skills that grow with you.",
     "sw": "Ujuzi unaokua pamoja nawe.",
     "kind": "text"
+  },
+  {
+    "key": "element.5de0779360cc0c50",
+    "text": "Skills that grow with you.",
+    "sw": "Ujuzi unaokua pamoja nawe.",
+    "kind": "element-text",
+    "location": "lms.jsx:14:438"
   },
   {
     "key": "ui.7e2de4315cb5ecdc",
@@ -1776,10 +4403,38 @@
     "kind": "text"
   },
   {
+    "key": "element.1d2494008484f4fd",
+    "text": "Learn at your own pace with practical courses created by agricultural educators.",
+    "sw": "Jifunze kwa muda wako kupitia kozi za vitendo zilizoandaliwa na wakufunzi wa kilimo.",
+    "kind": "element-text",
+    "location": "lms.jsx:14:514"
+  },
+  {
+    "key": "element.9df38c9b44c5bd46",
+    "text": "Explore courses",
+    "sw": "Gundua kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:14:772"
+  },
+  {
     "key": "ui.1cd75c8faa107215",
     "text": "Learning, built for the field.",
     "sw": "Mafunzo kwa ajili ya shamba.",
     "kind": "text"
+  },
+  {
+    "key": "element.3b455f9defa98aa1",
+    "text": "Learning, built for the field.",
+    "sw": "Mafunzo kwa ajili ya shamba.",
+    "kind": "element-text",
+    "location": "lms.jsx:14:822"
+  },
+  {
+    "key": "linkel.9ce39a9bc12756e6",
+    "text": "/my-learning",
+    "sw": "",
+    "kind": "element-link",
+    "location": "lms.jsx:14:934"
   },
   {
     "key": "ui.c60fdfd4dca90d4d",
@@ -1788,10 +4443,24 @@
     "kind": "text"
   },
   {
+    "key": "element.c860a22cecc992f1",
+    "text": "My learning",
+    "sw": "Mafunzo yangu",
+    "kind": "element-text",
+    "location": "lms.jsx:14:953"
+  },
+  {
     "key": "ui.8dfdfed48ab5b528",
     "text": "Search courses",
     "sw": "Tafuta kozi",
     "kind": "text"
+  },
+  {
+    "key": "element.65e17eb7c008397a",
+    "text": "Search courses",
+    "sw": "Tafuta kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:14:1074"
   },
   {
     "key": "ui.68b504d661981ab5",
@@ -1800,10 +4469,24 @@
     "kind": "text"
   },
   {
+    "key": "element.55293184fc851aaa",
+    "text": "Search courses or topics",
+    "sw": "Tafuta kozi au mada",
+    "kind": "element-text",
+    "location": "lms.jsx:14:1128"
+  },
+  {
     "key": "ui.0f0e7484f48fabc5",
     "text": "No published courses found. Please check back later.",
     "sw": "Hakuna kozi zilizochapishwa. Tafadhali angalia tena baadaye.",
     "kind": "text"
+  },
+  {
+    "key": "element.70f36b7b6abf4389",
+    "text": "No published courses found. Please check back later.",
+    "sw": "Hakuna kozi zilizochapishwa. Tafadhali angalia tena baadaye.",
+    "kind": "element-text",
+    "location": "lms.jsx:14:1334"
   },
   {
     "key": "ui.b5c5c24098090c76",
@@ -1812,10 +4495,24 @@
     "kind": "text"
   },
   {
+    "key": "element.9d18247d83677dbe",
+    "text": "YOUR LEARNING",
+    "sw": "MAFUNZO YAKO",
+    "kind": "element-text",
+    "location": "lms.jsx:15:253"
+  },
+  {
     "key": "ui.cbd2aa57beb2161e",
     "text": "Keep growing.",
     "sw": "Endelea kukua.",
     "kind": "text"
+  },
+  {
+    "key": "element.0b9cd0fa5798265e",
+    "text": "Keep growing.",
+    "sw": "Endelea kukua.",
+    "kind": "element-text",
+    "location": "lms.jsx:15:328"
   },
   {
     "key": "ui.467ebcf7b75e98ed",
@@ -1824,10 +4521,52 @@
     "kind": "text"
   },
   {
+    "key": "element.6a7b58c013385e91",
+    "text": "Please sign in to see your courses.",
+    "sw": "Tafadhali ingia kuona kozi zako.",
+    "kind": "element-text",
+    "location": "lms.jsx:15:386"
+  },
+  {
+    "key": "linkel.7d07b143ac3bcf2a",
+    "text": "/login",
+    "sw": "",
+    "kind": "element-link",
+    "location": "lms.jsx:15:498"
+  },
+  {
+    "key": "element.0c5967811b3cceee",
+    "text": "Sign in",
+    "sw": "Ingia",
+    "kind": "element-text",
+    "location": "lms.jsx:15:511"
+  },
+  {
     "key": "ui.b64e349b5ebe67ec",
     "text": "You have not enrolled in a course yet.",
     "sw": "Bado hujajiunga na kozi yoyote.",
     "kind": "text"
+  },
+  {
+    "key": "element.281e458a0b9fcb41",
+    "text": "You have not enrolled in a course yet.",
+    "sw": "Bado hujajiunga na kozi yoyote.",
+    "kind": "element-text",
+    "location": "lms.jsx:15:674"
+  },
+  {
+    "key": "linkel.45238679333dde74",
+    "text": "/courses",
+    "sw": "",
+    "kind": "element-link",
+    "location": "lms.jsx:15:788"
+  },
+  {
+    "key": "element.a6da7239f41191f6",
+    "text": "Explore courses",
+    "sw": "Gundua kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:15:803"
   },
   {
     "key": "ui.5a770461c2753fae",
@@ -1836,10 +4575,45 @@
     "kind": "text"
   },
   {
+    "key": "element.791b52fedd879449",
+    "text": "Loading course…",
+    "sw": "Inapakia kozi…",
+    "kind": "element-text",
+    "location": "lms.jsx:16:775"
+  },
+  {
+    "key": "linkel.754d7f3a4430ac37",
+    "text": "/courses",
+    "sw": "",
+    "kind": "element-link",
+    "location": "lms.jsx:16:1029"
+  },
+  {
     "key": "ui.dc28d0d30d15cb6b",
     "text": "All courses",
     "sw": "Kozi zote",
     "kind": "text"
+  },
+  {
+    "key": "element.17f87254ddbd6f7a",
+    "text": "All courses",
+    "sw": "Kozi zote",
+    "kind": "element-text",
+    "location": "lms.jsx:16:1046"
+  },
+  {
+    "key": "element.9f373c7cd3e29ca1",
+    "text": "DEMONSTRATION COURSE",
+    "sw": "KOZI YA MFANO",
+    "kind": "element-text",
+    "location": "lms.jsx:16:1163"
+  },
+  {
+    "key": "element.cd90d8efed300c31",
+    "text": "AGRICULTURAL LEARNING",
+    "sw": "MAFUNZO YA KILIMO",
+    "kind": "element-text",
+    "location": "lms.jsx:16:1224"
   },
   {
     "key": "ui.374cd9d220fbeb7a",
@@ -1848,10 +4622,31 @@
     "kind": "text"
   },
   {
+    "key": "element.d4e33d2b3be7b5a6",
+    "text": "Created by",
+    "sw": "Imeandaliwa na",
+    "kind": "element-text",
+    "location": "lms.jsx:16:1387"
+  },
+  {
+    "key": "element.ada24adef6bcb965",
+    "text": "Learn at your own pace",
+    "sw": "Jifunze kwa muda wako",
+    "kind": "element-text",
+    "location": "lms.jsx:16:1644"
+  },
+  {
     "key": "ui.314a6b49660562c3",
     "text": "lessons",
     "sw": "masomo",
     "kind": "text"
+  },
+  {
+    "key": "element.5c2216f2148c768b",
+    "text": "lessons",
+    "sw": "masomo",
+    "kind": "element-text",
+    "location": "lms.jsx:16:1719"
   },
   {
     "key": "ui.a5ca3de52ee0b56a",
@@ -1860,10 +4655,24 @@
     "kind": "text"
   },
   {
+    "key": "element.5548431579f0b6d8",
+    "text": "Paid course",
+    "sw": "Kozi ya malipo",
+    "kind": "element-text",
+    "location": "lms.jsx:16:1790"
+  },
+  {
     "key": "ui.f411a1fb62758b4c",
     "text": "Free",
     "sw": "Bure",
     "kind": "text"
+  },
+  {
+    "key": "element.239b7d0b1689c7a8",
+    "text": "Free",
+    "sw": "Bure",
+    "kind": "element-text",
+    "location": "lms.jsx:16:1830"
   },
   {
     "key": "ui.e788378b9097ef71",
@@ -1872,10 +4681,31 @@
     "kind": "text"
   },
   {
+    "key": "element.4b108518f3869490",
+    "text": "You have access",
+    "sw": "Una ufikiaji",
+    "kind": "element-text",
+    "location": "lms.jsx:16:1899"
+  },
+  {
+    "key": "linkel.fe183c5b2cf505ce",
+    "text": "/login",
+    "sw": "",
+    "kind": "element-link",
+    "location": "lms.jsx:16:1987"
+  },
+  {
     "key": "ui.e1bb4b6483ee2363",
     "text": "Sign in to enroll",
     "sw": "Ingia ili kujiunga",
     "kind": "text"
+  },
+  {
+    "key": "element.0ee35c8a977d69d4",
+    "text": "Sign in to enroll",
+    "sw": "Ingia ili kujiunga",
+    "kind": "element-text",
+    "location": "lms.jsx:16:2000"
   },
   {
     "key": "ui.b0119934601ab18b",
@@ -1884,10 +4714,24 @@
     "kind": "text"
   },
   {
+    "key": "element.5ade1ce0d40ef0d2",
+    "text": "Enroll for free",
+    "sw": "Jiunge bure",
+    "kind": "element-text",
+    "location": "lms.jsx:16:2166"
+  },
+  {
     "key": "ui.b30091426e634400",
     "text": "Manage course",
     "sw": "Simamia kozi",
     "kind": "text"
+  },
+  {
+    "key": "element.6bcd52eca1639c48",
+    "text": "Manage course",
+    "sw": "Simamia kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:16:2456"
   },
   {
     "key": "ui.4f8e55ef3de9922e",
@@ -1896,10 +4740,24 @@
     "kind": "text"
   },
   {
+    "key": "element.58dd123f3df6d90f",
+    "text": "This course has no Kiswahili translation yet; the original text is shown.",
+    "sw": "Kozi hii bado haina tafsiri ya Kiswahili; maandishi ya asili yanaonyeshwa.",
+    "kind": "element-text",
+    "location": "lms.jsx:16:2726"
+  },
+  {
     "key": "ui.0c5217b26b95ce00",
     "text": "LESSON",
     "sw": "SOMO",
     "kind": "text"
+  },
+  {
+    "key": "element.c4dc375264bc70fc",
+    "text": "LESSON",
+    "sw": "SOMO",
+    "kind": "element-text",
+    "location": "lms.jsx:16:2967"
   },
   {
     "key": "ui.0c254e46161603dd",
@@ -1908,10 +4766,45 @@
     "kind": "text"
   },
   {
+    "key": "element.ef36b0a7fb53bb01",
+    "text": "This lesson is shown in its original language.",
+    "sw": "Somo hili linaonyeshwa kwa lugha yake ya asili.",
+    "kind": "element-text",
+    "location": "lms.jsx:16:3088"
+  },
+  {
+    "key": "element.d71addee69a69a27",
+    "text": "Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "lms.jsx:16:3496"
+  },
+  {
+    "key": "element.f530047b812d61d5",
+    "text": "English",
+    "sw": "",
+    "kind": "element-text",
+    "location": "lms.jsx:16:3496"
+  },
+  {
     "key": "ui.6bcfe6b4a855c2f3",
     "text": "Your browser does not support video.",
     "sw": "Kivinjari chako hakitumii video.",
     "kind": "text"
+  },
+  {
+    "key": "element.07e3bc133491c575",
+    "text": "Your browser does not support video.",
+    "sw": "Kivinjari chako hakitumii video.",
+    "kind": "element-text",
+    "location": "lms.jsx:16:3585"
+  },
+  {
+    "key": "element.5f32a9bfee97f0ab",
+    "text": "Download resource",
+    "sw": "Pakua nyenzo",
+    "kind": "element-text",
+    "location": "lms.jsx:16:3863"
   },
   {
     "key": "ui.22a970d2e5b1cc23",
@@ -1920,10 +4813,24 @@
     "kind": "text"
   },
   {
+    "key": "element.78a5c0703cfc3101",
+    "text": "Completed",
+    "sw": "Umekamilisha",
+    "kind": "element-text",
+    "location": "lms.jsx:16:4143"
+  },
+  {
     "key": "ui.6470f48e43eca0a7",
     "text": "Mark complete",
     "sw": "Weka kuwa umekamilisha",
     "kind": "text"
+  },
+  {
+    "key": "element.356366763ad13007",
+    "text": "Mark complete",
+    "sw": "Weka kuwa umekamilisha",
+    "kind": "element-text",
+    "location": "lms.jsx:16:4179"
   },
   {
     "key": "ui.3eac5b5a628973d1",
@@ -1932,10 +4839,24 @@
     "kind": "text"
   },
   {
+    "key": "element.86e2aea7fd921ca1",
+    "text": "What you’ll learn",
+    "sw": "Utakachojifunza",
+    "kind": "element-text",
+    "location": "lms.jsx:16:4264"
+  },
+  {
     "key": "ui.41fe16051c6d3c51",
     "text": "Learning objectives will be added by the instructor.",
     "sw": "Malengo ya kujifunza yataongezwa na mkufunzi.",
     "kind": "text"
+  },
+  {
+    "key": "element.dbfe9a166590346b",
+    "text": "Learning objectives will be added by the instructor.",
+    "sw": "Malengo ya kujifunza yataongezwa na mkufunzi.",
+    "kind": "element-text",
+    "location": "lms.jsx:16:4376"
   },
   {
     "key": "ui.3cc5f54023f9d366",
@@ -1944,10 +4865,31 @@
     "kind": "text"
   },
   {
+    "key": "element.9d9050cca7141b57",
+    "text": "Course content",
+    "sw": "Maudhui ya kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:16:4516"
+  },
+  {
     "key": "ui.4697ef322d1be992",
     "text": "sections",
     "sw": "sehemu",
     "kind": "text"
+  },
+  {
+    "key": "element.392dc7171729e292",
+    "text": "sections",
+    "sw": "sehemu",
+    "kind": "element-text",
+    "location": "lms.jsx:16:4587"
+  },
+  {
+    "key": "element.225329c47ba3dc98",
+    "text": "lessons",
+    "sw": "masomo",
+    "kind": "element-text",
+    "location": "lms.jsx:16:4628"
   },
   {
     "key": "ui.4ddb3e96801a1ee2",
@@ -1956,10 +4898,31 @@
     "kind": "text"
   },
   {
+    "key": "element.618f0ad36f91f66c",
+    "text": "completed",
+    "sw": "yamekamilika",
+    "kind": "element-text",
+    "location": "lms.jsx:16:4702"
+  },
+  {
+    "key": "element.159fd9e6f1fb880c",
+    "text": "lessons",
+    "sw": "masomo",
+    "kind": "element-text",
+    "location": "lms.jsx:16:4908"
+  },
+  {
     "key": "ui.ed077f3d8125d60d",
     "text": "Open",
     "sw": "Fungua",
     "kind": "text"
+  },
+  {
+    "key": "element.a9c1e5585dcfa284",
+    "text": "Open",
+    "sw": "Fungua",
+    "kind": "element-text",
+    "location": "lms.jsx:16:5209"
   },
   {
     "key": "ui.546b162bb0bbeb18",
@@ -1968,10 +4931,24 @@
     "kind": "text"
   },
   {
+    "key": "element.bd13b87679c2b789",
+    "text": "Enroll to access",
+    "sw": "Jiunge kufungua",
+    "kind": "element-text",
+    "location": "lms.jsx:16:5269"
+  },
+  {
     "key": "ui.ca6197b26bbebd56",
     "text": "No lessons yet.",
     "sw": "Hakuna masomo bado.",
     "kind": "text"
+  },
+  {
+    "key": "element.8cd378142284b0eb",
+    "text": "No lessons yet.",
+    "sw": "Hakuna masomo bado.",
+    "kind": "element-text",
+    "location": "lms.jsx:16:5367"
   },
   {
     "key": "ui.b276371521945897",
@@ -1980,10 +4957,24 @@
     "kind": "text"
   },
   {
+    "key": "element.8e16abb7624a6fb6",
+    "text": "About this course",
+    "sw": "Kuhusu kozi hii",
+    "kind": "element-text",
+    "location": "lms.jsx:16:5447"
+  },
+  {
     "key": "ui.63729f10b2b06850",
     "text": "Who this course is for",
     "sw": "Kozi hii ni kwa ajili ya nani",
     "kind": "text"
+  },
+  {
+    "key": "element.53e1ff1ab357335d",
+    "text": "Who this course is for",
+    "sw": "Kozi hii ni kwa ajili ya nani",
+    "kind": "element-text",
+    "location": "lms.jsx:16:5568"
   },
   {
     "key": "ui.865514682d0132ab",
@@ -1992,10 +4983,24 @@
     "kind": "text"
   },
   {
+    "key": "element.dbfb9340670aec03",
+    "text": "Prerequisites",
+    "sw": "Mahitaji ya awali",
+    "kind": "element-text",
+    "location": "lms.jsx:16:5705"
+  },
+  {
     "key": "ui.79575cdd56093f95",
     "text": "None listed.",
     "sw": "Hakuna yaliyoorodheshwa.",
     "kind": "text"
+  },
+  {
+    "key": "element.378a838ca89dccb4",
+    "text": "None listed.",
+    "sw": "Hakuna yaliyoorodheshwa.",
+    "kind": "element-text",
+    "location": "lms.jsx:16:5818"
   },
   {
     "key": "ui.2bc338e206f30a27",
@@ -2004,10 +5009,38 @@
     "kind": "text"
   },
   {
+    "key": "element.ce8294e9b55765fe",
+    "text": "Instructor space",
+    "sw": "Eneo la mkufunzi",
+    "kind": "element-text",
+    "location": "lms.jsx:17:406"
+  },
+  {
     "key": "ui.5b107db0bb96df6b",
     "text": "Sign in as a trainer or administrator to manage courses.",
     "sw": "Ingia kama mkufunzi au msimamizi ili kusimamia kozi.",
     "kind": "text"
+  },
+  {
+    "key": "element.42bb3903e36f9f64",
+    "text": "Sign in as a trainer or administrator to manage courses.",
+    "sw": "Ingia kama mkufunzi au msimamizi ili kusimamia kozi.",
+    "kind": "element-text",
+    "location": "lms.jsx:17:462"
+  },
+  {
+    "key": "linkel.d0cfe0c6769039a8",
+    "text": "/login",
+    "sw": "",
+    "kind": "element-link",
+    "location": "lms.jsx:17:618"
+  },
+  {
+    "key": "element.29a37afbac2df705",
+    "text": "Sign in",
+    "sw": "Ingia",
+    "kind": "element-text",
+    "location": "lms.jsx:17:631"
   },
   {
     "key": "ui.4616bf89fddf62dd",
@@ -2016,10 +5049,24 @@
     "kind": "text"
   },
   {
+    "key": "element.4b391febf3b6bc68",
+    "text": "INSTRUCTOR SPACE",
+    "sw": "ENEO LA MKUFUNZI",
+    "kind": "element-text",
+    "location": "lms.jsx:17:741"
+  },
+  {
     "key": "ui.468ca7cb003b0c76",
     "text": "Your courses.",
     "sw": "Kozi zako.",
     "kind": "text"
+  },
+  {
+    "key": "element.7cffcfebcd4297dc",
+    "text": "Your courses.",
+    "sw": "Kozi zako.",
+    "kind": "element-text",
+    "location": "lms.jsx:17:823"
   },
   {
     "key": "ui.6cd90517532f7ad9",
@@ -2028,10 +5075,24 @@
     "kind": "text"
   },
   {
+    "key": "element.37700b6430a68825",
+    "text": "Create a course, organise the curriculum, and submit it for administrator review.",
+    "sw": "Unda kozi, panga masomo na iwasilishe kwa msimamizi kuikagua.",
+    "kind": "element-text",
+    "location": "lms.jsx:17:870"
+  },
+  {
     "key": "ui.694d602011b6a44e",
     "text": "Course title",
     "sw": "Jina la kozi",
     "kind": "text"
+  },
+  {
+    "key": "element.4301b2cc995320bd",
+    "text": "Course title",
+    "sw": "Jina la kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:17:1264"
   },
   {
     "key": "ui.ec2b8976fd100c7c",
@@ -2040,10 +5101,24 @@
     "kind": "text"
   },
   {
+    "key": "element.422e49f64e9c6b74",
+    "text": "New course title",
+    "sw": "Jina la kozi mpya",
+    "kind": "element-text",
+    "location": "lms.jsx:17:1418"
+  },
+  {
     "key": "ui.9ba34828c676f0df",
     "text": "Create course",
     "sw": "Unda kozi",
     "kind": "text"
+  },
+  {
+    "key": "element.292eafacd674c13b",
+    "text": "Create course",
+    "sw": "Unda kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:17:1477"
   },
   {
     "key": "ui.099c00305a89a2c6",
@@ -2052,10 +5127,24 @@
     "kind": "text"
   },
   {
+    "key": "element.a2c218287ccb48d0",
+    "text": "No courses yet. Create your first draft above.",
+    "sw": "Hakuna kozi bado. Anza kuunda hapo juu.",
+    "kind": "element-text",
+    "location": "lms.jsx:17:1846"
+  },
+  {
     "key": "ui.d390f94da30a8352",
     "text": "Loading lesson…",
     "sw": "Inapakia somo…",
     "kind": "text"
+  },
+  {
+    "key": "element.dee3f8af0bdfe927",
+    "text": "Loading lesson…",
+    "sw": "Inapakia somo…",
+    "kind": "element-text",
+    "location": "lms.jsx:19:522"
   },
   {
     "key": "ui.1d9271e22cc558c8",
@@ -2064,10 +5153,24 @@
     "kind": "text"
   },
   {
+    "key": "element.a696dca730657b1a",
+    "text": "Saved. Review the machine translation before publication.",
+    "sw": "Limehifadhiwa. Kagua tafsiri ya mashine kabla ya kuchapisha.",
+    "kind": "element-text",
+    "location": "lms.jsx:19:1265"
+  },
+  {
     "key": "ui.ed451f55639eabf8",
     "text": "Lesson saved.",
     "sw": "Somo limehifadhiwa.",
     "kind": "text"
+  },
+  {
+    "key": "element.fd30e539f7570252",
+    "text": "Lesson saved.",
+    "sw": "Somo limehifadhiwa.",
+    "kind": "element-text",
+    "location": "lms.jsx:19:1397"
   },
   {
     "key": "ui.214d093ade5a8063",
@@ -2076,10 +5179,24 @@
     "kind": "text"
   },
   {
+    "key": "element.bef8c7b37bd275bd",
+    "text": "Lesson title",
+    "sw": "Jina la somo",
+    "kind": "element-text",
+    "location": "lms.jsx:19:1513"
+  },
+  {
     "key": "ui.52d2920c9b3a36cb",
     "text": "Lesson title in Kiswahili (optional)",
     "sw": "Jina la somo kwa Kiswahili (si lazima)",
     "kind": "text"
+  },
+  {
+    "key": "element.5daf081fc8e5961d",
+    "text": "Lesson title in Kiswahili (optional)",
+    "sw": "Jina la somo kwa Kiswahili (si lazima)",
+    "kind": "element-text",
+    "location": "lms.jsx:19:1660"
   },
   {
     "key": "ui.a7d20b10a3d70678",
@@ -2088,10 +5205,24 @@
     "kind": "text"
   },
   {
+    "key": "element.d208c9eb295630db",
+    "text": "Article or lesson notes",
+    "sw": "Makala au maelezo ya somo",
+    "kind": "element-text",
+    "location": "lms.jsx:19:1844"
+  },
+  {
     "key": "ui.79867a8b7c2ef25a",
     "text": "Lesson notes in Kiswahili (optional)",
     "sw": "Maelezo ya somo kwa Kiswahili (si lazima)",
     "kind": "text"
+  },
+  {
+    "key": "element.6fdff35dd7c3bb70",
+    "text": "Lesson notes in Kiswahili (optional)",
+    "sw": "Maelezo ya somo kwa Kiswahili (si lazima)",
+    "kind": "element-text",
+    "location": "lms.jsx:19:2002"
   },
   {
     "key": "ui.3f55cf587b7bda1f",
@@ -2100,10 +5231,24 @@
     "kind": "text"
   },
   {
+    "key": "element.301b5c07443aec59",
+    "text": "Select an uploaded video",
+    "sw": "Chagua video iliyopakiwa",
+    "kind": "element-text",
+    "location": "lms.jsx:19:2199"
+  },
+  {
     "key": "ui.fec62a149ab6d13d",
     "text": "No video",
     "sw": "Hakuna video",
     "kind": "text"
+  },
+  {
+    "key": "element.48a6f5a9535e73bb",
+    "text": "No video",
+    "sw": "Hakuna video",
+    "kind": "element-text",
+    "location": "lms.jsx:19:2387"
   },
   {
     "key": "ui.7977a285a9daf541",
@@ -2112,10 +5257,24 @@
     "kind": "text"
   },
   {
+    "key": "element.fc5bcc3a1589e48e",
+    "text": "Existing video",
+    "sw": "Video iliyopo",
+    "kind": "element-text",
+    "location": "lms.jsx:19:2507"
+  },
+  {
     "key": "ui.d710f1e229a75bd0",
     "text": "Select an uploaded resource",
     "sw": "Chagua nyenzo iliyopakiwa",
     "kind": "text"
+  },
+  {
+    "key": "element.b7741b17eee7de8d",
+    "text": "Select an uploaded resource",
+    "sw": "Chagua nyenzo iliyopakiwa",
+    "kind": "element-text",
+    "location": "lms.jsx:19:2704"
   },
   {
     "key": "ui.d2ba721e1c5c931b",
@@ -2124,10 +5283,24 @@
     "kind": "text"
   },
   {
+    "key": "element.7b0ee053d055702d",
+    "text": "No resource",
+    "sw": "Hakuna nyenzo",
+    "kind": "element-text",
+    "location": "lms.jsx:19:2902"
+  },
+  {
     "key": "ui.cb605de6ee9dd6fc",
     "text": "Existing resource",
     "sw": "Nyenzo iliyopo",
     "kind": "text"
+  },
+  {
+    "key": "element.d38c79641a1b4a96",
+    "text": "Existing resource",
+    "sw": "Nyenzo iliyopo",
+    "kind": "element-text",
+    "location": "lms.jsx:19:3035"
   },
   {
     "key": "ui.95ff7450116cc419",
@@ -2136,10 +5309,24 @@
     "kind": "text"
   },
   {
+    "key": "element.1078af4b4ff7e96d",
+    "text": "MP4 video (up to 100 MB by default)",
+    "sw": "Video ya MP4 (hadi MB 100 kwa chaguo-msingi)",
+    "kind": "element-text",
+    "location": "lms.jsx:19:3239"
+  },
+  {
     "key": "ui.d458b11391060f95",
     "text": "A video is already attached.",
     "sw": "Video tayari imeambatishwa.",
     "kind": "text"
+  },
+  {
+    "key": "element.5ef86432fd1cdb25",
+    "text": "A video is already attached.",
+    "sw": "Video tayari imeambatishwa.",
+    "kind": "element-text",
+    "location": "lms.jsx:19:3434"
   },
   {
     "key": "ui.9555319e3bf60306",
@@ -2148,10 +5335,24 @@
     "kind": "text"
   },
   {
+    "key": "element.aa348e25b6274144",
+    "text": "Downloadable PDF or image (up to 5 MB)",
+    "sw": "PDF au picha ya kupakua (hadi MB 5)",
+    "kind": "element-text",
+    "location": "lms.jsx:19:3531"
+  },
+  {
     "key": "ui.fc23b21879d8554d",
     "text": "A resource is already attached.",
     "sw": "Nyenzo tayari imeambatishwa.",
     "kind": "text"
+  },
+  {
+    "key": "element.85094d1a7ab2e8b8",
+    "text": "A resource is already attached.",
+    "sw": "Nyenzo tayari imeambatishwa.",
+    "kind": "element-text",
+    "location": "lms.jsx:19:3750"
   },
   {
     "key": "ui.80a773be891c3e64",
@@ -2160,10 +5361,31 @@
     "kind": "text"
   },
   {
+    "key": "element.d660a91f885595a5",
+    "text": "Review the Kiswahili translation before submitting the course.",
+    "sw": "Kagua tafsiri ya Kiswahili kabla ya kuwasilisha kozi.",
+    "kind": "element-text",
+    "location": "lms.jsx:19:3926"
+  },
+  {
+    "key": "element.e7842b815fa5ac16",
+    "text": "I have reviewed the Kiswahili translation.",
+    "sw": "Nimekagua tafsiri ya Kiswahili.",
+    "kind": "element-text",
+    "location": "lms.jsx:19:4148"
+  },
+  {
     "key": "ui.8b898ca34ce71371",
     "text": "Uploading",
     "sw": "Inapakia",
     "kind": "text"
+  },
+  {
+    "key": "element.60da2de691625f61",
+    "text": "Uploading",
+    "sw": "Inapakia",
+    "kind": "element-text",
+    "location": "lms.jsx:19:4270"
   },
   {
     "key": "ui.23e39291d6135814",
@@ -2172,10 +5394,24 @@
     "kind": "text"
   },
   {
+    "key": "element.c33de6cf209b8509",
+    "text": "Saving…",
+    "sw": "Inahifadhi…",
+    "kind": "element-text",
+    "location": "lms.jsx:19:4391"
+  },
+  {
     "key": "ui.20c6fd9902c50260",
     "text": "Save lesson",
     "sw": "Hifadhi somo",
     "kind": "text"
+  },
+  {
+    "key": "element.743771938ef7d41e",
+    "text": "Save lesson",
+    "sw": "Hifadhi somo",
+    "kind": "element-text",
+    "location": "lms.jsx:19:4424"
   },
   {
     "key": "ui.57764c9b86953e99",
@@ -2184,10 +5420,38 @@
     "kind": "text"
   },
   {
+    "key": "element.d9c35a1dc274dafb",
+    "text": "Please sign in.",
+    "sw": "Tafadhali ingia.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:394"
+  },
+  {
+    "key": "linkel.c5e9d95b0e68aadf",
+    "text": "/login",
+    "sw": "",
+    "kind": "element-link",
+    "location": "lms.jsx:20:450"
+  },
+  {
+    "key": "element.2d92ae4873e0435f",
+    "text": "Sign in",
+    "sw": "Ingia",
+    "kind": "element-text",
+    "location": "lms.jsx:20:463"
+  },
+  {
     "key": "ui.ba3bbbe10d8bef66",
     "text": "Loading…",
     "sw": "Inapakia…",
     "kind": "text"
+  },
+  {
+    "key": "element.ff79b40d330858fc",
+    "text": "Loading…",
+    "sw": "Inapakia…",
+    "kind": "element-text",
+    "location": "lms.jsx:20:568"
   },
   {
     "key": "ui.a3f7a2bbb9cf8dc9",
@@ -2196,10 +5460,31 @@
     "kind": "text"
   },
   {
+    "key": "element.46fdb166501fc7db",
+    "text": "You cannot manage this course.",
+    "sw": "Huwezi kusimamia kozi hii.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:702"
+  },
+  {
     "key": "ui.a19a580be96d4e77",
     "text": "Course status updated.",
     "sw": "Hali ya kozi imesasishwa.",
     "kind": "text"
+  },
+  {
+    "key": "element.78f3decbdc336342",
+    "text": "Course status updated.",
+    "sw": "Hali ya kozi imesasishwa.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:953"
+  },
+  {
+    "key": "linkel.908a6a1cd43e5b63",
+    "text": "/instructor",
+    "sw": "",
+    "kind": "element-link",
+    "location": "lms.jsx:20:1126"
   },
   {
     "key": "ui.e9c7e668a6d5409a",
@@ -2208,10 +5493,38 @@
     "kind": "text"
   },
   {
+    "key": "element.3cd465b58aa84715",
+    "text": "Instructor courses",
+    "sw": "Kozi za mkufunzi",
+    "kind": "element-text",
+    "location": "lms.jsx:20:1146"
+  },
+  {
     "key": "ui.ac16dbe38536cad8",
     "text": "COURSE BUILDER",
     "sw": "KUUNDA KOZI",
     "kind": "text"
+  },
+  {
+    "key": "element.58e76f41fcb3da4d",
+    "text": "COURSE BUILDER",
+    "sw": "KUUNDA KOZI",
+    "kind": "element-text",
+    "location": "lms.jsx:20:1272"
+  },
+  {
+    "key": "element.c8def6e185c7caf5",
+    "text": "Status",
+    "sw": "Hali",
+    "kind": "element-text",
+    "location": "lms.jsx:20:1340"
+  },
+  {
+    "key": "element.82996e9f4b243c18",
+    "text": "Submit for review",
+    "sw": "Wasilisha kwa ukaguzi",
+    "kind": "element-text",
+    "location": "lms.jsx:20:1527"
   },
   {
     "key": "ui.12e2352c79f6a630",
@@ -2220,10 +5533,24 @@
     "kind": "text"
   },
   {
+    "key": "element.1a2f062df417e922",
+    "text": "Approve and publish",
+    "sw": "Idhinisha na uchapishe",
+    "kind": "element-text",
+    "location": "lms.jsx:20:1662"
+  },
+  {
     "key": "ui.9752be688eec3462",
     "text": "Return to draft",
     "sw": "Rudisha kwenye rasimu",
     "kind": "text"
+  },
+  {
+    "key": "element.5f4da7e42ef5638e",
+    "text": "Return to draft",
+    "sw": "Rudisha kwenye rasimu",
+    "kind": "element-text",
+    "location": "lms.jsx:20:1803"
   },
   {
     "key": "ui.29bc7d00ab8833e7",
@@ -2232,10 +5559,24 @@
     "kind": "text"
   },
   {
+    "key": "element.7308f59012e15f55",
+    "text": "Preview course",
+    "sw": "Angalia kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:20:1914"
+  },
+  {
     "key": "ui.6136115718cbed13",
     "text": "This course is locked while in review or published. Return it to draft to make changes.",
     "sw": "Kozi imefungwa wakati wa ukaguzi au ikiwa imechapishwa. Irudishe kwenye rasimu kufanya mabadiliko.",
     "kind": "text"
+  },
+  {
+    "key": "element.e6e83b0d52f169ad",
+    "text": "This course is locked while in review or published. Return it to draft to make changes.",
+    "sw": "Kozi imefungwa wakati wa ukaguzi au ikiwa imechapishwa. Irudishe kwenye rasimu kufanya mabadiliko.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:2053"
   },
   {
     "key": "ui.c33fc356984eb13d",
@@ -2244,10 +5585,24 @@
     "kind": "text"
   },
   {
+    "key": "element.090f6d0155c9d8da",
+    "text": "Course details",
+    "sw": "Maelezo ya kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:20:2333"
+  },
+  {
     "key": "ui.ed6c2e7e04d3cf17",
     "text": "Curriculum",
     "sw": "Mtaala",
     "kind": "text"
+  },
+  {
+    "key": "element.db7ce982c27e50fc",
+    "text": "Curriculum",
+    "sw": "Mtaala",
+    "kind": "element-text",
+    "location": "lms.jsx:20:2414"
   },
   {
     "key": "ui.a713d3656284c1cf",
@@ -2256,10 +5611,24 @@
     "kind": "text"
   },
   {
+    "key": "element.3f7f78d82e564a3b",
+    "text": "Review & publish",
+    "sw": "Kagua na uchapishe",
+    "kind": "element-text",
+    "location": "lms.jsx:20:2479"
+  },
+  {
     "key": "ui.5e26b03c51d58214",
     "text": "COURSE LANDING PAGE",
     "sw": "UKURASA WA KOZI",
     "kind": "text"
+  },
+  {
+    "key": "element.0e3a9856e977ccf2",
+    "text": "COURSE LANDING PAGE",
+    "sw": "UKURASA WA KOZI",
+    "kind": "element-text",
+    "location": "lms.jsx:20:2634"
   },
   {
     "key": "ui.3bb07e5218b77bb6",
@@ -2268,10 +5637,24 @@
     "kind": "text"
   },
   {
+    "key": "element.5402e08c8c3706cd",
+    "text": "Tell learners about your course.",
+    "sw": "Waeleze wanafunzi kuhusu kozi yako.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:2695"
+  },
+  {
     "key": "ui.0a3522bd919463ef",
     "text": "If configured, missing Kiswahili translations are generated when you save and must be reviewed. Public draft text is sent to the configured translation provider; do not include confidential information.",
     "sw": "Ikiwa imewekwa, tafsiri za Kiswahili zilizokosekana hutengenezwa unapohifadhi na lazima zikaguliwe. Maandishi ya rasimu hutumwa kwa mtoa huduma wa tafsiri; usiweke taarifa za siri.",
     "kind": "text"
+  },
+  {
+    "key": "element.d20facd70d45a065",
+    "text": "If configured, missing Kiswahili translations are generated when you save and must be reviewed. Public draft text is sent to the configured translation provider; do not include confidential information.",
+    "sw": "Ikiwa imewekwa, tafsiri za Kiswahili zilizokosekana hutengenezwa unapohifadhi na lazima zikaguliwe. Maandishi ya rasimu hutumwa kwa mtoa huduma wa tafsiri; usiweke taarifa za siri.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:2786"
   },
   {
     "key": "ui.255ea2641aa94100",
@@ -2280,10 +5663,38 @@
     "kind": "text"
   },
   {
+    "key": "element.c4fad353c728fa04",
+    "text": "Saved. Review the machine translation before submitting.",
+    "sw": "Imehifadhiwa. Kagua tafsiri ya mashine kabla ya kuwasilisha.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:3641"
+  },
+  {
     "key": "ui.f9a8dfd2db1d9044",
     "text": "Course details saved.",
     "sw": "Maelezo ya kozi yamehifadhiwa.",
     "kind": "text"
+  },
+  {
+    "key": "element.bc79b7d84a6869eb",
+    "text": "Course details saved.",
+    "sw": "Maelezo ya kozi yamehifadhiwa.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:3772"
+  },
+  {
+    "key": "element.5d41a399c889f4ed",
+    "text": "Course title",
+    "sw": "Jina la kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:20:3936"
+  },
+  {
+    "key": "element.7a160dcce64c9630",
+    "text": "Title in Kiswahili (optional)",
+    "sw": "Jina kwa Kiswahili (si lazima)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:4058"
   },
   {
     "key": "ui.383cd6c0b871980d",
@@ -2292,10 +5703,38 @@
     "kind": "text"
   },
   {
+    "key": "element.0fcd220167ec5706",
+    "text": "Subtitle",
+    "sw": "Kichwa kidogo",
+    "kind": "element-text",
+    "location": "lms.jsx:20:4198"
+  },
+  {
     "key": "ui.1e59fcbc487f5872",
     "text": "Subtitle in Kiswahili (optional)",
     "sw": "Kichwa kidogo kwa Kiswahili (si lazima)",
     "kind": "text"
+  },
+  {
+    "key": "element.a89de0f368ac4463",
+    "text": "Subtitle in Kiswahili (optional)",
+    "sw": "Kichwa kidogo kwa Kiswahili (si lazima)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:4300"
+  },
+  {
+    "key": "element.5e32dd8df6f31447",
+    "text": "Description",
+    "sw": "Maelezo",
+    "kind": "element-text",
+    "location": "lms.jsx:20:4458"
+  },
+  {
+    "key": "element.d5975bddb897a44e",
+    "text": "Description in Kiswahili (optional)",
+    "sw": "Maelezo kwa Kiswahili (si lazima)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:4575"
   },
   {
     "key": "ui.7648d2c15d607044",
@@ -2304,10 +5743,24 @@
     "kind": "text"
   },
   {
+    "key": "element.5c21ea2aa7cf796a",
+    "text": "What learners will learn (one per line)",
+    "sw": "Wanafunzi watajifunza nini (kila lengo mstari mmoja)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:4748"
+  },
+  {
     "key": "ui.13686d655cc412f2",
     "text": "Learning objectives in Kiswahili (optional)",
     "sw": "Malengo kwa Kiswahili (si lazima)",
     "kind": "text"
+  },
+  {
+    "key": "element.078966a3cc1d7e04",
+    "text": "Learning objectives in Kiswahili (optional)",
+    "sw": "Malengo kwa Kiswahili (si lazima)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:4936"
   },
   {
     "key": "ui.f04d8c5ee06341dd",
@@ -2316,10 +5769,31 @@
     "kind": "text"
   },
   {
+    "key": "element.a90a24b0130f070b",
+    "text": "Who is this course for?",
+    "sw": "Kozi hii ni kwa ajili ya nani?",
+    "kind": "element-text",
+    "location": "lms.jsx:20:5106"
+  },
+  {
     "key": "ui.aa9ed9e263576964",
     "text": "Intended learners in Kiswahili (optional)",
     "sw": "Walengwa kwa Kiswahili (si lazima)",
     "kind": "text"
+  },
+  {
+    "key": "element.2ddf63beb21489bf",
+    "text": "Intended learners in Kiswahili (optional)",
+    "sw": "Walengwa kwa Kiswahili (si lazima)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:5243"
+  },
+  {
+    "key": "element.804d68b746b90971",
+    "text": "Prerequisites",
+    "sw": "Mahitaji ya awali",
+    "kind": "element-text",
+    "location": "lms.jsx:20:5408"
   },
   {
     "key": "ui.6edc5eb21609be6a",
@@ -2328,10 +5802,31 @@
     "kind": "text"
   },
   {
+    "key": "element.84c209fe34549dcb",
+    "text": "Prerequisites in Kiswahili (optional)",
+    "sw": "Mahitaji ya awali kwa Kiswahili (si lazima)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:5532"
+  },
+  {
+    "key": "element.192c9ab7c3b6e9c2",
+    "text": "Category",
+    "sw": "Aina",
+    "kind": "element-text",
+    "location": "lms.jsx:20:5712"
+  },
+  {
     "key": "ui.8dcb6bfb1f063531",
     "text": "One-time price in TZS (0 disables)",
     "sw": "Bei ya mara moja kwa TZS (0 kuzima)",
     "kind": "text"
+  },
+  {
+    "key": "element.4c819b7277c72746",
+    "text": "One-time price in TZS (0 disables)",
+    "sw": "Bei ya mara moja kwa TZS (0 kuzima)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:5832"
   },
   {
     "key": "ui.20dac5a3fd5f6b72",
@@ -2340,10 +5835,45 @@
     "kind": "text"
   },
   {
+    "key": "element.3d371e5e04179347",
+    "text": "30-day subscription price in TZS (0 disables)",
+    "sw": "Bei ya usajili wa siku 30 kwa TZS (0 kuzima)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6041"
+  },
+  {
     "key": "ui.6006ce7db89ba823",
     "text": "Both prices at zero make this course free. Subscriptions are paid again manually after expiry.",
     "sw": "Bei zote zikiwa sifuri, kozi ni bure. Usajili hulipiwa tena mwenyewe baada ya muda kuisha.",
     "kind": "text"
+  },
+  {
+    "key": "element.3ecf8672ae7362ea",
+    "text": "Both prices at zero make this course free. Subscriptions are paid again manually after expiry.",
+    "sw": "Bei zote zikiwa sifuri, kozi ni bure. Usajili hulipiwa tena mwenyewe baada ya muda kuisha.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6280"
+  },
+  {
+    "key": "element.f803dfc248024289",
+    "text": "Language",
+    "sw": "Lugha",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6518"
+  },
+  {
+    "key": "element.554f53a45616cb5a",
+    "text": "English",
+    "sw": "",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6604"
+  },
+  {
+    "key": "element.343f0b8f66a6e276",
+    "text": "Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6628"
   },
   {
     "key": "ui.1709305c9fa966d1",
@@ -2352,10 +5882,24 @@
     "kind": "text"
   },
   {
+    "key": "element.334ecbe10bc91714",
+    "text": "Level",
+    "sw": "Kiwango",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6671"
+  },
+  {
     "key": "ui.c865ebb3052c863b",
     "text": "Beginner",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.3f74050001a59481",
+    "text": "Beginner",
+    "sw": "",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6750"
   },
   {
     "key": "ui.3b1cfa63d7d9c2bc",
@@ -2364,10 +5908,38 @@
     "kind": "text"
   },
   {
+    "key": "element.8ac7876024dc5c89",
+    "text": "Intermediate",
+    "sw": "",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6775"
+  },
+  {
     "key": "ui.9f088dbebd6c3c70",
     "text": "Advanced",
     "sw": "",
     "kind": "text"
+  },
+  {
+    "key": "element.d31d208a99ecea85",
+    "text": "Advanced",
+    "sw": "",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6804"
+  },
+  {
+    "key": "element.ceba6e92edd71107",
+    "text": "Review the Kiswahili translation before submitting the course.",
+    "sw": "Kagua tafsiri ya Kiswahili kabla ya kuwasilisha kozi.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:6927"
+  },
+  {
+    "key": "element.805d4b69450f3ca8",
+    "text": "I have reviewed the Kiswahili translation.",
+    "sw": "Nimekagua tafsiri ya Kiswahili.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:7123"
   },
   {
     "key": "ui.63d44c245b8647cd",
@@ -2376,10 +5948,24 @@
     "kind": "text"
   },
   {
+    "key": "element.c1691f00378b227b",
+    "text": "Save course details",
+    "sw": "Hifadhi maelezo ya kozi",
+    "kind": "element-text",
+    "location": "lms.jsx:20:7228"
+  },
+  {
     "key": "ui.7a92685305c4325b",
     "text": "CURRICULUM",
     "sw": "MTAALA",
     "kind": "text"
+  },
+  {
+    "key": "element.208d289c31bb9f2a",
+    "text": "CURRICULUM",
+    "sw": "MTAALA",
+    "kind": "element-text",
+    "location": "lms.jsx:20:7408"
   },
   {
     "key": "ui.8ad6c9bf7fa6c0b7",
@@ -2388,10 +5974,24 @@
     "kind": "text"
   },
   {
+    "key": "element.b38721039ff23afa",
+    "text": "Build your curriculum.",
+    "sw": "Panga mtaala wako.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:7451"
+  },
+  {
     "key": "ui.5cdd412dd3c82700",
     "text": "Organise lessons into sections. Add an article, an MP4 video and an optional resource to each lesson.",
     "sw": "Panga masomo katika sehemu. Ongeza makala, video ya MP4 na nyenzo ya ziada kwa kila somo.",
     "kind": "text"
+  },
+  {
+    "key": "element.48e1737bd7bb344f",
+    "text": "Organise lessons into sections. Add an article, an MP4 video and an optional resource to each lesson.",
+    "sw": "Panga masomo katika sehemu. Ongeza makala, video ya MP4 na nyenzo ya ziada kwa kila somo.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:7515"
   },
   {
     "key": "ui.dfca5da56b8cdb62",
@@ -2400,10 +6000,37 @@
     "kind": "text"
   },
   {
+    "key": "element.a6367b91b163686f",
+    "text": "Section",
+    "sw": "Sehemu",
+    "kind": "element-text",
+    "location": "lms.jsx:20:7881"
+  },
+  {
     "key": "ui.880b9e1a0b231932",
     "text": "Edit section title",
     "sw": "Hariri jina la sehemu",
     "kind": "text"
+  },
+  {
+    "key": "element.523a7e072f59c928",
+    "text": "Edit section title",
+    "sw": "Hariri jina la sehemu",
+    "kind": "element-text",
+    "location": "lms.jsx:20:7962"
+  },
+  {
+    "key": "ui.14288a7d197568fb",
+    "text": "Review the machine translation before submitting.",
+    "sw": "Kagua tafsiri ya mashine kabla ya kuwasilisha.",
+    "kind": "text"
+  },
+  {
+    "key": "element.914c263de23ede80",
+    "text": "Review the machine translation before submitting.",
+    "sw": "Kagua tafsiri ya mashine kabla ya kuwasilisha.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:8403"
   },
   {
     "key": "ui.741d8337a027a012",
@@ -2412,10 +6039,24 @@
     "kind": "text"
   },
   {
+    "key": "element.8053b4b444ce0f63",
+    "text": "Section saved.",
+    "sw": "Sehemu imehifadhiwa.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:8513"
+  },
+  {
     "key": "ui.13666ca7642bf869",
     "text": "Section title",
     "sw": "Jina la sehemu",
     "kind": "text"
+  },
+  {
+    "key": "element.c2eb2ce59d00002b",
+    "text": "Section title",
+    "sw": "Jina la sehemu",
+    "kind": "element-text",
+    "location": "lms.jsx:20:8610"
   },
   {
     "key": "ui.177e553132d9c8b8",
@@ -2424,10 +6065,57 @@
     "kind": "text"
   },
   {
+    "key": "element.6756e4dc3d575b9d",
+    "text": "Section title in Kiswahili (optional)",
+    "sw": "Jina la sehemu kwa Kiswahili (si lazima)",
+    "kind": "element-text",
+    "location": "lms.jsx:20:8735"
+  },
+  {
+    "key": "ui.460b4fb63755898f",
+    "text": "Review the Kiswahili section title before submitting.",
+    "sw": "Kagua jina la sehemu kwa Kiswahili kabla ya kuwasilisha.",
+    "kind": "text"
+  },
+  {
+    "key": "element.a4756c9644785b60",
+    "text": "Review the Kiswahili section title before submitting.",
+    "sw": "Kagua jina la sehemu kwa Kiswahili kabla ya kuwasilisha.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:8972"
+  },
+  {
+    "key": "ui.8cd83f04bfbd4b2e",
+    "text": "I have reviewed this translation.",
+    "sw": "Nimekagua tafsiri hii.",
+    "kind": "text"
+  },
+  {
+    "key": "element.3ff69d06f2cf59d4",
+    "text": "I have reviewed this translation.",
+    "sw": "Nimekagua tafsiri hii.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:9162"
+  },
+  {
     "key": "ui.5087cbb639b29b85",
     "text": "Save section",
     "sw": "Hifadhi sehemu",
     "kind": "text"
+  },
+  {
+    "key": "element.57f5b7870710161a",
+    "text": "Save section",
+    "sw": "Hifadhi sehemu",
+    "kind": "element-text",
+    "location": "lms.jsx:20:9276"
+  },
+  {
+    "key": "element.b82ebbe65f6d8480",
+    "text": "Close",
+    "sw": "Funga",
+    "kind": "element-text",
+    "location": "lms.jsx:20:9562"
   },
   {
     "key": "ui.5232fce534a0bdee",
@@ -2436,10 +6124,24 @@
     "kind": "text"
   },
   {
+    "key": "element.4669daed8bb72d61",
+    "text": "Edit lesson",
+    "sw": "Hariri somo",
+    "kind": "element-text",
+    "location": "lms.jsx:20:9587"
+  },
+  {
     "key": "ui.114bf5540e84531f",
     "text": "New lesson title",
     "sw": "Jina la somo jipya",
     "kind": "text"
+  },
+  {
+    "key": "element.6c7cefd80b8d60cf",
+    "text": "New lesson title",
+    "sw": "Jina la somo jipya",
+    "kind": "element-text",
+    "location": "lms.jsx:20:10307"
   },
   {
     "key": "ui.6e2b26d9de4033b9",
@@ -2448,10 +6150,31 @@
     "kind": "text"
   },
   {
+    "key": "element.924a9af81bf58a6f",
+    "text": "Lesson",
+    "sw": "Somo",
+    "kind": "element-text",
+    "location": "lms.jsx:20:10396"
+  },
+  {
     "key": "ui.a51df7fd94b40032",
     "text": "New section title",
     "sw": "Jina la sehemu mpya",
     "kind": "text"
+  },
+  {
+    "key": "element.8e6427be1dc24a45",
+    "text": "New section title",
+    "sw": "Jina la sehemu mpya",
+    "kind": "element-text",
+    "location": "lms.jsx:20:10736"
+  },
+  {
+    "key": "element.b0749a8f5952bd69",
+    "text": "Section",
+    "sw": "Sehemu",
+    "kind": "element-text",
+    "location": "lms.jsx:20:10827"
   },
   {
     "key": "ui.182e499256bea391",
@@ -2460,10 +6183,24 @@
     "kind": "text"
   },
   {
+    "key": "element.df469077f3aa052f",
+    "text": "REVIEW",
+    "sw": "UKAGUZI",
+    "kind": "element-text",
+    "location": "lms.jsx:20:10965"
+  },
+  {
     "key": "ui.bb2d75e8f764920f",
     "text": "Ready to share?",
     "sw": "Uko tayari kushiriki?",
     "kind": "text"
+  },
+  {
+    "key": "element.ee395d10d33b1dcc",
+    "text": "Ready to share?",
+    "sw": "Uko tayari kushiriki?",
+    "kind": "element-text",
+    "location": "lms.jsx:20:11005"
   },
   {
     "key": "ui.5356413a4d4c32b6",
@@ -2472,10 +6209,51 @@
     "kind": "text"
   },
   {
+    "key": "element.f57cb5504b7ac888",
+    "text": "Before review, add a description, learning objectives, intended learners and at least one lesson with an article or video. An administrator must approve the course before learners can enroll.",
+    "sw": "Kabla ya ukaguzi, ongeza maelezo, malengo, walengwa na angalau somo moja lenye makala au video. Msimamizi lazima aidhinishe kozi kabla wanafunzi hawajajiunga.",
+    "kind": "element-text",
+    "location": "lms.jsx:20:11065"
+  },
+  {
+    "key": "element.8422bc5df5688d16",
+    "text": "Submit for review",
+    "sw": "Wasilisha kwa ukaguzi",
+    "kind": "element-text",
+    "location": "lms.jsx:20:11481"
+  },
+  {
     "key": "ui.af4cff2485923430",
     "text": "Lesson quiz",
     "sw": "Jaribio la somo",
     "kind": "text"
+  },
+  {
+    "key": "element.00e969a18c47631a",
+    "text": "Lesson quiz",
+    "sw": "Jaribio la somo",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:9:39"
+  },
+  {
+    "key": "element.4899331e1aa3e7e5",
+    "text": "Review the machine translation before submitting.",
+    "sw": "Kagua tafsiri ya mashine kabla ya kuwasilisha.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:9:720"
+  },
+  {
+    "key": "ui.3d0e40ce90d98cfd",
+    "text": "Question saved.",
+    "sw": "Swali limehifadhiwa.",
+    "kind": "text"
+  },
+  {
+    "key": "element.12f30ba50a08f5e0",
+    "text": "Question saved.",
+    "sw": "Swali limehifadhiwa.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:9:830"
   },
   {
     "key": "ui.d883c207589de107",
@@ -2484,10 +6262,24 @@
     "kind": "text"
   },
   {
+    "key": "element.d5e9128ea8c5c642",
+    "text": "Delete this quiz question?",
+    "sw": "Futa swali hili?",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:9:984"
+  },
+  {
     "key": "ui.1d1979df7a813029",
     "text": "Delete question",
     "sw": "Futa swali",
     "kind": "text"
+  },
+  {
+    "key": "element.4d384a1717e34226",
+    "text": "Delete question",
+    "sw": "Futa swali",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:9:1128"
   },
   {
     "key": "ui.13a0750daa58d75e",
@@ -2496,10 +6288,37 @@
     "kind": "text"
   },
   {
+    "key": "element.051fe922960d18fb",
+    "text": "Submit quiz",
+    "sw": "Wasilisha jaribio",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:10:282"
+  },
+  {
     "key": "ui.4fdfb8b032ccc8cc",
     "text": "Fill options in order without gaps.",
     "sw": "Jaza machaguo kwa mpangilio bila kuruka.",
     "kind": "text"
+  },
+  {
+    "key": "element.58ac22a66129a9c1",
+    "text": "Fill options in order without gaps.",
+    "sw": "Jaza machaguo kwa mpangilio bila kuruka.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:11:206"
+  },
+  {
+    "key": "ui.f133d6ce5800abf3",
+    "text": "Question added. Review the machine translation before submitting.",
+    "sw": "Swali limeongezwa. Kagua tafsiri ya mashine kabla ya kuwasilisha.",
+    "kind": "text"
+  },
+  {
+    "key": "element.224442962d910c72",
+    "text": "Question added. Review the machine translation before submitting.",
+    "sw": "Swali limeongezwa. Kagua tafsiri ya mashine kabla ya kuwasilisha.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:11:489"
   },
   {
     "key": "ui.51bab8b62cd87e3d",
@@ -2508,10 +6327,24 @@
     "kind": "text"
   },
   {
+    "key": "element.d1dd3c46d3f6ca3c",
+    "text": "Question added.",
+    "sw": "Swali limeongezwa.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:11:634"
+  },
+  {
     "key": "ui.289aff12b04274cb",
     "text": "Question",
     "sw": "Swali",
     "kind": "text"
+  },
+  {
+    "key": "element.6830df67de6638bb",
+    "text": "Question",
+    "sw": "Swali",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:11:730"
   },
   {
     "key": "ui.45aaacba7ea1a668",
@@ -2520,10 +6353,24 @@
     "kind": "text"
   },
   {
+    "key": "element.82da2c5a3bbe35b5",
+    "text": "Option",
+    "sw": "Chaguo",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:11:886"
+  },
+  {
     "key": "ui.9de52383f06e4a52",
     "text": "Correct option",
     "sw": "Jibu sahihi",
     "kind": "text"
+  },
+  {
+    "key": "element.37ad994585469133",
+    "text": "Correct option",
+    "sw": "Jibu sahihi",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:11:1034"
   },
   {
     "key": "ui.f9496b764efa5ff2",
@@ -2532,10 +6379,123 @@
     "kind": "text"
   },
   {
+    "key": "element.8cdf1dffbbe46f64",
+    "text": "Add question",
+    "sw": "Ongeza swali",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:11:1273"
+  },
+  {
     "key": "ui.54be91bfc17733f4",
     "text": "Fill options in order; at least two are required.",
     "sw": "Jaza machaguo kwa mpangilio; angalau mawili yanahitajika.",
     "kind": "text"
+  },
+  {
+    "key": "element.891f6eabf338f6d4",
+    "text": "Fill options in order; at least two are required.",
+    "sw": "Jaza machaguo kwa mpangilio; angalau mawili yanahitajika.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:11:1329"
+  },
+  {
+    "key": "ui.59d2f487a0bce2a7",
+    "text": "Edit question and translation",
+    "sw": "Hariri swali na tafsiri",
+    "kind": "text"
+  },
+  {
+    "key": "element.cfddfd2158385373",
+    "text": "Edit question and translation",
+    "sw": "Hariri swali na tafsiri",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:15:27"
+  },
+  {
+    "key": "element.2ed0d9f57c144935",
+    "text": "Question",
+    "sw": "Swali",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:15:534"
+  },
+  {
+    "key": "ui.b7d06fd97448769c",
+    "text": "Question in Kiswahili",
+    "sw": "Swali kwa Kiswahili",
+    "kind": "text"
+  },
+  {
+    "key": "element.39d5434d7b80a98a",
+    "text": "Question in Kiswahili",
+    "sw": "Swali kwa Kiswahili",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:15:637"
+  },
+  {
+    "key": "element.b324ff4c7928837b",
+    "text": "Option",
+    "sw": "Chaguo",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:15:825"
+  },
+  {
+    "key": "ui.7a8d93a4352a5907",
+    "text": "Option in Kiswahili",
+    "sw": "Chaguo kwa Kiswahili",
+    "kind": "text"
+  },
+  {
+    "key": "element.dfa67202d3b98c8a",
+    "text": "Option in Kiswahili",
+    "sw": "Chaguo kwa Kiswahili",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:15:926"
+  },
+  {
+    "key": "element.e46f0e03a43815e3",
+    "text": "Correct option",
+    "sw": "Jibu sahihi",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:15:1076"
+  },
+  {
+    "key": "ui.3fba360ccdb22303",
+    "text": "Review the question and every translated option before submitting the course.",
+    "sw": "Kagua swali na machaguo yote yaliyotafsiriwa kabla ya kuwasilisha kozi.",
+    "kind": "text"
+  },
+  {
+    "key": "element.96959f3ef3b2125b",
+    "text": "Review the question and every translated option before submitting the course.",
+    "sw": "Kagua swali na machaguo yote yaliyotafsiriwa kabla ya kuwasilisha kozi.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:15:1334"
+  },
+  {
+    "key": "ui.0bca35a4473c961c",
+    "text": "I have reviewed the translation and correct answer.",
+    "sw": "Nimekagua tafsiri na jibu sahihi.",
+    "kind": "text"
+  },
+  {
+    "key": "element.c4dbe268a3b8a565",
+    "text": "I have reviewed the translation and correct answer.",
+    "sw": "Nimekagua tafsiri na jibu sahihi.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:15:1551"
+  },
+  {
+    "key": "ui.7f94c0ba49b27614",
+    "text": "Save question",
+    "sw": "Hifadhi swali",
+    "kind": "text"
+  },
+  {
+    "key": "element.24cee7b0f1942651",
+    "text": "Save question",
+    "sw": "Hifadhi swali",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:15:1694"
   },
   {
     "key": "ui.96ec180164a67456",
@@ -2544,10 +6504,24 @@
     "kind": "text"
   },
   {
+    "key": "element.4ec7c0a735539bec",
+    "text": "Video captions",
+    "sw": "Manukuu ya video",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:290"
+  },
+  {
     "key": "ui.717b8837fdfa9363",
     "text": "Upload a WebVTT (.vtt) file for English or Kiswahili, up to 100 KB. Captions are not generated automatically.",
     "sw": "Pakia faili la WebVTT (.vtt) kwa Kiingereza au Kiswahili, hadi KB 100. Manukuu hayatengenezwi kiotomatiki.",
     "kind": "text"
+  },
+  {
+    "key": "element.d1d4b227ab5b808a",
+    "text": "Upload a WebVTT (.vtt) file for English or Kiswahili, up to 100 KB. Captions are not generated automatically.",
+    "sw": "Pakia faili la WebVTT (.vtt) kwa Kiingereza au Kiswahili, hadi KB 100. Manukuu hayatengenezwi kiotomatiki.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:344"
   },
   {
     "key": "ui.586eb85e64232546",
@@ -2556,10 +6530,38 @@
     "kind": "text"
   },
   {
+    "key": "element.2cfd00e5fea5c80a",
+    "text": "Caption language",
+    "sw": "Lugha ya manukuu",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:586"
+  },
+  {
+    "key": "element.52717488e0d0370e",
+    "text": "English",
+    "sw": "",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:710"
+  },
+  {
+    "key": "element.221af1516a4332d2",
+    "text": "Kiswahili",
+    "sw": "",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:745"
+  },
+  {
     "key": "ui.496288f9fc3c412c",
     "text": "WebVTT file",
     "sw": "Faili la WebVTT",
     "kind": "text"
+  },
+  {
+    "key": "element.acf89eae387a8c23",
+    "text": "WebVTT file",
+    "sw": "Faili la WebVTT",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:788"
   },
   {
     "key": "ui.585a0d741ed66746",
@@ -2568,10 +6570,24 @@
     "kind": "text"
   },
   {
+    "key": "element.392333bd0760be22",
+    "text": "File exceeds 100 KB.",
+    "sw": "Faili linazidi KB 100.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:1070"
+  },
+  {
     "key": "ui.628f301a468b9027",
     "text": "Captions saved.",
     "sw": "Manukuu yamehifadhiwa.",
     "kind": "text"
+  },
+  {
+    "key": "element.b81a2c11726d185c",
+    "text": "Captions saved.",
+    "sw": "Manukuu yamehifadhiwa.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:1199"
   },
   {
     "key": "ui.8e7c2cb8a148f153",
@@ -2580,10 +6596,24 @@
     "kind": "text"
   },
   {
+    "key": "element.0155ecdd6af291e6",
+    "text": "Save captions",
+    "sw": "Hifadhi manukuu",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:1295"
+  },
+  {
     "key": "ui.181c8ccd9326eee4",
     "text": "Remove these captions?",
     "sw": "Ondoa manukuu haya?",
     "kind": "text"
+  },
+  {
+    "key": "element.465d570e1a31d522",
+    "text": "Remove these captions?",
+    "sw": "Ondoa manukuu haya?",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:1433"
   },
   {
     "key": "ui.d236504320df5953",
@@ -2592,10 +6622,24 @@
     "kind": "text"
   },
   {
+    "key": "element.c85745f77083aaff",
+    "text": "Captions removed.",
+    "sw": "Manukuu yameondolewa.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:1531"
+  },
+  {
     "key": "ui.ba97334dd8673faa",
     "text": "Remove captions",
     "sw": "Ondoa manukuu",
     "kind": "text"
+  },
+  {
+    "key": "element.2e788d2b01956db3",
+    "text": "Remove captions",
+    "sw": "Ondoa manukuu",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:17:1611"
   },
   {
     "key": "ui.40a9c11db59eaec5",
@@ -2604,10 +6648,24 @@
     "kind": "text"
   },
   {
+    "key": "element.79cd20e3c99c3ab4",
+    "text": "Bulk uploader",
+    "sw": "Pakia faili nyingi",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:18:172"
+  },
+  {
     "key": "ui.6b2954dc3dcef8f8",
     "text": "Select up to 10 MP4, PDF, PNG or JPEG files. Files upload one at a time; assign them to lessons in the editor.",
     "sw": "Chagua hadi faili 10 za MP4, PDF, PNG au JPEG. Faili zitapakiwa moja baada ya nyingine; ziambatishe kwenye masomo kwenye kihariri.",
     "kind": "text"
+  },
+  {
+    "key": "element.03e52caf6ae337ad",
+    "text": "Select up to 10 MP4, PDF, PNG or JPEG files. Files upload one at a time; assign them to lessons in the editor.",
+    "sw": "Chagua hadi faili 10 za MP4, PDF, PNG au JPEG. Faili zitapakiwa moja baada ya nyingine; ziambatishe kwenye masomo kwenye kihariri.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:18:227"
   },
   {
     "key": "ui.ac89b1d4b90957fd",
@@ -2616,10 +6674,24 @@
     "kind": "text"
   },
   {
+    "key": "element.1ea5f4256a9f0f5b",
+    "text": "Choose no more than 10 files.",
+    "sw": "Chagua faili zisizozidi 10.",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:18:765"
+  },
+  {
     "key": "ui.6e293a8c009e0011",
     "text": "Waiting",
     "sw": "Inasubiri",
     "kind": "text"
+  },
+  {
+    "key": "element.47b1ca1d385062d4",
+    "text": "Waiting",
+    "sw": "Inasubiri",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:18:898"
   },
   {
     "key": "ui.3cc3767e7032c703",
@@ -2628,15 +6700,284 @@
     "kind": "text"
   },
   {
+    "key": "element.1bd0a81cb71c3b9c",
+    "text": "Uploaded",
+    "sw": "Imepakiwa",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:18:1145"
+  },
+  {
     "key": "ui.5ce44dd77dae789f",
     "text": "Uploading…",
     "sw": "Inapakia…",
     "kind": "text"
   },
   {
+    "key": "element.db042035c67e2b6e",
+    "text": "Uploading…",
+    "sw": "Inapakia…",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:18:1256"
+  },
+  {
     "key": "ui.fb4bb04d2f6431b4",
     "text": "Upload selected files",
     "sw": "Pakia faili zilizochaguliwa",
     "kind": "text"
+  },
+  {
+    "key": "element.09938bc8026a061a",
+    "text": "Upload selected files",
+    "sw": "Pakia faili zilizochaguliwa",
+    "kind": "element-text",
+    "location": "lms-extras.jsx:18:1290"
+  },
+  {
+    "key": "ui.aac65797a3477af1",
+    "text": "Payment verified. Access is ready.",
+    "sw": "Malipo yamethibitishwa. Unaweza kuanza kujifunza.",
+    "kind": "text"
+  },
+  {
+    "key": "element.71bcf8314cf8c982",
+    "text": "Payment verified. Access is ready.",
+    "sw": "Malipo yamethibitishwa. Unaweza kuanza kujifunza.",
+    "kind": "element-text",
+    "location": "payments.jsx:7:135"
+  },
+  {
+    "key": "ui.94c9f0941e5184df",
+    "text": "Payment is not confirmed. Check again in My learning.",
+    "sw": "Malipo hayajathibitishwa. Angalia tena kwenye Mafunzo yangu.",
+    "kind": "text"
+  },
+  {
+    "key": "element.374d79efdb40872b",
+    "text": "Payment is not confirmed. Check again in My learning.",
+    "sw": "Malipo hayajathibitishwa. Angalia tena kwenye Mafunzo yangu.",
+    "kind": "element-text",
+    "location": "payments.jsx:7:233"
+  },
+  {
+    "key": "ui.43c53dec99c912c2",
+    "text": "Sign in to verify your payment.",
+    "sw": "Ingia ili kuthibitisha malipo yako.",
+    "kind": "text"
+  },
+  {
+    "key": "element.5ef238ad71d93f22",
+    "text": "Sign in to verify your payment.",
+    "sw": "Ingia ili kuthibitisha malipo yako.",
+    "kind": "element-text",
+    "location": "payments.jsx:10:30"
+  },
+  {
+    "key": "ui.990cb5282a68df99",
+    "text": "Online payments are not configured yet.",
+    "sw": "Malipo ya mtandaoni bado hayajawekwa.",
+    "kind": "text"
+  },
+  {
+    "key": "element.5d3e17f0cda7e0e1",
+    "text": "Online payments are not configured yet.",
+    "sw": "Malipo ya mtandaoni bado hayajawekwa.",
+    "kind": "element-text",
+    "location": "payments.jsx:10:164"
+  },
+  {
+    "key": "ui.2048af33b3a08915",
+    "text": "Buy once",
+    "sw": "Nunua mara moja",
+    "kind": "text"
+  },
+  {
+    "key": "element.c94c2c7b06b49be4",
+    "text": "Buy once",
+    "sw": "Nunua mara moja",
+    "kind": "element-text",
+    "location": "payments.jsx:10:404"
+  },
+  {
+    "key": "ui.2903888967f65594",
+    "text": "· TZS",
+    "sw": "",
+    "kind": "text"
+  },
+  {
+    "key": "element.e48186508f998186",
+    "text": "· TZS",
+    "sw": "",
+    "kind": "element-text",
+    "location": "payments.jsx:10:442"
+  },
+  {
+    "key": "ui.67adaf02e03c7de3",
+    "text": "30-day access",
+    "sw": "Ufikiaji wa siku 30",
+    "kind": "text"
+  },
+  {
+    "key": "element.ed65b787d5afc0fd",
+    "text": "30-day access",
+    "sw": "Ufikiaji wa siku 30",
+    "kind": "element-text",
+    "location": "payments.jsx:10:652"
+  },
+  {
+    "key": "element.d93b34fc8fdeedd4",
+    "text": "· TZS",
+    "sw": "",
+    "kind": "element-text",
+    "location": "payments.jsx:10:699"
+  },
+  {
+    "key": "ui.e9a6bca6083bf69e",
+    "text": "Subscriptions require a new payment after 30 days; there is no automatic renewal.",
+    "sw": "Usajili unahitaji malipo mapya baada ya siku 30; haujisasishi wenyewe.",
+    "kind": "text"
+  },
+  {
+    "key": "element.8eeb6cc8aed78711",
+    "text": "Subscriptions require a new payment after 30 days; there is no automatic renewal.",
+    "sw": "Usajili unahitaji malipo mapya baada ya siku 30; haujisasishi wenyewe.",
+    "kind": "element-text",
+    "location": "payments.jsx:10:776"
+  },
+  {
+    "key": "ui.0daba33fe3e0b652",
+    "text": "Payment verified. Refresh to see access.",
+    "sw": "Malipo yamethibitishwa. Onyesha upya kuona ufikiaji.",
+    "kind": "text"
+  },
+  {
+    "key": "element.c0e372105d7a8d64",
+    "text": "Payment verified. Refresh to see access.",
+    "sw": "Malipo yamethibitishwa. Onyesha upya kuona ufikiaji.",
+    "kind": "element-text",
+    "location": "payments.jsx:12:359"
+  },
+  {
+    "key": "ui.a5b0343d4f6c784d",
+    "text": "Payment status: ",
+    "sw": "Hali ya malipo: ",
+    "kind": "text"
+  },
+  {
+    "key": "element.a362c239931fda8a",
+    "text": "Payment status: ",
+    "sw": "Hali ya malipo: ",
+    "kind": "element-text",
+    "location": "payments.jsx:12:466"
+  },
+  {
+    "key": "ui.cc9261f8f6d92a27",
+    "text": "Payment orders",
+    "sw": "Oda za malipo",
+    "kind": "text"
+  },
+  {
+    "key": "element.d1dfebc5c16cfb41",
+    "text": "Payment orders",
+    "sw": "Oda za malipo",
+    "kind": "element-text",
+    "location": "payments.jsx:12:801"
+  },
+  {
+    "key": "ui.e9b423a96ef0331d",
+    "text": "Subscriptions do not renew automatically.",
+    "sw": "Usajili haujisasishi wenyewe.",
+    "kind": "text"
+  },
+  {
+    "key": "element.392a0de84a61dd91",
+    "text": "Subscriptions do not renew automatically.",
+    "sw": "Usajili haujisasishi wenyewe.",
+    "kind": "element-text",
+    "location": "payments.jsx:12:852"
+  },
+  {
+    "key": "ui.2096cefba06a32ba",
+    "text": "Course",
+    "sw": "Kozi",
+    "kind": "text"
+  },
+  {
+    "key": "element.dcb6ca05ad368993",
+    "text": "Course",
+    "sw": "Kozi",
+    "kind": "element-text",
+    "location": "payments.jsx:12:1069"
+  },
+  {
+    "key": "ui.91f00d1e8b8fcca1",
+    "text": "30-day subscription",
+    "sw": "Usajili wa siku 30",
+    "kind": "text"
+  },
+  {
+    "key": "element.aa5d29eef822347b",
+    "text": "30-day subscription",
+    "sw": "Usajili wa siku 30",
+    "kind": "element-text",
+    "location": "payments.jsx:12:1141"
+  },
+  {
+    "key": "ui.ddd7eb99b3575ba4",
+    "text": "One-time",
+    "sw": "Mara moja",
+    "kind": "text"
+  },
+  {
+    "key": "element.059d528fce2d5901",
+    "text": "One-time",
+    "sw": "Mara moja",
+    "kind": "element-text",
+    "location": "payments.jsx:12:1193"
+  },
+  {
+    "key": "element.9483f592a1248878",
+    "text": "· TZS",
+    "sw": "",
+    "kind": "element-text",
+    "location": "payments.jsx:12:1225"
+  },
+  {
+    "key": "ui.f6725f3af08a06a2",
+    "text": "Expires",
+    "sw": "Inaisha",
+    "kind": "text"
+  },
+  {
+    "key": "element.df799e8b3f13e906",
+    "text": "Expires",
+    "sw": "Inaisha",
+    "kind": "element-text",
+    "location": "payments.jsx:12:1304"
+  },
+  {
+    "key": "ui.1b4c88a8bf59e9af",
+    "text": "Check payment",
+    "sw": "Angalia malipo",
+    "kind": "text"
+  },
+  {
+    "key": "element.73aaf0d8601c6050",
+    "text": "Check payment",
+    "sw": "Angalia malipo",
+    "kind": "element-text",
+    "location": "payments.jsx:12:1467"
+  },
+  {
+    "key": "ui.d9ab6b061f3d785e",
+    "text": "Resume checkout",
+    "sw": "Endelea na malipo",
+    "kind": "text"
+  },
+  {
+    "key": "element.d08aabdb0a677500",
+    "text": "Resume checkout",
+    "sw": "Endelea na malipo",
+    "kind": "element-text",
+    "location": "payments.jsx:12:1563"
   }
 ]
