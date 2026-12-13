@@ -1,8 +1,9 @@
+@file:OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+
 package tz.uganilink.app
 
 import android.content.res.Configuration
 import android.os.Bundle
-import android.webkit.CookieManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.compose.BackHandler
@@ -31,7 +32,6 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContent { UganiLinkApp() }
     }
-    override fun onStop() { CookieManager.getInstance().flush(); super.onStop() }
 }
 
 private val Ink = Color(0xFF121317)
@@ -50,8 +50,8 @@ fun UganiLinkApp() {
     var introDone by remember { mutableStateOf(prefs.getBoolean("intro_done", false)) }
     var origin by remember { mutableStateOf(prefs.getString("origin", "") ?: "") }
     var showSettings by remember { mutableStateOf(false) }
-    var destination by remember { mutableStateOf("/") }
-    var navigationVersion by remember { mutableIntStateOf(0) }
+    val api = remember(origin) { ServiceOrigin.normalize(origin, BuildConfig.DEBUG)?.let { NativeApi(it) } }
+    var user by remember(origin) { mutableStateOf<org.json.JSONObject?>(null) }
     val config = Configuration(LocalConfiguration.current).apply { setLocale(Locale(language)) }
     val localized = remember(context, language, config) { context.createConfigurationContext(config) }
     CompositionLocalProvider(LocalContext provides localized, LocalConfiguration provides config) {
@@ -61,15 +61,15 @@ fun UganiLinkApp() {
                     !introDone -> Walkthrough(language, { language = it; prefs.edit().putString("language", it).apply() }) {
                         introDone = true; prefs.edit().putBoolean("intro_done", true).apply()
                     }
-                    WebsiteOrigin.normalize(origin, BuildConfig.DEBUG) == null -> ServerSetup(origin, false, onCancel = null) {
-                        origin = it; prefs.edit().putString("origin", it).apply(); destination = "/"
+                    ServiceOrigin.normalize(origin, BuildConfig.DEBUG) == null -> ServerSetup(origin, false, onCancel = null) {
+                        origin = it; prefs.edit().putString("origin", it).apply()
                     }
                     showSettings -> SettingsScreen(language, origin,
                         onLanguage = { language = it; prefs.edit().putString("language", it).apply() },
                         onBack = { showSettings = false },
-                        onOrigin = { origin = it; destination = "/"; prefs.edit().putString("origin", it).apply(); showSettings = false },
+                        onOrigin = { origin = it; prefs.edit().putString("origin", it).apply(); showSettings = false },
                         onReplay = { introDone = false; showSettings = false; prefs.edit().putBoolean("intro_done", false).apply() })
-                    else -> MainShell(origin, language, destination, navigationVersion, { destination = it; navigationVersion++ }, { showSettings = true })
+                    else -> NativeShell(requireNotNull(api), language, user, { user = it }, { showSettings = true })
                 }
             }
         }
@@ -143,7 +143,7 @@ private fun ServerSetup(initial: String, editing: Boolean, onCancel: (() -> Unit
             label = { Text(stringResource(R.string.server_label)) }, supportingText = { Text(stringResource(if (error) R.string.invalid_server else R.string.server_example)) },
             isError = error, singleLine = true, keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(keyboardType = androidx.compose.ui.text.input.KeyboardType.Uri))
         Spacer(Modifier.height(20.dp))
-        Button(onClick = { val result = WebsiteOrigin.normalize(input, BuildConfig.DEBUG); if (result == null) error = true else onSave(result) }, modifier = Modifier.fillMaxWidth()) {
+        Button(onClick = { val result = ServiceOrigin.normalize(input, BuildConfig.DEBUG); if (result == null) error = true else onSave(result) }, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(if (editing) R.string.save else R.string.connect))
         }
         if (onCancel != null) TextButton(onClick = onCancel) { Text(stringResource(R.string.cancel)) }
@@ -172,37 +172,5 @@ private fun SettingsScreen(language: String, origin: String, onLanguage: (String
             Text(stringResource(R.string.settings_notice), style = MaterialTheme.typography.bodyMedium, color = Graphite)
             OutlinedButton(onClick = onReplay) { Text(stringResource(R.string.replay_intro)) }
         }
-    }
-}
-
-private data class Destination(val label: Int, val path: String, val icon: ImageVector)
-private val mainDestinations = listOf(
-    Destination(R.string.home, "/", Icons.Outlined.Home), Destination(R.string.learning, "/courses", Icons.Outlined.MenuBook),
-    Destination(R.string.experts, "/experts", Icons.Outlined.PeopleOutline), Destination(R.string.account, "/dashboard", Icons.Outlined.PersonOutline))
-private val extraDestinations = listOf(
-    Destination(R.string.my_learning, "/my-learning", Icons.Outlined.School), Destination(R.string.learning_library, "/learning", Icons.Outlined.LibraryBooks), Destination(R.string.training, "/training", Icons.Outlined.Event),
-    Destination(R.string.research, "/research", Icons.Outlined.Science), Destination(R.string.resources, "/resources", Icons.Outlined.Description),
-    Destination(R.string.news, "/news", Icons.Outlined.Article), Destination(R.string.about, "/about", Icons.Outlined.Info),
-    Destination(R.string.instructor, "/instructor", Icons.Outlined.Edit))
-
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-private fun MainShell(origin: String, language: String, destination: String, navigationVersion: Int, onDestination: (String) -> Unit, onSettings: () -> Unit) {
-    var menu by remember { mutableStateOf(false) }
-    Scaffold(topBar = { TopAppBar(title = { Text(stringResource(R.string.app_name), fontWeight = FontWeight.SemiBold) }, actions = {
-        Box { IconButton(onClick = { menu = true }) { Icon(Icons.Outlined.MoreVert, stringResource(R.string.more)) }
-            DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
-                extraDestinations.forEach { item -> DropdownMenuItem(text = { Text(stringResource(item.label)) }, leadingIcon = { Icon(item.icon, null) }, onClick = { menu = false; onDestination(item.path) }) }
-                HorizontalDivider()
-                DropdownMenuItem(text = { Text(stringResource(R.string.settings)) }, leadingIcon = { Icon(Icons.Outlined.Settings, null) }, onClick = { menu = false; onSettings() })
-            }
-        }
-    }) }, bottomBar = {
-        NavigationBar(containerColor = Color.White) {
-            mainDestinations.forEach { item -> NavigationBarItem(selected = destination == item.path, onClick = { onDestination(item.path) },
-                icon = { Icon(item.icon, null) }, label = { Text(stringResource(item.label)) }) }
-        }
-    }) { padding ->
-        key(origin) { WebsiteScreen(origin, language, destination, navigationVersion, Modifier.padding(padding).fillMaxSize()) }
     }
 }

@@ -27,8 +27,9 @@ for key in languages['values']:
     assert placeholders(languages['values'][key]) == placeholders(languages['values-sw'][key]), key
 for xml in root.rglob('*.xml'):
     ET.parse(xml)
-source = (root / 'app/src/main/java/tz/uganilink/app/MainActivity.kt').read_text()
-web = (root.parent / 'src/main.jsx').read_text()
-for route in ('/courses', '/learning', '/experts', '/dashboard', '/my-learning', '/training', '/research', '/resources', '/news', '/about', '/instructor'):
-    assert f'"{route}"' in source and (route[1:] in web), f'route not found: {route}'
-print('Android manifest, resource parity, XML and navigation checks passed. A Gradle build and device tests are still required.')
+sources = list((root / 'app/src/main/java').rglob('*.kt'))
+source = "\n".join(p.read_text() for p in sources)
+assert 'android.webkit' not in source and 'WebView' not in source, 'web rendering is not allowed'
+for route in ('/api/login', '/api/register', '/api/dashboard', '/api/lms/courses', '/api/experts', '/api/content', '/api/payments/orders'):
+    assert route in source, f'missing native API route: {route}'
+print('Android manifest, resource parity, XML, native-only and API route checks passed. A Gradle build and device tests are still required.')

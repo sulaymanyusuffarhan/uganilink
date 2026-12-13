@@ -4,7 +4,7 @@ import java.net.URI
 import java.util.Locale
 
 /** A user-supplied origin, never a URL containing credentials, path, query or fragment. */
-object WebsiteOrigin {
+object ServiceOrigin {
     fun normalize(input: String, allowEmulatorHttp: Boolean): String? {
         return try {
             val uri = URI(input.trim())

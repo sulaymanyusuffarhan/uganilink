@@ -4,7 +4,7 @@ A full-stack agricultural learning and advisory **MVP** with a responsive public
 
 ## Android app
 
-A separate early-stage Android Studio project is in [`android/`](android/README.md). It provides a Material 3 onboarding and navigation shell around the website; it needs an official HTTPS deployment and has not yet been built or tested on a device. See the Android README for setup and limitations.
+A separate early-stage Android Studio project is in [`android/`](android/README.md). It provides Material 3 onboarding and native screens connected to the platform API. It needs an official HTTPS deployment and has not yet been built or tested on a device; some features are not yet implemented natively. See the Android README for setup and limitations.
 
 ## Requirements and local test
 
