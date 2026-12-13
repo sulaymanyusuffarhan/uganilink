@@ -23,7 +23,7 @@ export async function openDatabase() {
   const all=async(sql,...args)=>(await query(sql,args)).rows;
   const one=async(sql,...args)=>(await all(sql,...args))[0];
   const run=async(sql,...args)=>{
-    let returnsId=postgres && /^\s*INSERT\s+INTO\s+(?:users|media)\b/i.test(sql);
+    let returnsId=postgres && /^\s*INSERT\s+INTO\s+(?:users|media|courses|course_sections|course_lessons)\b/i.test(sql);
     let r=await query(returnsId?sql+' RETURNING id':sql,args);
     return {changes:r.rowCount,lastInsertRowid:returnsId?r.rows[0].id:r.lastInsertRowid};
   };
@@ -40,11 +40,16 @@ export async function openDatabase() {
     `CREATE TABLE IF NOT EXISTS audit(id ${id},actor_id INTEGER,action TEXT NOT NULL,created_at ${timestamp} DEFAULT CURRENT_TIMESTAMP)`,
     `CREATE TABLE IF NOT EXISTS password_resets(token_hash TEXT PRIMARY KEY,user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,expires_at ${bigint} NOT NULL)`,
     `CREATE TABLE IF NOT EXISTS site_content(key TEXT NOT NULL, language TEXT NOT NULL, value TEXT NOT NULL, PRIMARY KEY(key,language))`,
-    `CREATE TABLE IF NOT EXISTS media(id ${id},filename TEXT UNIQUE NOT NULL,original_name TEXT NOT NULL,mime TEXT NOT NULL,size INTEGER NOT NULL,created_by INTEGER NOT NULL REFERENCES users(id),created_at ${timestamp} DEFAULT CURRENT_TIMESTAMP)`
+    `CREATE TABLE IF NOT EXISTS media(id ${id},filename TEXT UNIQUE NOT NULL,original_name TEXT NOT NULL,mime TEXT NOT NULL,size INTEGER NOT NULL,created_by INTEGER NOT NULL REFERENCES users(id),created_at ${timestamp} DEFAULT CURRENT_TIMESTAMP)`,
+    `CREATE TABLE IF NOT EXISTS courses(id ${id},owner_id INTEGER NOT NULL REFERENCES users(id),title TEXT NOT NULL,subtitle TEXT NOT NULL DEFAULT '',description TEXT NOT NULL DEFAULT '',objectives TEXT NOT NULL DEFAULT '',prerequisites TEXT NOT NULL DEFAULT '',audience TEXT NOT NULL DEFAULT '',category TEXT NOT NULL DEFAULT '',language TEXT NOT NULL DEFAULT 'English',level TEXT NOT NULL DEFAULT 'Beginner',status TEXT NOT NULL DEFAULT 'draft',created_at ${timestamp} DEFAULT CURRENT_TIMESTAMP)`,
+    `CREATE TABLE IF NOT EXISTS course_sections(id ${id},course_id INTEGER NOT NULL REFERENCES courses(id) ON DELETE CASCADE,title TEXT NOT NULL,position INTEGER NOT NULL DEFAULT 0)`,
+    `CREATE TABLE IF NOT EXISTS course_lessons(id ${id},section_id INTEGER NOT NULL REFERENCES course_sections(id) ON DELETE CASCADE,title TEXT NOT NULL,body TEXT NOT NULL DEFAULT '',media_id INTEGER REFERENCES media(id),resource_id INTEGER REFERENCES media(id),position INTEGER NOT NULL DEFAULT 0)`,
+    `CREATE TABLE IF NOT EXISTS course_enrollments(id ${id},course_id INTEGER NOT NULL REFERENCES courses(id),user_id INTEGER NOT NULL REFERENCES users(id),created_at ${timestamp} DEFAULT CURRENT_TIMESTAMP,UNIQUE(course_id,user_id))`,
+    `CREATE TABLE IF NOT EXISTS lesson_progress(user_id INTEGER NOT NULL REFERENCES users(id),lesson_id INTEGER NOT NULL REFERENCES course_lessons(id),completed_at ${timestamp} DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(user_id,lesson_id))`
   ];
   for(const sql of statements) await query(sql);
   // Additive migrations also work for existing local installations.
-  for(const [table,column,definition] of [['content','attachment','TEXT DEFAULT \'\''],['experts','experience','TEXT DEFAULT \'\''],['experts','availability','TEXT DEFAULT \'\'']]) {
+  for(const [table,column,definition] of [['courses','title_sw',"TEXT DEFAULT ''"],['courses','subtitle_sw',"TEXT DEFAULT ''"],['courses','description_sw',"TEXT DEFAULT ''"],['courses','objectives_sw',"TEXT DEFAULT ''"],['courses','prerequisites_sw',"TEXT DEFAULT ''"],['courses','audience_sw',"TEXT DEFAULT ''"],['course_sections','title_sw',"TEXT DEFAULT ''"],['course_lessons','title_sw',"TEXT DEFAULT ''"],['course_lessons','body_sw',"TEXT DEFAULT ''"],['courses','demo','INTEGER DEFAULT 0'],['content','attachment','TEXT DEFAULT \'\''],['experts','experience','TEXT DEFAULT \'\''],['experts','availability','TEXT DEFAULT \'\'']]) {
     if(postgres) await query(`ALTER TABLE ${table} ADD COLUMN IF NOT EXISTS ${column} ${definition}`);
     else if(!(await all(`PRAGMA table_info(${table})`)).some(x=>x.name===column)) await query(`ALTER TABLE ${table} ADD COLUMN ${column} ${definition}`);
   }
