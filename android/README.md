@@ -1,6 +1,6 @@
-# UganiLink Android (native app)
+# Zana Android (native app)
 
-This is a **separate Android Studio project**. Its screens are native Kotlin/Jetpack Compose Material 3 screens and communicate directly with the UganiLink JSON API. It does **not** embed the UganiLink website or use a WebView. The English/Kiswahili walkthrough, service setup, navigation, settings and the following initial workflows are implemented:
+This is a **separate Android Studio project**. Its screens are native Kotlin/Jetpack Compose Material 3 screens and communicate directly with the Zana JSON API. It does **not** embed the Zana website or use a WebView. The English/Kiswahili walkthrough, service setup, navigation, settings and the following initial workflows are implemented:
 
 - Sign in, farmer registration, sign out and password recovery (paste the emailed recovery link or token into the native reset screen).
 - Browse and search published courses; view course details and lesson text; enroll in free courses; mark lessons complete; answer and submit multiple-choice quizzes.
@@ -11,7 +11,7 @@ This is a **separate Android Studio project**. Its screens are native Kotlin/Jet
 - Instructors can create courses, edit bilingual course details and prices, add/edit sections and lessons, upload MP4/PDF/JPEG/PNG files and attach their returned IDs, edit WebVTT captions and create/edit/delete multiple-choice quiz questions. Drafts can be submitted for review; admins can publish reviewed courses or return them to draft. Translation-review controls do not bypass the server's checks.
 - Administrators can edit and change status of existing content, verify non-demo expert profiles, and edit/reset known website content keys (the list shows saved overrides). Superadmins can change other users' roles. Review and role changes require confirmation; the server enforces permissions and workflow rules.
 
-**This is not feature parity with the website and is not production-ready.** Native management does not include creation of general library content, all content fields and media, discovery/editing of every possible site key, automatic site translation suggestions, course/section/lesson deletion or reordering, analytics, push notifications or offline use. Some dynamic-content localization is missing. The server may return messages or user-authored text in its original language. Demo records are labelled, and verification and authorization remain server-enforced. The launcher graphic is a provisional generic leaf; no approved brand logo was supplied.
+**This is not feature parity with the website and is not production-ready.** Native management does not include creation of general library content, all content fields and media, discovery/editing of every possible site key, automatic site translation suggestions, course/section/lesson deletion or reordering, analytics, push notifications or offline use. Some dynamic-content localization is missing. The server may return messages or user-authored text in its original language. Demo records are labelled, and verification and authorization remain server-enforced. The supplied Zana artwork is used for the logo and launcher icon. Payment network logos are illustrative only; availability depends on DPO and merchant configuration. Verify permission to use third-party marks before release. The Android application ID and preference storage retain their previous internal names for upgrade compatibility.
 
 ## Build and run
 

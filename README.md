@@ -1,6 +1,12 @@
-# UganiLink Tanzania
+# Zana
 
 A full-stack agricultural learning and advisory **MVP** with a responsive public site, a role-aware portal, REST API, and PostgreSQL or local SQLite persistence. The repository began with the included Material 3 reference document. **This is not yet ready for sensitive real-world data or public production use:** the security, editorial, accessibility and deployment work listed below remains necessary.
+
+## Branding and existing deployments
+
+Zana means tools, equipment or resources in Kiswahili. The supplied Zana logo appears in the web header and footer and in the Android app; the launcher icon and favicon are derived from its leaf and wireless motif. Payment-network logos are illustrative, not payment-method buttons or proof of availability. DPO and the merchant account determine available methods; DPO integration still requires real sandbox verification. Confirm permission to use third-party trademarks before public deployment.
+
+The public name changed, but existing Android application ID, stored preference names, demo email addresses, database filenames and API routes remain unchanged to preserve compatibility. Existing database content and administrator-saved website overrides are not rewritten: review them for the old name and update them in the portal. Brand-related catalog keys change with their source text; review and reapply any affected overrides after upgrading. New demo databases use the updated seed text; existing records require manual review.
 
 ## Android app
 

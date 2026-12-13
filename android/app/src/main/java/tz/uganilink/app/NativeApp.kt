@@ -60,7 +60,7 @@ fun NativeShell(api: NativeApi, lang: String, user: JSONObject?, onUser: (JSONOb
         "experts", "expert" -> R.string.experts; "account", "auth" -> R.string.account
         "orders" -> R.string.my_learning; "instructor" -> R.string.instructor; else -> R.string.learning_library
     }
-    Scaffold(topBar = { TopAppBar(title = { Text(stringResource(label), fontWeight = FontWeight.SemiBold) }, navigationIcon = {
+    Scaffold(topBar = { TopAppBar(title = { if (page == "home") ZanaLogo(Modifier.width(100.dp).height(44.dp)) else Text(stringResource(label), fontWeight = FontWeight.SemiBold) }, navigationIcon = {
         if (stack.size > 1) IconButton(onClick = back) { Icon(Icons.Outlined.ArrowBack, stringResource(R.string.back)) }
     }, actions = {
         Box { IconButton(onClick = { menu = true }) { Icon(Icons.Outlined.MoreVert, stringResource(R.string.more)) }
@@ -150,6 +150,7 @@ private fun NativeHome(lang: String, user: JSONObject?, courses: () -> Unit, exp
     Page {
         Text(tr(lang, "KNOWLEDGE FOR A GROWING TANZANIA", "MAARIFA KWA TANZANIA INAYOKUA"), color = MaterialTheme.colorScheme.secondary, style = MaterialTheme.typography.labelLarge)
         Heading(tr(lang, "Better knowledge. Better harvests.", "Maarifa bora. Mavuno bora."), tr(lang, "Learning and connections for Tanzania’s farming community.", "Mafunzo na ushirikiano kwa jamii ya wakulima Tanzania."))
+        Text(tr(lang, "Zana means tools, equipment or resources in Kiswahili.", "Zana ni vifaa au nyenzo kwa Kiswahili."), style = MaterialTheme.typography.bodyMedium)
         ItemCard(tr(lang, "Explore courses", "Gundua kozi"), tr(lang, "Learn with lessons and quizzes.", "Jifunze kwa masomo na majaribio."), onClick = courses)
         ItemCard(tr(lang, "Find an expert", "Tafuta mtaalamu"), tr(lang, "Explore profiles and contact verified experts.", "Gundua wasifu na wasiliana na wataalamu waliothibitishwa."), onClick = experts)
         ItemCard(tr(lang, "Learning library", "Maktaba ya mafunzo"), tr(lang, "Browse practical information.", "Vinjari taarifa za vitendo."), onClick = { content("learning") })
@@ -197,7 +198,7 @@ private fun NativeDownload(api: NativeApi, lang: String, mediaId: Int, label: St
         try {
             val type = api.mediaType(mediaId).takeIf { it in listOf("image/jpeg", "image/png", "application/pdf", "video/mp4") } ?: "application/octet-stream"
             val extension = when (type) { "image/jpeg" -> "jpg"; "image/png" -> "png"; "application/pdf" -> "pdf"; "video/mp4" -> "mp4"; else -> "bin" }
-            launcher.launch(Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(type).putExtra(Intent.EXTRA_TITLE, "uganilink-resource.$extension"))
+            launcher.launch(Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(type).putExtra(Intent.EXTRA_TITLE, "zana-resource.$extension"))
             message = ""
         } catch (e: Exception) { message = problem(e, lang) }
         busy = false
@@ -267,6 +268,7 @@ private fun CourseDetails(api: NativeApi, lang: String, id: Int, signedIn: Boole
                 if (!signedIn) signIn() else scope.launch { busy = true; try { api.post("/api/lms/courses/$id/enroll"); reload() } catch (e: Exception) { message = problem(e, lang) }; busy = false }
             }) { Text(tr(lang, "Enroll for free", "Jiunge bure")) }
             else {
+                PaymentNetworkExamples(lang)
                 if (!paymentEnabled) Text(tr(lang, "Online payments are not configured.", "Malipo ya mtandaoni hayajawekwa."))
                 if (oneTime > 0) Button(enabled = !busy && paymentEnabled, onClick = { checkout("one_time") }) { Text(tr(lang, "Buy once", "Nunua mara moja") + " · TZS $oneTime") }
                 if (subscription > 0) OutlinedButton(enabled = !busy && paymentEnabled, onClick = { checkout("subscription") }) { Text(tr(lang, "30-day access", "Ufikiaji wa siku 30") + " · TZS $subscription") }

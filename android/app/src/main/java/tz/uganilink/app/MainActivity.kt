@@ -30,7 +30,7 @@ import java.util.Locale
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContent { UganiLinkApp() }
+        setContent { ZanaApp() }
     }
 }
 
@@ -43,7 +43,7 @@ private val AppColors = lightColorScheme(primary = Ink, onPrimary = Color.White,
     surfaceVariant = PaleSurface, onSurfaceVariant = Color(0xFF45474D), outline = Color(0xFFDADCE0))
 
 @Composable
-fun UganiLinkApp() {
+fun ZanaApp() {
     val context = LocalContext.current
     val prefs = remember { context.getSharedPreferences("uganilink_app", 0) }
     var language by remember { mutableStateOf(prefs.getString("language", "en") ?: "en") }
@@ -94,7 +94,7 @@ private fun Walkthrough(language: String, onLanguage: (String) -> Unit, finish: 
     val icon = listOf(Icons.Outlined.Spa, Icons.Outlined.MenuBook, Icons.Outlined.PeopleOutline)[page]
     Column(Modifier.fillMaxSize().safeDrawingPadding().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp, vertical = 20.dp)) {
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-            Text(stringResource(R.string.app_name).uppercase(), style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold)
+            ZanaLogo(Modifier.width(116.dp).height(54.dp))
             TextButton(onClick = finish) { Text(stringResource(R.string.skip)) }
         }
         Spacer(Modifier.height(24.dp))
