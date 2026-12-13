@@ -2,6 +2,10 @@
 
 A full-stack agricultural learning and advisory **MVP** with a responsive public site, a role-aware portal, REST API, and PostgreSQL or local SQLite persistence. The repository began with the included Material 3 reference document. **This is not yet ready for sensitive real-world data or public production use:** the security, editorial, accessibility and deployment work listed below remains necessary.
 
+## Android app
+
+A separate early-stage Android Studio project is in [`android/`](android/README.md). It provides a Material 3 onboarding and navigation shell around the website; it needs an official HTTPS deployment and has not yet been built or tested on a device. See the Android README for setup and limitations.
+
 ## Requirements and local test
 
 - Node.js **22.13 or newer** and npm. SQLite support uses Node's experimental `node:sqlite` API.
