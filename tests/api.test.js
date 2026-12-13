@@ -20,6 +20,10 @@ test('CMS authorization and verified expert application flow',async()=>{
  assert.equal((await request('/site-content','PUT',{key:'home.title',language:'sw',value:'Kilimo bora'},farmer.cookie)).status,403);
  assert.equal((await request('/site-content','PUT',{key:'home.title',language:'sw',value:'Kilimo bora'},admin.cookie)).status,200);
  assert.equal((await request('/site-content?language=sw')).data.items.find(x=>x.key==='home.title').value,'Kilimo bora');
+ assert.equal((await request('/site-content','PUT',{key:'link.abc',language:'en',value:'javascript:alert(1)'},admin.cookie)).status,400);
+ assert.equal((await request('/site-content','PUT',{key:'link.abc',language:'en',value:'/courses'},admin.cookie)).status,200);
+ assert.equal((await request('/site-content','DELETE',{key:'link.abc',language:'en'},admin.cookie)).status,200);
+
  assert.equal((await request('/expert-application','POST',{specialty:'Crop production',region:'Morogoro',qualification:'Agriculture degree',languages:'Kiswahili',experience:'10 years'},farmer.cookie)).status,200);
  let entries=(await request('/experts?q=crop')).data.items;let expert=entries.find(x=>x.name==='Expert Candidate');assert.equal(expert.verified,0);
  assert.equal((await request('/questions','POST',{expertId:expert.id,subject:'Tomatoes',body:'What should I do about these leaves?'},farmer.cookie)).status,400);
@@ -62,12 +66,22 @@ test('course authoring, approval, enrollment, media privacy and progress',async(
  let f=new FormData();f.append('file',new Blob([new Uint8Array([0,0,0,12,102,116,121,112,105,115,111,109])],{type:'video/mp4'}),'video.mp4');let upload=await fetch(base+'/course-media',{method:'POST',headers:{cookie:trainer.cookie},body:f});assert.equal(upload.status,201);let video=await upload.json();
  assert.equal((await request('/lms/courses/'+id+'/lessons/'+lid,'PATCH',{title:'Planting seeds',body:'Plant seeds in a nursery.',title_sw:'Kupanda mbegu',body_sw:'Panda mbegu kwenye kitalu.',media_id:video.id},trainer.cookie)).status,200);
  assert.equal((await fetch(base.replace('/api','')+video.url,{headers:{cookie:farmer.cookie}})).status,404);
+ const quizEndpoint='/lms/courses/'+id+'/lessons/'+lid+'/quiz',captionEndpoint='/lms/courses/'+id+'/lessons/'+lid+'/captions/sw';
+ assert.equal((await request(quizEndpoint,'POST',{question:'Which is a vegetable?',options:['Tomato','Stone'],correct_index:0},other.cookie)).status,403);
+ assert.equal((await request(quizEndpoint,'POST',{question:'Which is a vegetable?',options:['Tomato','Stone'],correct_index:0},trainer.cookie)).status,201);
+ assert.equal((await request(captionEndpoint,'PUT',{body:'not a caption'},trainer.cookie)).status,400);
+ const vtt='WEBVTT\n\n00:00:00.000 --> 00:00:02.000\nKaribu\n';assert.equal((await request(captionEndpoint,'PUT',{body:vtt},trainer.cookie)).status,200);
+ assert.equal((await fetch(base+captionEndpoint,{headers:{cookie:farmer.cookie}})).status,403);
  assert.equal((await request('/lms/courses/'+id+'/status','POST',{status:'review'},trainer.cookie)).status,200);
  assert.equal((await request('/lms/courses/'+id+'/status','POST',{status:'published'},trainer.cookie)).status,400);
  assert.equal((await request('/lms/courses/'+id+'/status','POST',{status:'published'},admin.cookie)).status,200);
  assert.equal((await request('/lms/courses/'+id+'/lessons/'+lid,'GET',null,farmer.cookie)).status,403);
  assert.equal((await request('/lms/courses/'+id+'/enroll','POST',{},farmer.cookie)).status,200);
  let bilingualLesson=(await request('/lms/courses/'+id+'/lessons/'+lid,'GET',null,farmer.cookie)).data.lesson;assert.equal(bilingualLesson.body,'Plant seeds in a nursery.');assert.equal(bilingualLesson.body_sw,'Panda mbegu kwenye kitalu.');assert.equal((await request('/lms/courses/'+id)).data.course.title_sw,'Kukuza nyanya');
+ let quiz=await request(quizEndpoint,'GET',null,farmer.cookie);assert.equal(quiz.data.questions.length,1);assert.equal(quiz.data.questions[0].correct_index,undefined);const qid=quiz.data.questions[0].id;
+ assert.equal((await request(quizEndpoint+'/attempts','POST',{answers:{}},farmer.cookie)).status,400);
+ assert.deepEqual((await request(quizEndpoint+'/attempts','POST',{answers:{[qid]:0}},farmer.cookie)).data,{correct:1,total:1});
+ const caption=await fetch(base+captionEndpoint,{headers:{cookie:farmer.cookie}});assert.equal(caption.status,200);assert.match(caption.headers.get('content-type'),/^text\/vtt/);assert.equal(await caption.text(),vtt);
  const media=await fetch(base.replace('/api','')+video.url,{headers:{cookie:farmer.cookie,range:'bytes=0-3'}});assert.equal(media.status,206);
  assert.equal((await request('/lms/courses/'+id+'/lessons/'+lid+'/complete','POST',{},farmer.cookie)).status,200);
  assert.deepEqual((await request('/lms/courses/'+id,'GET',null,farmer.cookie)).data.completed,[lid]);
