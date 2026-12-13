@@ -1,9 +1,9 @@
 <resources>
-    <string name="app_name">UganiLink</string>
+    <string name="app_name">Zana</string>
     <string name="choose_language">Chagua lugha yako</string>
     <string name="language_help">Unaweza kubadilisha baadaye kwenye Mipangilio.</string>
     <string name="english">English</string><string name="swahili">Kiswahili</string>
-    <string name="welcome_eyebrow">KARIBU UGANILINK</string>
+    <string name="welcome_eyebrow">KARIBU ZANA</string>
     <string name="welcome_title">Maarifa kwa ajili ya shamba.</string>
     <string name="welcome_body">Ungana na mafunzo ya kilimo na watu wanaowaunga mkono wakulima kote Tanzania.</string>
     <string name="learn_eyebrow">JIFUNZE KWA MUDA WAKO</string>
@@ -12,22 +12,22 @@
     <string name="connect_eyebrow">UNGANA NA UKUE</string>
     <string name="connect_title">Pata ushirikiano unaofuata.</string>
     <string name="connect_body">Gundua wasifu wa wataalamu, mafunzo, utafiti na habari. Hakiki uthibitisho kabla ya kutafuta ushauri.</string>
-    <string name="online_notice">Mtandao unahitajika. Baadhi ya huduma hufungua tovuti ya UganiLink ndani ya programu.</string>
+    <string name="online_notice">Mtandao unahitajika. Skrini za asili zinaunganishwa na huduma ya Zana.</string>
     <string name="skip">Ruka utangulizi</string><string name="next">Endelea</string><string name="back">Rudi</string><string name="get_started">Anza</string>
     <string name="progress">Hatua ya %1$d kati ya %2$d</string>
-    <string name="server_title">Unganisha na UganiLink</string>
-    <string name="server_body">Weka anwani rasmi ya tovuti ya HTTPS uliyopokea kutoka kwa msimamizi wa UganiLink. Unganisha tu na anwani unayoiamini; utaingia kwenye tovuti hiyo.</string>
-    <string name="server_label">Anwani ya tovuti</string><string name="server_example">Kwa mfano, https://your-domain.example</string>
+    <string name="server_title">Unganisha na Zana</string>
+    <string name="server_body">Weka anwani rasmi ya huduma ya HTTPS uliyopokea kutoka kwa msimamizi wa Zana. Unganisha tu na anwani unayoiamini.</string>
+    <string name="server_label">Anwani ya huduma</string><string name="server_example">Kwa mfano, https://your-domain.example</string>
     <string name="invalid_server">Weka anwani sahihi ya HTTPS bila njia, jina la mtumiaji, swali au sehemu ya ziada.</string>
     <string name="connect">Unganisha</string><string name="settings">Mipangilio</string>
     <string name="home">Mwanzo</string><string name="learning">Mafunzo</string><string name="experts">Wataalamu</string><string name="account">Akaunti</string>
     <string name="learning_library">Maktaba ya mafunzo</string>
-    <string name="more">Zaidi</string><string name="training">Programu za mafunzo</string><string name="research">Utafiti</string><string name="resources">Nyenzo</string><string name="news">Habari</string><string name="about">Kuhusu UganiLink</string><string name="my_learning">Mafunzo yangu</string><string name="instructor">Dashibodi ya mkufunzi</string>
-    <string name="language">Lugha</string><string name="website_address">Anwani ya tovuti</string><string name="change_website">Badilisha anwani ya tovuti</string><string name="replay_intro">Rudia utangulizi</string>
-    <string name="settings_notice">Kozi, akaunti, malipo na zana za portal zinatumia tovuti iliyounganishwa. Upatikanaji hutegemea akaunti yako na mipangilio ya tovuti.</string>
+    <string name="more">Zaidi</string><string name="training">Programu za mafunzo</string><string name="research">Utafiti</string><string name="resources">Nyenzo</string><string name="news">Habari</string><string name="about">Kuhusu Zana</string><string name="my_learning">Mafunzo yangu</string><string name="instructor">Dashibodi ya mkufunzi</string>
+    <string name="language">Lugha</string><string name="website_address">Anwani ya huduma</string><string name="change_website">Badilisha anwani ya huduma</string><string name="replay_intro">Rudia utangulizi</string>
+    <string name="settings_notice">Skrini za asili zinatumia huduma iliyounganishwa. Baadhi ya vipengele bado havipatikani kwenye programu hii.</string>
     <string name="cancel">Ghairi</string><string name="save">Hifadhi</string>
-    <string name="offline_title">Ukurasa haujapakia.</string><string name="offline_body">Angalia muunganisho wa intaneti na anwani ya tovuti, kisha ujaribu tena.</string><string name="try_again">Jaribu tena</string>
+    <string name="offline_title">Ukurasa haujapakia.</string><string name="offline_body">Angalia muunganisho wa intaneti na anwani ya huduma, kisha ujaribu tena.</string><string name="try_again">Jaribu tena</string>
     <string name="loading">Ukurasa unapakia</string><string name="open_external_failed">Hakuna programu ya kufungua kiungo hiki.</string><string name="select_file_failed">Hakuna programu ya kuchagua faili.</string>
     <string name="download_started">Faili limehifadhiwa mahali ulipochagua.</string><string name="download_failed">Upakuaji haukuweza kuanza.</string><string name="external_payment_hint">Malizia malipo kwenye kivinjari, kisha rudi Mafunzo yangu kuangalia hali yake.</string>
-    <string name="dismiss">Funga</string><string name="web_content">Tovuti ya UganiLink</string><string name="security_title">Muunganisho wako</string><string name="security_body">Ingia tu kwenye tovuti ya UganiLink unayoiamini. Viungo vya nje hufunguliwa kwenye programu nyingine. Faili zilizopakuliwa zinaweza kuonekana na watumiaji wengine wa kifaa chako.</string>
+    <string name="dismiss">Funga</string><string name="security_title">Muunganisho wako</string><string name="security_body">Ingia tu kwenye huduma ya Zana unayoiamini. Kikao kinabaki kwenye kumbukumbu tu. Huenda ukahitaji kuingia tena baada ya kuzungusha skrini au kufunga programu. Malipo ya DPO hufunguka nje.</string>
 </resources>

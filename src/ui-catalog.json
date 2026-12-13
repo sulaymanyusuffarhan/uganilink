@@ -13,56 +13,17 @@
     "location": "main.jsx:27:262"
   },
   {
-    "key": "ui.6e0c7385a950e09a",
-    "text": "UganiLink Tanzania home",
+    "key": "ui.90d5f5094b4631c2",
+    "text": "Zana home",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.273fc28ff18efea0",
-    "text": "UganiLink Tanzania home",
+    "key": "element.60b7a538e758d442",
+    "text": "Zana home",
     "sw": "",
     "kind": "element-text",
     "location": "main.jsx:27:287"
-  },
-  {
-    "key": "ui.0280e9b6f151ac3b",
-    "text": "ugani",
-    "sw": "",
-    "kind": "text"
-  },
-  {
-    "key": "element.992b750b1d665a56",
-    "text": "ugani",
-    "sw": "",
-    "kind": "element-text",
-    "location": "main.jsx:27:393"
-  },
-  {
-    "key": "ui.b1b1bdb480c61d07",
-    "text": "link",
-    "sw": "",
-    "kind": "text"
-  },
-  {
-    "key": "element.8b5bf8b29a8f4bcf",
-    "text": "link",
-    "sw": "",
-    "kind": "element-text",
-    "location": "main.jsx:27:404"
-  },
-  {
-    "key": "ui.7262f89fd916dbb7",
-    "text": "TANZANIA",
-    "sw": "",
-    "kind": "text"
-  },
-  {
-    "key": "element.69f56803ec76c39d",
-    "text": "TANZANIA",
-    "sw": "",
-    "kind": "element-text",
-    "location": "main.jsx:27:431"
   },
   {
     "key": "ui.eb355944b92d1058",
@@ -75,7 +36,7 @@
     "text": "Main navigation",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:490"
+    "location": "main.jsx:27:416"
   },
   {
     "key": "ui.d47d7cb0e4f8fd2b",
@@ -88,7 +49,7 @@
     "text": "More",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:690"
+    "location": "main.jsx:27:616"
   },
   {
     "key": "link.4eb950636535d637",
@@ -101,7 +62,7 @@
     "text": "/contact",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:27:868"
+    "location": "main.jsx:27:794"
   },
   {
     "key": "ui.2b5c3d26721ae9c3",
@@ -114,7 +75,7 @@
     "text": "Contact",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:882"
+    "location": "main.jsx:27:808"
   },
   {
     "key": "ui.009ed110badf6e7b",
@@ -127,7 +88,7 @@
     "text": "Change language",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:1020"
+    "location": "main.jsx:27:946"
   },
   {
     "key": "link.89347bb23a645278",
@@ -140,7 +101,7 @@
     "text": "/dashboard",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:27:1156"
+    "location": "main.jsx:27:1082"
   },
   {
     "key": "ui.67b696468610b879",
@@ -153,7 +114,7 @@
     "text": "Dashboard",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:1172"
+    "location": "main.jsx:27:1098"
   },
   {
     "key": "link.7e93fba0bc7adda8",
@@ -166,7 +127,7 @@
     "text": "/login",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:27:1220"
+    "location": "main.jsx:27:1146"
   },
   {
     "key": "ui.c189840cf7e2d6f6",
@@ -179,7 +140,7 @@
     "text": "Log in",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:1232"
+    "location": "main.jsx:27:1158"
   },
   {
     "key": "ui.b53181a4d853c390",
@@ -192,7 +153,7 @@
     "text": "My account",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:1311"
+    "location": "main.jsx:27:1237"
   },
   {
     "key": "ui.61e8d44ad423a4a0",
@@ -205,7 +166,7 @@
     "text": "Get started",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:1311"
+    "location": "main.jsx:27:1237"
   },
   {
     "key": "ui.6ccd5c7856042d36",
@@ -218,7 +179,7 @@
     "text": "Close menu",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:1422"
+    "location": "main.jsx:27:1348"
   },
   {
     "key": "ui.b40b3713b43dc702",
@@ -231,7 +192,7 @@
     "text": "Open menu",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:1422"
+    "location": "main.jsx:27:1348"
   },
   {
     "key": "ui.806f228ffbd42e4e",
@@ -244,7 +205,7 @@
     "text": "Mobile navigation",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:27:1558"
+    "location": "main.jsx:27:1484"
   },
   {
     "key": "link.25f0f5fbb907c6f6",
@@ -364,14 +325,14 @@
     "location": "main.jsx:30:1054"
   },
   {
-    "key": "ui.8e1bbfd403160916",
-    "text": "WELCOME TO UGANILINK",
+    "key": "ui.019b7a4eaaeb9d2b",
+    "text": "WELCOME TO ZANA",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.87ded49960fbb4ee",
-    "text": "WELCOME TO UGANILINK",
+    "key": "element.7f39ba406804ba86",
+    "text": "WELCOME TO ZANA",
     "sw": "",
     "kind": "element-text",
     "location": "main.jsx:31:53"
@@ -387,7 +348,7 @@
     "text": "Better knowledge.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:31:86"
+    "location": "main.jsx:31:81"
   },
   {
     "key": "ui.bb3d2e353bfc3f8c",
@@ -400,7 +361,7 @@
     "text": "Better harvests.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:31:114"
+    "location": "main.jsx:31:109"
   },
   {
     "key": "ui.14f6f88791c67c14",
@@ -413,20 +374,20 @@
     "text": "When knowledge reaches the field, possibilities grow.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:31:180"
+    "location": "main.jsx:31:175"
   },
   {
-    "key": "ui.73cd884598a63510",
-    "text": "UganiLink brings agricultural learning, expertise and new ideas closer to the people growing Tanzania’s future. Together, we can make useful knowledge more accessible to every farmer.",
+    "key": "ui.811970ea91af5884",
+    "text": "Zana brings agricultural learning, expertise and new ideas closer to the people growing Tanzania’s future. Together, we can make useful knowledge more accessible to every farmer.",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.59dd18f85ab7486a",
-    "text": "UganiLink brings agricultural learning, expertise and new ideas closer to the people growing Tanzania’s future. Together, we can make useful knowledge more accessible to every farmer.",
+    "key": "element.0a207fd2fa33886b",
+    "text": "Zana brings agricultural learning, expertise and new ideas closer to the people growing Tanzania’s future. Together, we can make useful knowledge more accessible to every farmer.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:31:240"
+    "location": "main.jsx:31:235"
   },
   {
     "key": "link.979bddc4a8caafdd",
@@ -439,30 +400,30 @@
     "text": "/about",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:31:438"
+    "location": "main.jsx:31:428"
   },
   {
-    "key": "ui.44e2a4a93bc61fee",
-    "text": "Get to know UganiLink",
+    "key": "ui.22834286b4d7695f",
+    "text": "Get to know Zana",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.2d8e8754cc9f68ef",
-    "text": "Get to know UganiLink",
+    "key": "element.98db0a2ee1a638a1",
+    "text": "Get to know Zana",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:31:450"
+    "location": "main.jsx:31:440"
   },
   {
-    "key": "ui.989bb7f9580ff3d2",
-    "text": "EXPLORE UGANILINK",
+    "key": "ui.49104bf4b3ee45fc",
+    "text": "EXPLORE ZANA",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.2c18b3459cbcd945",
-    "text": "EXPLORE UGANILINK",
+    "key": "element.3e04631b2397b9f6",
+    "text": "EXPLORE ZANA",
     "sw": "",
     "kind": "element-text",
     "location": "main.jsx:32:113"
@@ -478,7 +439,7 @@
     "text": "Knowledge for every",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:143"
+    "location": "main.jsx:32:138"
   },
   {
     "key": "ui.479fbae431529f9c",
@@ -491,7 +452,7 @@
     "text": "step of the journey.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:167"
+    "location": "main.jsx:32:162"
   },
   {
     "key": "ui.8af722651cadd82c",
@@ -504,14 +465,14 @@
     "text": "Practical information and meaningful connections, all in one place.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:201"
+    "location": "main.jsx:32:196"
   },
   {
     "key": "linkel.1e08c038a4880a83",
     "text": "/learning",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:32:314"
+    "location": "main.jsx:32:309"
   },
   {
     "key": "ui.eb126373a3fb3a55",
@@ -524,14 +485,14 @@
     "text": "Tomatoes on a vine",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:419"
+    "location": "main.jsx:32:414"
   },
   {
     "key": "element.a095745ddbdef739",
     "text": "ILLUSTRATIVE IMAGE",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:543"
+    "location": "main.jsx:32:538"
   },
   {
     "key": "ui.f1ac8bd37a1f8a00",
@@ -544,7 +505,7 @@
     "text": "01   /   LEARN",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:634"
+    "location": "main.jsx:32:629"
   },
   {
     "key": "ui.ed6388772e750c6f",
@@ -557,7 +518,7 @@
     "text": "A little knowledge goes a long way.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:669"
+    "location": "main.jsx:32:664"
   },
   {
     "key": "ui.6a77ad6ccac2c734",
@@ -570,7 +531,7 @@
     "text": "Explore practical resources for healthier crops and more productive farms.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:712"
+    "location": "main.jsx:32:707"
   },
   {
     "key": "ui.03f541e4cf41f9eb",
@@ -583,7 +544,7 @@
     "text": "Explore learning",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:818"
+    "location": "main.jsx:32:813"
   },
   {
     "key": "link.7523a82f4941c499",
@@ -596,7 +557,7 @@
     "text": "/training",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:32:886"
+    "location": "main.jsx:32:881"
   },
   {
     "key": "ui.00ce953ac51b7ab3",
@@ -609,14 +570,14 @@
     "text": "Agricultural field training",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:991"
+    "location": "main.jsx:32:986"
   },
   {
     "key": "element.6e45756b02dec95c",
     "text": "ILLUSTRATIVE IMAGE",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1124"
+    "location": "main.jsx:32:1119"
   },
   {
     "key": "ui.3f4ff4e08565228f",
@@ -629,7 +590,7 @@
     "text": "02   /   GROW",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1214"
+    "location": "main.jsx:32:1209"
   },
   {
     "key": "ui.5386099eb87e57df",
@@ -642,7 +603,7 @@
     "text": "Learn together, grow together.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1248"
+    "location": "main.jsx:32:1243"
   },
   {
     "key": "ui.cc12497a212f8319",
@@ -655,7 +616,7 @@
     "text": "Discover training programmes that bring practical skills into the field.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1286"
+    "location": "main.jsx:32:1281"
   },
   {
     "key": "ui.bd384871ba1c23c1",
@@ -668,14 +629,14 @@
     "text": "Discover training",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1390"
+    "location": "main.jsx:32:1385"
   },
   {
     "key": "linkel.94ba9e41600a6587",
     "text": "/experts",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:32:1459"
+    "location": "main.jsx:32:1454"
   },
   {
     "key": "ui.120cb48db7221583",
@@ -688,7 +649,7 @@
     "text": "EXPERT SHAMBANI   ↗",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1637"
+    "location": "main.jsx:32:1632"
   },
   {
     "key": "ui.a1dbbc2eca028f0f",
@@ -701,7 +662,7 @@
     "text": "03   /   CONNECT",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1732"
+    "location": "main.jsx:32:1727"
   },
   {
     "key": "ui.4c8d8ced6efb1f30",
@@ -714,7 +675,7 @@
     "text": "Good advice makes a difference.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1769"
+    "location": "main.jsx:32:1764"
   },
   {
     "key": "ui.d4de3b2bcb82e39d",
@@ -727,7 +688,7 @@
     "text": "Find agricultural experts and connect with the knowledge you need.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1808"
+    "location": "main.jsx:32:1803"
   },
   {
     "key": "ui.c36048339725060b",
@@ -740,7 +701,7 @@
     "text": "Meet the experts",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:32:1906"
+    "location": "main.jsx:32:1901"
   },
   {
     "key": "ui.f1cfa62dee150777",
@@ -1167,14 +1128,14 @@
     "location": "main.jsx:35:562"
   },
   {
-    "key": "ui.6600770100ee4487",
-    "text": "Join UganiLink",
+    "key": "ui.5bdc2bbcd43ed086",
+    "text": "Join Zana",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.fc57317421621232",
-    "text": "Join UganiLink",
+    "key": "element.ee75d41d8214ce50",
+    "text": "Join Zana",
     "sw": "",
     "kind": "element-text",
     "location": "main.jsx:35:577"
@@ -1825,14 +1786,14 @@
     "location": "main.jsx:41:581"
   },
   {
-    "key": "ui.d1411274155c16a9",
-    "text": "ABOUT UGANILINK",
+    "key": "ui.aae353e3b533a086",
+    "text": "ABOUT ZANA",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.1ac1dfb08fc9970b",
-    "text": "ABOUT UGANILINK",
+    "key": "element.88cd257c642c3c99",
+    "text": "ABOUT ZANA",
     "sw": "",
     "kind": "element-text",
     "location": "main.jsx:42:84"
@@ -1848,14 +1809,14 @@
     "text": "A farming group learning together",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:241"
+    "location": "main.jsx:42:236"
   },
   {
     "key": "element.bb8c4d8588ee0bf4",
     "text": "ILLUSTRATIVE IMAGE",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:364"
+    "location": "main.jsx:42:359"
   },
   {
     "key": "ui.40e0b413fd819d31",
@@ -1868,7 +1829,7 @@
     "text": "OUR PURPOSE",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:449"
+    "location": "main.jsx:42:444"
   },
   {
     "key": "ui.15f74ea65ff5d2d4",
@@ -1881,7 +1842,7 @@
     "text": "Rooted in people.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:473"
+    "location": "main.jsx:42:468"
   },
   {
     "key": "ui.c040363be733d1c7",
@@ -1894,20 +1855,20 @@
     "text": "Focused on progress.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:495"
+    "location": "main.jsx:42:490"
   },
   {
-    "key": "ui.3f6b2e86e7624798",
-    "text": "UganiLink connects farmers with knowledge, experts and opportunities.",
+    "key": "ui.8cb5cb7b334ad87a",
+    "text": "Zana means tools, equipment or resources in Kiswahili. Zana connects farmers with knowledge, experts and opportunities.",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.6df0462a6280d032",
-    "text": "UganiLink connects farmers with knowledge, experts and opportunities.",
+    "key": "element.2c6882d9b7b19f0c",
+    "text": "Zana means tools, equipment or resources in Kiswahili. Zana connects farmers with knowledge, experts and opportunities.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:558"
+    "location": "main.jsx:42:553"
   },
   {
     "key": "ui.358bd03b70e4a267",
@@ -1920,7 +1881,7 @@
     "text": "Smallholder farmers are central to Tanzania’s agricultural future. Access to relevant information, practical learning and trusted advice can help them make more informed decisions. Our approach brings farmers, extension officers, researchers and institutions into one connected community.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:634"
+    "location": "main.jsx:42:679"
   },
   {
     "key": "ui.2642f93dd29773d8",
@@ -1933,7 +1894,7 @@
     "text": "Our vision",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:930"
+    "location": "main.jsx:42:975"
   },
   {
     "key": "ui.71e96aa0d9db21af",
@@ -1946,7 +1907,7 @@
     "text": "A thriving agricultural community where useful knowledge is accessible to all.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:948"
+    "location": "main.jsx:42:993"
   },
   {
     "key": "ui.cf198785f90226dd",
@@ -1959,7 +1920,7 @@
     "text": "Our mission",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:1034"
+    "location": "main.jsx:42:1079"
   },
   {
     "key": "ui.9be34e6b66deb0fd",
@@ -1972,14 +1933,14 @@
     "text": "To make agricultural learning and expert connections easier to access, share and use.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:1053"
+    "location": "main.jsx:42:1098"
   },
   {
     "key": "element.744350b4be3c6ba6",
     "text": "Our approach",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:1146"
+    "location": "main.jsx:42:1191"
   },
   {
     "key": "ui.b31818041a86dd8c",
@@ -1992,7 +1953,7 @@
     "text": "Put farmers first, make information practical, support collaboration and build trust through transparent verification.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:1166"
+    "location": "main.jsx:42:1211"
   },
   {
     "key": "ui.b1a7806fb51932b0",
@@ -2005,7 +1966,7 @@
     "text": "PROJECT BACKGROUND / TAARIFA ZA MRADI",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:42:1362"
+    "location": "main.jsx:42:1407"
   },
   {
     "key": "ui.f82ecbb5e510588c",
@@ -2028,27 +1989,27 @@
     "location": "main.jsx:43:205"
   },
   {
-    "key": "ui.359f999a3ea9beb9",
-    "text": "Learn about UganiLink",
+    "key": "ui.57c40855b00b0ef1",
+    "text": "Learn about Zana",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.47edd2a8c3c4c208",
-    "text": "Learn about UganiLink",
+    "key": "element.b1035bb533931315",
+    "text": "Learn about Zana",
     "sw": "",
     "kind": "element-text",
     "location": "main.jsx:43:217"
   },
   {
-    "key": "ui.51b8bd9db05b1c19",
-    "text": "JOIN UGANILINK",
+    "key": "ui.04e7f1068e515831",
+    "text": "JOIN ZANA",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.3c490087c446c077",
-    "text": "JOIN UGANILINK",
+    "key": "element.a923dacd0c93b26f",
+    "text": "JOIN ZANA",
     "sw": "",
     "kind": "element-text",
     "location": "main.jsx:44:552"
@@ -2077,7 +2038,7 @@
     "text": "Let’s grow together.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:607"
+    "location": "main.jsx:44:602"
   },
   {
     "key": "ui.2f2c08656a2896b5",
@@ -2090,7 +2051,7 @@
     "text": "Good to see you again.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:607"
+    "location": "main.jsx:44:602"
   },
   {
     "key": "ui.8fc80d7249a84e32",
@@ -2103,20 +2064,20 @@
     "text": "Create your farmer account to begin.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:673"
+    "location": "main.jsx:44:668"
   },
   {
-    "key": "ui.c02226987bdbf714",
-    "text": "Sign in to your UganiLink account.",
+    "key": "ui.3c43529893c71159",
+    "text": "Sign in to your Zana account.",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.c6a9f6bfe073188e",
-    "text": "Sign in to your UganiLink account.",
+    "key": "element.e66374ee3e42564d",
+    "text": "Sign in to your Zana account.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:673"
+    "location": "main.jsx:44:668"
   },
   {
     "key": "ui.f13a64ba2fea87ef",
@@ -2129,14 +2090,14 @@
     "text": "Full name",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:825"
+    "location": "main.jsx:44:815"
   },
   {
     "key": "element.63b86ea6d9b7c83f",
     "text": "Region",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:912"
+    "location": "main.jsx:44:902"
   },
   {
     "key": "ui.0059798b7f7023e4",
@@ -2149,7 +2110,7 @@
     "text": "(optional)",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:925"
+    "location": "main.jsx:44:915"
   },
   {
     "key": "ui.f2488fd4ef4adbc6",
@@ -2162,7 +2123,7 @@
     "text": "Email address",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1013"
+    "location": "main.jsx:44:1003"
   },
   {
     "key": "ui.e7cf3ef4f17c3999",
@@ -2175,7 +2136,7 @@
     "text": "Password",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1105"
+    "location": "main.jsx:44:1095"
   },
   {
     "key": "ui.9a3c970787ac3805",
@@ -2188,7 +2149,7 @@
     "text": "At least 10 characters.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1264"
+    "location": "main.jsx:44:1254"
   },
   {
     "key": "ui.4660a983366f7101",
@@ -2201,7 +2162,7 @@
     "text": "Please wait…",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1406"
+    "location": "main.jsx:44:1396"
   },
   {
     "key": "ui.798ca2ce18bf2038",
@@ -2214,7 +2175,7 @@
     "text": "Create account",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1406"
+    "location": "main.jsx:44:1396"
   },
   {
     "key": "ui.bfd402b2f6f38125",
@@ -2227,7 +2188,7 @@
     "text": "Sign in",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1406"
+    "location": "main.jsx:44:1396"
   },
   {
     "key": "ui.e77fea936d3e0118",
@@ -2240,27 +2201,27 @@
     "text": "Already have an account?",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1530"
+    "location": "main.jsx:44:1520"
   },
   {
-    "key": "ui.eb547bd0c021b3ca",
-    "text": "New to UganiLink?",
+    "key": "ui.1836ce3b7aadc1a9",
+    "text": "New to Zana?",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.402931f9d908cff4",
-    "text": "New to UganiLink?",
+    "key": "element.90d472da54fda054",
+    "text": "New to Zana?",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1530"
+    "location": "main.jsx:44:1520"
   },
   {
     "key": "element.752ef32c89da5258",
     "text": "Sign in",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1629"
+    "location": "main.jsx:44:1614"
   },
   {
     "key": "ui.86033f75a4c0876a",
@@ -2273,7 +2234,7 @@
     "text": "Create an account",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1629"
+    "location": "main.jsx:44:1614"
   },
   {
     "key": "ui.48a34f0c37a3f025",
@@ -2286,7 +2247,7 @@
     "text": "Exploring the demo?",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1733"
+    "location": "main.jsx:44:1718"
   },
   {
     "key": "ui.ecf87238c663b46f",
@@ -2299,7 +2260,7 @@
     "text": "Use farmer@demo.uganilink.local and DemoPass123! to try a farmer account. Demo records are not real services.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1766"
+    "location": "main.jsx:44:1751"
   },
   {
     "key": "link.b798fcee2a650446",
@@ -2312,7 +2273,7 @@
     "text": "/forgot-password",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:44:1960"
+    "location": "main.jsx:44:1945"
   },
   {
     "key": "ui.afd25fdf17c7f534",
@@ -2325,7 +2286,7 @@
     "text": "Forgot your password?",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:1982"
+    "location": "main.jsx:44:1967"
   },
   {
     "key": "ui.74488a16c65be294",
@@ -2338,7 +2299,7 @@
     "text": "Password recovery is not configured. Contact an administrator.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:44:2042"
+    "location": "main.jsx:44:2027"
   },
   {
     "key": "ui.12b430f0b9b434fd",
@@ -3379,25 +3340,11 @@
     "location": "main.jsx:49:157"
   },
   {
-    "key": "element.dd73c278ebb6b66f",
-    "text": "ugani",
+    "key": "element.424eb4e7de3e0117",
+    "text": "Zana home",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:251"
-  },
-  {
-    "key": "element.8239e10d4cc6fadc",
-    "text": "link",
-    "sw": "",
-    "kind": "element-text",
-    "location": "main.jsx:49:262"
-  },
-  {
-    "key": "element.e1944133ecc64bbe",
-    "text": "TANZANIA",
-    "sw": "",
-    "kind": "element-text",
-    "location": "main.jsx:49:289"
+    "location": "main.jsx:49:182"
   },
   {
     "key": "ui.c8fbce6674157b3a",
@@ -3410,14 +3357,14 @@
     "text": "EXPLORE",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:393"
+    "location": "main.jsx:49:356"
   },
   {
     "key": "linkel.22d6c2e2ca0919e0",
     "text": "/about",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:411"
+    "location": "main.jsx:49:374"
   },
   {
     "key": "ui.b4b580a9ad8c344f",
@@ -3430,14 +3377,14 @@
     "text": "About us",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:423"
+    "location": "main.jsx:49:386"
   },
   {
     "key": "linkel.4fbbbd79d24462f4",
     "text": "/learning",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:444"
+    "location": "main.jsx:49:407"
   },
   {
     "key": "ui.8ea257d576d959ff",
@@ -3450,14 +3397,14 @@
     "text": "Agricultural learning",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:459"
+    "location": "main.jsx:49:422"
   },
   {
     "key": "linkel.2e1dc1a2eeb1839e",
     "text": "/training",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:493"
+    "location": "main.jsx:49:456"
   },
   {
     "key": "ui.3b50314d0e987965",
@@ -3470,14 +3417,14 @@
     "text": "Training programmes",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:508"
+    "location": "main.jsx:49:471"
   },
   {
     "key": "linkel.b6194aa53790f43a",
     "text": "/experts",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:540"
+    "location": "main.jsx:49:503"
   },
   {
     "key": "ui.316eb6db6dbd42cc",
@@ -3490,7 +3437,7 @@
     "text": "Expert Shambani",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:554"
+    "location": "main.jsx:49:517"
   },
   {
     "key": "ui.5ea372410eec74e5",
@@ -3503,14 +3450,14 @@
     "text": "DISCOVER",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:591"
+    "location": "main.jsx:49:554"
   },
   {
     "key": "linkel.a393364b8b796b98",
     "text": "/research",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:610"
+    "location": "main.jsx:49:573"
   },
   {
     "key": "ui.a863896765f18bfe",
@@ -3523,14 +3470,14 @@
     "text": "Research & publications",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:625"
+    "location": "main.jsx:49:588"
   },
   {
     "key": "linkel.0ddb1dceecd1771f",
     "text": "/resources",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:661"
+    "location": "main.jsx:49:624"
   },
   {
     "key": "ui.7ec2243370f96760",
@@ -3543,14 +3490,14 @@
     "text": "Agricultural resources",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:677"
+    "location": "main.jsx:49:640"
   },
   {
     "key": "linkel.9ef37f881ef3105d",
     "text": "/news",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:712"
+    "location": "main.jsx:49:675"
   },
   {
     "key": "ui.8dc642b4bc370ae6",
@@ -3563,21 +3510,21 @@
     "text": "News & updates",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:723"
+    "location": "main.jsx:49:686"
   },
   {
     "key": "element.0e8323c3561912ce",
     "text": "CONNECT",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:759"
+    "location": "main.jsx:49:722"
   },
   {
     "key": "linkel.e46fa18504081dab",
     "text": "/contact",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:777"
+    "location": "main.jsx:49:740"
   },
   {
     "key": "ui.47aaf31b83d6bfd7",
@@ -3590,48 +3537,48 @@
     "text": "Contact us",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:791"
+    "location": "main.jsx:49:754"
   },
   {
     "key": "linkel.4afd0f470950e01f",
     "text": "/login",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:814"
+    "location": "main.jsx:49:777"
   },
   {
     "key": "element.715b25e7257cb5f1",
     "text": "Log in",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:826"
+    "location": "main.jsx:49:789"
   },
   {
     "key": "linkel.8d5cfd338cb31991",
     "text": "/register",
     "sw": "",
     "kind": "element-link",
-    "location": "main.jsx:49:845"
+    "location": "main.jsx:49:808"
   },
   {
     "key": "element.9bab5b1d31dd2ae1",
     "text": "Create an account",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:860"
+    "location": "main.jsx:49:823"
   },
   {
-    "key": "ui.1bd071ed1da4db9a",
-    "text": "UganiLink Tanzania. All rights reserved.",
+    "key": "ui.66f802dfdb655a8f",
+    "text": "Zana. All rights reserved.",
     "sw": "",
     "kind": "text"
   },
   {
-    "key": "element.a57b341c9942a6c1",
-    "text": "UganiLink Tanzania. All rights reserved.",
+    "key": "element.3748185e8a4d7fdb",
+    "text": "Zana. All rights reserved.",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:961"
+    "location": "main.jsx:49:924"
   },
   {
     "key": "ui.aa140b2b430c34da",
@@ -3644,7 +3591,7 @@
     "text": "Made for a growing Tanzania",
     "sw": "",
     "kind": "element-text",
-    "location": "main.jsx:49:1015"
+    "location": "main.jsx:49:964"
   },
   {
     "key": "ui.085e75abe3a29b84",
@@ -4371,15 +4318,15 @@
     "location": "lms.jsx:13:600"
   },
   {
-    "key": "ui.1dc1b6994a2dbd1c",
-    "text": "UGANILINK LEARNING",
-    "sw": "MAFUNZO YA UGANILINK",
+    "key": "ui.855596c662e98150",
+    "text": "ZANA LEARNING",
+    "sw": "MAFUNZO YA ZANA",
     "kind": "text"
   },
   {
-    "key": "element.7942028c1f0ef094",
-    "text": "UGANILINK LEARNING",
-    "sw": "MAFUNZO YA UGANILINK",
+    "key": "element.73688028a0d631cf",
+    "text": "ZANA LEARNING",
+    "sw": "MAFUNZO YA ZANA",
     "kind": "element-text",
     "location": "lms.jsx:14:374"
   },
@@ -4394,7 +4341,7 @@
     "text": "Skills that grow with you.",
     "sw": "Ujuzi unaokua pamoja nawe.",
     "kind": "element-text",
-    "location": "lms.jsx:14:438"
+    "location": "lms.jsx:14:428"
   },
   {
     "key": "ui.7e2de4315cb5ecdc",
@@ -4407,14 +4354,14 @@
     "text": "Learn at your own pace with practical courses created by agricultural educators.",
     "sw": "Jifunze kwa muda wako kupitia kozi za vitendo zilizoandaliwa na wakufunzi wa kilimo.",
     "kind": "element-text",
-    "location": "lms.jsx:14:514"
+    "location": "lms.jsx:14:504"
   },
   {
     "key": "element.9df38c9b44c5bd46",
     "text": "Explore courses",
     "sw": "Gundua kozi",
     "kind": "element-text",
-    "location": "lms.jsx:14:772"
+    "location": "lms.jsx:14:762"
   },
   {
     "key": "ui.1cd75c8faa107215",
@@ -4427,14 +4374,14 @@
     "text": "Learning, built for the field.",
     "sw": "Mafunzo kwa ajili ya shamba.",
     "kind": "element-text",
-    "location": "lms.jsx:14:822"
+    "location": "lms.jsx:14:812"
   },
   {
     "key": "linkel.9ce39a9bc12756e6",
     "text": "/my-learning",
     "sw": "",
     "kind": "element-link",
-    "location": "lms.jsx:14:934"
+    "location": "lms.jsx:14:924"
   },
   {
     "key": "ui.c60fdfd4dca90d4d",
@@ -4447,7 +4394,7 @@
     "text": "My learning",
     "sw": "Mafunzo yangu",
     "kind": "element-text",
-    "location": "lms.jsx:14:953"
+    "location": "lms.jsx:14:943"
   },
   {
     "key": "ui.8dfdfed48ab5b528",
@@ -4460,7 +4407,7 @@
     "text": "Search courses",
     "sw": "Tafuta kozi",
     "kind": "element-text",
-    "location": "lms.jsx:14:1074"
+    "location": "lms.jsx:14:1064"
   },
   {
     "key": "ui.68b504d661981ab5",
@@ -4473,7 +4420,7 @@
     "text": "Search courses or topics",
     "sw": "Tafuta kozi au mada",
     "kind": "element-text",
-    "location": "lms.jsx:14:1128"
+    "location": "lms.jsx:14:1118"
   },
   {
     "key": "ui.0f0e7484f48fabc5",
@@ -4486,7 +4433,7 @@
     "text": "No published courses found. Please check back later.",
     "sw": "Hakuna kozi zilizochapishwa. Tafadhali angalia tena baadaye.",
     "kind": "element-text",
-    "location": "lms.jsx:14:1334"
+    "location": "lms.jsx:14:1324"
   },
   {
     "key": "ui.b5c5c24098090c76",
@@ -6733,6 +6680,19 @@
     "location": "lms-extras.jsx:18:1290"
   },
   {
+    "key": "ui.a93d4f77ae1da392",
+    "text": "Payment network examples. Availability depends on DPO and the merchant account; choose a method at checkout.",
+    "sw": "Mifano ya mitandao ya malipo. Upatikanaji hutegemea DPO na akaunti ya mfanyabiashara; chagua njia wakati wa malipo.",
+    "kind": "text"
+  },
+  {
+    "key": "element.d01d369f5119f1a5",
+    "text": "Payment network examples. Availability depends on DPO and the merchant account; choose a method at checkout.",
+    "sw": "Mifano ya mitandao ya malipo. Upatikanaji hutegemea DPO na akaunti ya mfanyabiashara; chagua njia wakati wa malipo.",
+    "kind": "element-text",
+    "location": "payments.jsx:4:78"
+  },
+  {
     "key": "ui.aac65797a3477af1",
     "text": "Payment verified. Access is ready.",
     "sw": "Malipo yamethibitishwa. Unaweza kuanza kujifunza.",
@@ -6743,7 +6703,7 @@
     "text": "Payment verified. Access is ready.",
     "sw": "Malipo yamethibitishwa. Unaweza kuanza kujifunza.",
     "kind": "element-text",
-    "location": "payments.jsx:7:135"
+    "location": "payments.jsx:8:135"
   },
   {
     "key": "ui.94c9f0941e5184df",
@@ -6756,7 +6716,7 @@
     "text": "Payment is not confirmed. Check again in My learning.",
     "sw": "Malipo hayajathibitishwa. Angalia tena kwenye Mafunzo yangu.",
     "kind": "element-text",
-    "location": "payments.jsx:7:233"
+    "location": "payments.jsx:8:233"
   },
   {
     "key": "ui.43c53dec99c912c2",
@@ -6769,7 +6729,7 @@
     "text": "Sign in to verify your payment.",
     "sw": "Ingia ili kuthibitisha malipo yako.",
     "kind": "element-text",
-    "location": "payments.jsx:10:30"
+    "location": "payments.jsx:11:30"
   },
   {
     "key": "ui.990cb5282a68df99",
@@ -6782,7 +6742,7 @@
     "text": "Online payments are not configured yet.",
     "sw": "Malipo ya mtandaoni bado hayajawekwa.",
     "kind": "element-text",
-    "location": "payments.jsx:10:164"
+    "location": "payments.jsx:11:164"
   },
   {
     "key": "ui.2048af33b3a08915",
@@ -6795,7 +6755,7 @@
     "text": "Buy once",
     "sw": "Nunua mara moja",
     "kind": "element-text",
-    "location": "payments.jsx:10:404"
+    "location": "payments.jsx:11:434"
   },
   {
     "key": "ui.2903888967f65594",
@@ -6808,7 +6768,7 @@
     "text": "· TZS",
     "sw": "",
     "kind": "element-text",
-    "location": "payments.jsx:10:442"
+    "location": "payments.jsx:11:472"
   },
   {
     "key": "ui.67adaf02e03c7de3",
@@ -6821,14 +6781,14 @@
     "text": "30-day access",
     "sw": "Ufikiaji wa siku 30",
     "kind": "element-text",
-    "location": "payments.jsx:10:652"
+    "location": "payments.jsx:11:682"
   },
   {
     "key": "element.d93b34fc8fdeedd4",
     "text": "· TZS",
     "sw": "",
     "kind": "element-text",
-    "location": "payments.jsx:10:699"
+    "location": "payments.jsx:11:729"
   },
   {
     "key": "ui.e9a6bca6083bf69e",
@@ -6841,7 +6801,7 @@
     "text": "Subscriptions require a new payment after 30 days; there is no automatic renewal.",
     "sw": "Usajili unahitaji malipo mapya baada ya siku 30; haujisasishi wenyewe.",
     "kind": "element-text",
-    "location": "payments.jsx:10:776"
+    "location": "payments.jsx:11:806"
   },
   {
     "key": "ui.0daba33fe3e0b652",
@@ -6854,7 +6814,7 @@
     "text": "Payment verified. Refresh to see access.",
     "sw": "Malipo yamethibitishwa. Onyesha upya kuona ufikiaji.",
     "kind": "element-text",
-    "location": "payments.jsx:12:359"
+    "location": "payments.jsx:13:359"
   },
   {
     "key": "ui.a5b0343d4f6c784d",
@@ -6867,7 +6827,7 @@
     "text": "Payment status: ",
     "sw": "Hali ya malipo: ",
     "kind": "element-text",
-    "location": "payments.jsx:12:466"
+    "location": "payments.jsx:13:466"
   },
   {
     "key": "ui.cc9261f8f6d92a27",
@@ -6880,7 +6840,7 @@
     "text": "Payment orders",
     "sw": "Oda za malipo",
     "kind": "element-text",
-    "location": "payments.jsx:12:801"
+    "location": "payments.jsx:13:801"
   },
   {
     "key": "ui.e9b423a96ef0331d",
@@ -6893,7 +6853,7 @@
     "text": "Subscriptions do not renew automatically.",
     "sw": "Usajili haujisasishi wenyewe.",
     "kind": "element-text",
-    "location": "payments.jsx:12:852"
+    "location": "payments.jsx:13:852"
   },
   {
     "key": "ui.2096cefba06a32ba",
@@ -6906,7 +6866,7 @@
     "text": "Course",
     "sw": "Kozi",
     "kind": "element-text",
-    "location": "payments.jsx:12:1069"
+    "location": "payments.jsx:13:1069"
   },
   {
     "key": "ui.91f00d1e8b8fcca1",
@@ -6919,7 +6879,7 @@
     "text": "30-day subscription",
     "sw": "Usajili wa siku 30",
     "kind": "element-text",
-    "location": "payments.jsx:12:1141"
+    "location": "payments.jsx:13:1141"
   },
   {
     "key": "ui.ddd7eb99b3575ba4",
@@ -6932,14 +6892,14 @@
     "text": "One-time",
     "sw": "Mara moja",
     "kind": "element-text",
-    "location": "payments.jsx:12:1193"
+    "location": "payments.jsx:13:1193"
   },
   {
     "key": "element.9483f592a1248878",
     "text": "· TZS",
     "sw": "",
     "kind": "element-text",
-    "location": "payments.jsx:12:1225"
+    "location": "payments.jsx:13:1225"
   },
   {
     "key": "ui.f6725f3af08a06a2",
@@ -6952,7 +6912,7 @@
     "text": "Expires",
     "sw": "Inaisha",
     "kind": "element-text",
-    "location": "payments.jsx:12:1304"
+    "location": "payments.jsx:13:1304"
   },
   {
     "key": "ui.1b4c88a8bf59e9af",
@@ -6965,7 +6925,7 @@
     "text": "Check payment",
     "sw": "Angalia malipo",
     "kind": "element-text",
-    "location": "payments.jsx:12:1467"
+    "location": "payments.jsx:13:1467"
   },
   {
     "key": "ui.d9ab6b061f3d785e",
@@ -6978,6 +6938,6 @@
     "text": "Resume checkout",
     "sw": "Endelea na malipo",
     "kind": "element-text",
-    "location": "payments.jsx:12:1563"
+    "location": "payments.jsx:13:1563"
   }
 ]
